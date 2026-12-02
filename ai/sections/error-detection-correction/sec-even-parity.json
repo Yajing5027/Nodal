@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "error-detection-correction",
+  "noteTitle": "Error Detection & Correction",
+  "id": "sec-even-parity",
+  "title": "Even Parity",
+  "parentId": "sec-foundation",
+  "hidden": false,
+  "markdown": "### Even Parity\n\n- Receiver：`XOR(all bits) = 0` → parity pass；`= 1` → 检测到奇数次 bit flip\n- Limitation：不能定位错误 bit；偶数次 bit flip 可能仍通过",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/error-detection-correction.md",
+  "noteContentSha256": "23bf17d44bd7dd32603e4b66559c06fa0417a552a9eab1dfb46c4a6f515ad4b4",
+  "contentSha256": "cc56027a17522bc70180986c3be593c51037c6b58dac30e79967f7c5e95c6bd1",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-even-parity"
+}

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-perftrade",
   "title": "Performance Trade-offs",
   "parentId": "sec-cc-perf",
   "hidden": false,
-  "markdown": "#### Performance Trade-offs\n\n",
+  "markdown": "#### Performance Trade-offs\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-performance); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)\n\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "3bcc1f900373634df8c12ccbf4534c71149d0e20d85d12791ef41d0513151c95",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "df5db1b78e96ec479f57d2bd5e580391751a70411af0b48864c47358ef802cf4",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-perftrade"
 }

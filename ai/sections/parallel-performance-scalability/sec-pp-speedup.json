@@ -6,11 +6,11 @@
   "title": "Speedup & Baseline",
   "parentId": "sec-pp-models",
   "hidden": false,
-  "markdown": "#### Speedup & Baseline",
+  "markdown": "##### Speedup & Baseline\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-performance-scalability.md",
-  "noteContentSha256": "17cb8a6f05a18ff004c0bd67303bcc085fcda1bb24f9d98127fac7667ea16d10",
-  "contentSha256": "ce0352abdbea6eaaf030d4fe5c8e8c79175b03f5ea39917fa970fa93040af1a4",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ef793e6b64a84d44beb78d712143f9f7b9b4c02d77d40f3987bd285a40a82ab3",
+  "contentSha256": "ac428130ff1c6aa2f889aec55408961c558da1f07cb984aa7f20e5196226e46c",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability&section=sec-pp-speedup"
 }

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "quiz6-stack-and-queue",
-  "noteTitle": "Quiz 6 · Stack & Queue",
+  "noteTitle": "Stack & Queue",
   "id": "sec-queue-boundary",
-  "title": "Reserved Slot / Capacity：Legacy Section",
+  "title": "Reserved Slot / Capacity · Legacy Section",
   "parentId": "sec-queue",
-  "hidden": false,
-  "markdown": "### Reserved Slot / Capacity：Legacy Section\n\nThe reserved empty slot and capacity of a Circular Array Queue are now explained in [Circular Array Queue](nodal://note/quiz6-stack-and-queue/sec-queue-circular). This Section ID is retained so existing links and associated questions still resolve.",
+  "hidden": true,
+  "markdown": "\n### Reserved Slot / Capacity · Legacy Section\n\nReserved Slot, Empty / Full conditions, and the n − 1 usable capacity are maintained in [Circular Array Queue](nodal://note/quiz6-stack-and-queue/sec-queue-circular). This historical Section ID remains only for older references.\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "11cbe60f5cd18df03f5db3d177e2a958124855680eb07c8afb398478321166b1",
-  "contentSha256": "8d74b00008ec1a875070d3ded973a01c04eeab555e6adac03504d050c701aa06",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
+  "contentSha256": "6594ec61ae1c527d254bf4c3c127bd45cbf4eef6df6d3110816f06bb8173738c",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-boundary"
 }

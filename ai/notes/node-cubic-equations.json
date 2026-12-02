@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "nodal.ai.note.v1",
+  "id": "node-cubic-equations",
+  "title": "Cubic Equations（Cardano 三次方程求根）",
+  "markdown": "<!-- nodal-panel:sec-cubic-cardano-core:visible -->\n# Cubic Equations（Cardano 三次方程求根）\n\n$$\nax^3+bx^2+cx+d=0\\qquad(a\\ne0)\n$$\n\n**降次变换（Depressed Cubic）：**\n\n$$\nx=t-\\frac{b}{3a},\\quad t^3+pt+q=0\n$$\n\n$$\np=\\frac{3ac-b^2}{3a^2},\\qquad\nq=\\frac{2b^3-9abc+27a^2d}{27a^3}\n$$\n\n**Cardano Formula：**\n\n$$\nD=\\left(\\frac q2\\right)^2+\\left(\\frac p3\\right)^3\n$$\n\n$$\n\\boxed{x=-\\frac{b}{3a}+\\sqrt[3]{-\\frac q2+\\sqrt D}+\\sqrt[3]{-\\frac q2-\\sqrt D}}\n$$\n\n- $D\\ge0$：用实数平方根、实数立方根，可得一个实根（$D=0$ 时可能有重根）\n- $D<0$：有三个不同实根；上式需采用匹配的复数分支，不能直接作实数运算\n",
+  "svgBlocks": [],
+  "sections": [
+    {
+      "id": "sec-cubic-cardano-core",
+      "title": "Cubic Equations（Cardano 三次方程求根）",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-cubic-equations&section=sec-cubic-cardano-core",
+      "resource": "ai/sections/node-cubic-equations/sec-cubic-cardano-core.json"
+    }
+  ],
+  "sourcePath": "content/notes/node-cubic-equations.md",
+  "contentSha256": "2529ae702b9534b8c620d697893be499b38d402fe53f4818e0526edf1e9c6f64",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-cubic-equations"
+}

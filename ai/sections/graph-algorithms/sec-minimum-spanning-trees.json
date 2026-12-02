@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-minimum-spanning-trees",
+  "title": "Minimum Spanning Trees",
+  "parentId": "sec-graph-algorithms",
+  "hidden": false,
+  "markdown": "\n### Minimum Spanning Trees",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+  "contentSha256": "434ed91a07bed00c0a5ed6912224f7fbefe7b89739b8cfacf8655ba596870ee4",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-minimum-spanning-trees"
+}

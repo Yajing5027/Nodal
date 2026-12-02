@@ -1,0 +1,1 @@
+{"id":"node-circular-arc-length","contentMarkdown":"<!-- nodal-panel:sec-circular-arc-length:visible -->\n# Circular Arc Length（圆弧长）\n\n**Degree（角度制）：**\n\n$$\ns=2\\pi r\\cdot\\frac{\\theta}{360^\\circ}\n$$\n\n**Radian（弧度制）：**\n\n$$\ns=r\\theta\n$$\n\n$r$：半径；$\\theta$：圆心角（对应角度单位）\n"}

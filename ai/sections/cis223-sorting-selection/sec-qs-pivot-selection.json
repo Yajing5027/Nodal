@@ -6,11 +6,11 @@
   "title": "Pivot Selection",
   "parentId": "sec-quick-sort",
   "hidden": false,
-  "markdown": "- **First**: $lo$\n- **Last**: $hi$\n- **Halfway**: $lo + (hi - lo) / 2$\n\n**Median-of-three**\n- Inspect values at $a[lo]$, $a[mid]$, and $a[hi]$, where $mid = lo + (hi - lo) / 2$.\n- Select the value that is neither the strict minimum nor the strict maximum of the three.\n- With duplicates, implementation allows a non-unique median index.",
+  "markdown": "- **First**: $lo$\n- **Last**: $hi$\n- **Halfway**: $lo + (hi - lo) / 2$\n\n**Median-of-three**\n- Inspect values at $a[lo]$, $a[mid]$, and $a[hi]$, where $mid = lo + (hi - lo) / 2$.\n- Select the value that is neither the strict minimum nor the strict maximum of the three.\n- With duplicates, implementation allows a non-unique median index.\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 已排序数据不一定让 Quick Sort 更快 → [Practice · Quiz 4 Q3](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-qs-pivot-selection&question=cis223-official-q4-03-original)\n- **易错点** — Median-of-three 只看三处候选，不是整个数组的中位数 → [Practice · Quiz 4 Q5](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-qs-pivot-selection&question=cis223-official-q4-05-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "526a7780d0c80c2a47e9746e995b06dd73e8f6138a3f05e0685cbc8dd86d3876",
-  "contentSha256": "cc2be90ceddd0bf1161017d061fb811580131a488de92354c59cdffd52660046",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
+  "contentSha256": "35a698328450ef07650254a5b8c23a142414cfb533c13b540841bf6a4f065b29",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-qs-pivot-selection"
 }

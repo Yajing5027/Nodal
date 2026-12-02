@@ -6,11 +6,11 @@
   "title": "Comparison Sort",
   "parentId": null,
   "hidden": false,
-  "markdown": "Obtains relative order strictly via pairwise element comparisons.\n\n- Covered algorithms: Insertion Sort, Merge Sort, Heap Sort, Quick Sort.\n- Theoretical limit: $\\Omega(n \\log n)$ comparisons in the worst case.",
+  "markdown": "Obtains relative order strictly via pairwise element comparisons.\n\n- Covered algorithms: Insertion Sort, Merge Sort, Heap Sort, Quick Sort.\n- Theoretical limit: $\\Omega(n \\log n)$ comparisons in the worst case.\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — Asymptotic optimality 不是空间复杂度为 O(1) → [Practice · Quiz 5 Q4](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-comparison-sort&question=cis223-official-q5-04-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "526a7780d0c80c2a47e9746e995b06dd73e8f6138a3f05e0685cbc8dd86d3876",
-  "contentSha256": "9780cfa049940e989aeb03d9b8044047236fa32ca43f2ae873fa4e9ffcaef8b1",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
+  "contentSha256": "f6c56f6053cc6d296d566ca14f8bea02619fd9309dd515f48efb86f678087082",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-comparison-sort"
 }

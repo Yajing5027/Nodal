@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-perf",
   "title": "Performance",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Performance",
+  "markdown": "### Performance\n\nCache performance is maintained in [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-performance)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "d106fb27b34d0c53964f3bb78de847b6200f5d5a724377dbffa6cbf5ddbd1ed3",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "247bab3fb22dfbdee967dfd6b19996a3679c5f191cc5acac7cba949b46696672",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-perf"
 }

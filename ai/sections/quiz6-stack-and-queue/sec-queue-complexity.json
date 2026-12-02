@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "quiz6-stack-and-queue",
-  "noteTitle": "Quiz 6 · Stack & Queue",
+  "noteTitle": "Stack & Queue",
   "id": "sec-queue-complexity",
-  "title": "Big-O",
-  "parentId": "sec-queue-array",
+  "title": "Time Complexity",
+  "parentId": "sec-queue",
   "hidden": false,
-  "markdown": "\n### Big-O\n\n**Circular**：合法的 Enqueue / Dequeue 与 Full / Empty Check 均为 O(1)\n\n**Simple Linear**：不搬移时 Enqueue / Dequeue 为 O(1)；搬移元素以复用前方空槽可能 O(n)",
+  "markdown": "\n### Time Complexity\n\n| Operation | Linear Array Queue | Circular Array Queue | Linked List Queue |\n|---|---|---|---|\n| Enqueue | O(1) when Tail has a free slot; O(n) if elements must shift / compact | O(1) | O(1) with Tail reference |\n| Dequeue | O(1) when Head advances; O(n) if elements must shift | O(1) | O(1) with Head reference |\n| Peek / Front | O(1) | O(1) | O(1) |\n| Search | O(n) | O(n) | O(n) |\n| Empty / Full check | O(1) | O(1) | Empty check O(1); no fixed Full state |\n\n**Circular**：合法的 Enqueue / Dequeue 与 Full / Empty Check 均为 O(1)\n\n**Simple Linear**：不搬移时 Enqueue / Dequeue 为 O(1)；搬移元素以复用前方空槽可能 O(n)\n\n**Linked List**：维护 Head / Tail 两个 Reference 时，Enqueue / Dequeue 均为 O(1)；没有固定 Array Capacity，实际插入受可用内存限制\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "11cbe60f5cd18df03f5db3d177e2a958124855680eb07c8afb398478321166b1",
-  "contentSha256": "360a46ae6c644a7cd29b15a97f7eadd85fccdc77fe594d5ef7a5e28570cb1987",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
+  "contentSha256": "4fa4859da9e0350643eb4d8e5a44f9e7a7181716cf4f887f382d8ad554a07296",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-complexity"
 }

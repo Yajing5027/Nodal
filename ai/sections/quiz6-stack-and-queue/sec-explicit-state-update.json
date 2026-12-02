@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "quiz6-stack-and-queue",
-  "noteTitle": "Quiz 6 · Stack & Queue",
+  "noteTitle": "Stack & Queue",
   "id": "sec-explicit-state-update",
-  "title": "计算 ≠ 状态更新",
+  "title": "State Update · Legacy Reference",
   "parentId": null,
-  "hidden": false,
-  "markdown": "### 计算 ≠ 状态更新\n\n**Common Rule**：算出新 Index / Reference 不会自动更新原变量，必须显式赋值\n\n**Array Stack**：`S.top = S.top - 1`（Pop 后更新 Top）\n\n**Circular Queue**：`Q.tail = next(Q.tail)` / `Q.head = next(Q.head)`\n\n**易错点**：Enqueue 先写旧 `Q[tail]`，再赋值 `tail = next(tail)`；只计算 `next(tail)` 不会更新 Tail，下次插入会用错槽位 → [练习 · Tail Update](https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&mode=practice&section=sec-explicit-state-update&question=cis223-q6-queue-tail-update-v1)\n\n**Linked List**：`x.next = y`（修改 Node 的 Reference）\n\n`next()` 只是我们讲解用的计算辅助函数，CLRS 原版使用 `if / else` 直接更新 Tail\n\n```text\nif Q.tail == Q.size\n    Q.tail = 1\nelse\n    Q.tail = Q.tail + 1\n```",
+  "hidden": true,
+  "markdown": "\n### State Update · Legacy Reference\n\nThe general principle is maintained in [Data Structure · Operations / Performance](nodal://note/data-structures-concept-map/sec-ds-operations-performance). Stack-specific Top updates remain in [Stack · Top](nodal://note/quiz6-stack-and-queue/sec-stack-boundary); Queue-specific Head / Tail updates remain in [Queue · Head / Tail State Updates](nodal://note/quiz6-stack-and-queue/sec-queue-trap) and [Linked List Queue](nodal://note/quiz6-stack-and-queue/sec-queue-linked). This historical Section ID remains for older references.\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "11cbe60f5cd18df03f5db3d177e2a958124855680eb07c8afb398478321166b1",
-  "contentSha256": "93d3c1833e275f894f30bd1ba61519ec485aed171f6e03501265f98565ce63a0",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
+  "contentSha256": "d1ce2ad039625701bf21ab28a2373da8bc810bfa8e7054d6a61ed26812c5d59f",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-explicit-state-update"
 }

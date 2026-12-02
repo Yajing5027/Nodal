@@ -6,11 +6,11 @@
   "title": "GPU Computing",
   "parentId": null,
   "hidden": false,
-  "markdown": "### GPU Computing",
+  "markdown": "### GPU Computing\n\nThe original outline is indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-execution-models-gpu.md",
-  "noteContentSha256": "4f404e5b6ac58a5dc7560703e6a0b04365b6d0c839bd94a1a2d81cea9e4cbcb9",
-  "contentSha256": "0f42799d8845fc2f7f74b800ca0aa8e6751aac8c78d34d6273d14f689f12408e",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "90c771fe421a97f4ee6fb79ad4c784e1007d7a362d0f853d111a176f3dc7ffe1",
+  "contentSha256": "73fc7decb90f58506329a16f3ae1cae56fc52c0b714dc2c9b2b9a37ab9340973",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-execution-models-gpu&section=sec-pe-gpu"
 }

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "node-inequalities-foundation",
+  "noteTitle": "Inequalities（不等式）",
+  "id": "sec-inequalities-difference",
+  "title": "Comparison via Difference｜差值比较",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "\n### Comparison via Difference｜差值比较\n\n$$\nA\\ge B\\iff A-B\\ge0\n$$\n\n把两个量的大小比较转化为差值的符号判断\n\n$$\n|A-B|\\le\\varepsilon\\iff-\\varepsilon\\le A-B\\le\\varepsilon\\quad(\\varepsilon\\ge0)\n$$",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/node-inequalities-foundation.md",
+  "noteContentSha256": "ccbc41398383dcd5893f0b7b111f9141ae8988cf1675bc7e9f645d3c1e88179c",
+  "contentSha256": "5e8cefb92d64731c987c9ec7b4c7e0bd0f125a2f242c8a30ebc422bf4c59891d",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-inequalities-foundation&section=sec-inequalities-difference"
+}

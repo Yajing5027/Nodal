@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cis224-midterm-ieee754-floating-point",
-  "noteTitle": "IEEE 754 Floating Point & Precision",
+  "noteTitle": "IEEE 754 — Legacy Redirect",
   "id": "sec-16-bit-float-hex-value-3aa4de",
-  "title": "16-bit Float / Hex → Value 解码",
+  "title": "16-bit Float / Hex → Value",
   "parentId": null,
   "hidden": false,
-  "markdown": "##### 16-bit Float / Hex → Value 解码\n\n• ① Hex（若有）每位转 4 Binary bits → ② 按 1 | 5 | 10 拆 S/E/F\n\n  ◦ ③ 先排除 E 全 0 / 全 1 → ④ 还原 1.F₂、e=E−15\n\n  ◦ ⑤ 用公式求十进制值\n\n• Float Bits → Hex：保留完整 16 bits，按每 4 bits 一组 → 4 Hex Digits（0x 前缀不算 Bit）\n",
+  "markdown": "### 16-bit Float / Hex → Value\n\n16-bit bits → S|E|F = 1|5|10；Hex digit ↔ 4 bits\n\nCurrent content → [Number Representation](nodal://note/cis224-midterm-bits-integers-bitwise/sec-16-bit-float-hex-value-3aa4de)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-ieee754-floating-point.md",
-  "noteContentSha256": "bd395a2c1b97deb6156201386c37de5a820e7240ac47a51529dbd07f48fadc7a",
-  "contentSha256": "3d990a493cc1ecf00fa98979bc0185bbf388ca61965288e0608b4092ac77b872",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "0ee9e01463859086d29be0e0d3dda554c78fb1921da68f74831a4a8034b1912e",
+  "contentSha256": "088d19e6228223270b952f9601cc4d3824282c94e1021ec394f503c5bcb28a8d",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-16-bit-float-hex-value-3aa4de"
 }

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "data-structures-concept-map",
+  "noteTitle": "Data Structure",
+  "id": "sec-ds-overview",
+  "title": "Data Structure · Five-Dimension Framework",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "### Data Structure · Five-Dimension Framework\n\nA **Data Structure** is a way to organize and store data so that programs can access, update, and process it effectively.\n\nTo understand any Data Structure, examine it through five dimensions. These dimensions describe different aspects of the same system; they are not five mutually exclusive types.\n\n| Dimension | Core Question | What belongs here |\n|---|---|---|\n| **1. Foundations** | What basic concepts and building blocks are involved? | Data Types, Variables, Struct / Record / Class, Node, Pointer / Reference, Memory / Memory Address |\n| **2. ADT** | What operations are provided, and what behavior rules must they follow? | List, Stack, Queue, Set, Dictionary / Map, Priority Queue |\n| **3. Logical Structure** | How are the data elements related to one another? | Linear Structure, Hierarchical Structure, Network Structure |\n| **4. Implementation / Representation** | How are the elements actually stored and connected? | Array / Dynamic Array, Linked List, Hash Table, Tree-based Structures, Adjacency List / Matrix |\n| **5. Operations / Performance** | What work is performed, and what resources does it cost? | Access, Search, Insertion, Deletion, Update, Traversal, Time / Space Complexity, Memory Overhead, Cache Locality |\n\n**The distinction matters:** the same concept can appear in several dimensions.\n\nExample · Stack:\n\n| Dimension | Stack |\n|---|---|\n| Foundations | Elements, variables / references, and the storage slots or Nodes that hold them |\n| ADT | Stack · LIFO; Push, Pop, Peek |\n| Logical Structure | Linear sequence; only the Top is accessible |\n| Implementation / Representation | Can be implemented with an Array / Dynamic Array or Linked List |\n| Operations / Performance | Push / Pop / Peek are O(1) for standard implementations; Dynamic Array resizing can make one Push O(n), while Push remains O(1) amortized |\n\n**Do not mix these pairs:**\n\n- **ADT ≠ Implementation**：Stack is an ADT; Array and Linked List are possible implementations.\n- **Logical Structure ≠ Storage Representation**：a Heap is logically a Complete Binary Tree, but it is commonly stored in an Array.\n- **Data Type ≠ ADT**：int is a Java primitive type; Set is an abstract collection with uniqueness and membership operations.\n- **Operation ≠ Data Structure**：Search and Traversal are operations; the structure and representation determine how they are carried out.",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/data-structures-concept-map.md",
+  "noteContentSha256": "99d849c0ae3e50071da5bb2f4e0bb4f0db6bb285a27e66d4a7f80c88a306e23e",
+  "contentSha256": "83f0d3ff4e83dca888d4f186c99073cfdd869985bafa0e3091fb7718166b7bf3",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-overview"
+}

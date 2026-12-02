@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-replacement",
   "title": "Replacement Policies",
   "parentId": "sec-cc-misses-repl",
   "hidden": false,
-  "markdown": "#### Replacement Policies",
+  "markdown": "#### Replacement Policies\n\nReplacement policies are maintained in [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-replacement)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "b4e7ccb6d631b86a2d1526829a6b624442f4795266036f4093cd549643291cab",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "33a2f0996cd7b7bedf345333dd21486220f469ac32277e32158384d832455d51",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-replacement"
 }

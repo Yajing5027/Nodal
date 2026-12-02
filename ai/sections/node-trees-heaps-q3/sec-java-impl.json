@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "node-trees-heaps-q3",
-  "noteTitle": "Q3 · Trees & Heaps",
+  "noteTitle": "Tree & Heap",
   "id": "sec-java-impl",
-  "title": "Java 实现",
+  "title": "Java Implementation",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### Java 实现\n\n```java\npublic void add(int key) {\n    int i = count;\n    keys[i] = key;\n    count++;\n\n    while (i > 0 && keys[(i - 1) / 2] > keys[i]) {\n        int parent = (i - 1) / 2;\n        int temp = keys[parent];\n        keys[parent] = keys[i];\n        keys[i] = temp;\n        i = parent;\n    }\n}\n\npublic int removeMin() {\n    int result = keys[0];\n    keys[0] = keys[count - 1];\n    count--;\n    int i = 0;\n\n    while (2 * i + 1 < count) {\n        int left = 2 * i + 1;\n        int right = 2 * i + 2;\n        int child = left;\n        if (right < count && keys[right] < keys[left]) {\n            child = right;\n        }\n        if (keys[i] <= keys[child]) break;\n\n        int temp = keys[i];\n        keys[i] = keys[child];\n        keys[child] = temp;\n        i = child;\n    }\n    return result;\n}\n```\n\n保留代码注释所表达的要点：ADD 的新元素先放 `count`，交换后 `i` 必须更新为 parent；REMOVE 用末尾元素补 root，比较左右孩子，向下交换直到 heap-order 恢复。不要改动算法行为。",
+  "markdown": "\n### Java Implementation\n\n```java\npublic void add(int key) {\n    int i = count;\n    keys[i] = key;\n    count++;\n\n    while (i > 0 && keys[(i - 1) / 2] > keys[i]) {\n        int parent = (i - 1) / 2;\n        int temp = keys[parent];\n        keys[parent] = keys[i];\n        keys[i] = temp;\n        i = parent;\n    }\n}\n\npublic int removeMin() {\n    int result = keys[0];\n    keys[0] = keys[count - 1];\n    count--;\n    int i = 0;\n\n    while (2 * i + 1 < count) {\n        int left = 2 * i + 1;\n        int right = 2 * i + 2;\n        int child = left;\n        if (right < count && keys[right] < keys[left]) {\n            child = right;\n        }\n        if (keys[i] <= keys[child]) break;\n\n        int temp = keys[i];\n        keys[i] = keys[child];\n        keys[child] = temp;\n        i = child;\n    }\n    return result;\n}\n```\n\n保留代码注释所表达的要点：ADD 的新元素先放 `count`，交换后 `i` 必须更新为 parent；REMOVE 用末尾元素补 root，比较左右孩子，向下交换直到 heap-order 恢复。不要改动算法行为。\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 新元素写进末尾并更新 n 后，Upheap 从新元素索引开始 → [Practice · Quiz 3 Q6](https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&mode=practice&section=sec-java-impl&question=cis223-official-q3-06-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-trees-heaps-q3.md",
-  "noteContentSha256": "ff06049d27889f0f78f48ce8674ddd75f99f3fa16b21e7c79e54efa6cda2488b",
-  "contentSha256": "ff62e681dae515ad3fe288e21885157eb87906a2ff023bf115bc22f1bf1e8d71",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "5f0df9d5705fbd04dcc4a6dc55f6f3c7ec336a76535d940f202d86fc3768e707",
+  "contentSha256": "eab29591f2b95dcc2505eae4abc5b431b69cd3bc5adaa46ad2fa4b94852bc816",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-java-impl"
 }

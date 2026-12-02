@@ -6,11 +6,11 @@
   "title": "Strong Scaling",
   "parentId": "sec-pp-scaling",
   "hidden": false,
-  "markdown": "#### Strong Scaling",
+  "markdown": "##### Strong Scaling\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-performance-scalability.md",
-  "noteContentSha256": "17cb8a6f05a18ff004c0bd67303bcc085fcda1bb24f9d98127fac7667ea16d10",
-  "contentSha256": "a118ecf5fedf2eba33be938449014fae130179993e12835fd54de62ddd2c73ae",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ef793e6b64a84d44beb78d712143f9f7b9b4c02d77d40f3987bd285a40a82ab3",
+  "contentSha256": "b85bd47943b901b446406fcd9d8676c5195c7109a6cbbc606452eb3fd56643b3",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability&section=sec-pp-strong"
 }

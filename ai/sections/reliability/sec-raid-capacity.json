@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "reliability",
+  "noteTitle": "Reliability",
+  "id": "sec-raid-capacity",
+  "title": "RAID Capacity",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "### RAID Capacity\n\n$N$ = Total Disk Count; $S$ = Capacity per Disk; $D$ = Data Disk Count\n\n$$\n\\mathrm{Total}=N\\times S\n$$\n\n$$\n\\mathrm{Usable}=D\\times S\n$$\n\n$$\n\\mathrm{Redundancy}=\\mathrm{Total}-\\mathrm{Usable}\n$$\n\n**RAID → Data Disk Count (D)**\n\nRAID 0: $D=N$ · RAID 1: $D=1$ · RAID 5: $D=N-1$ · RAID 6: $D=N-2$ · RAID 10: $D=N/2$",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/reliability.md",
+  "noteContentSha256": "93856121934535e4790bae3c397a4161ab4e76d7223e6de03d3506d4e35a9121",
+  "contentSha256": "c5ec93dbc7802eae40b1413a9fe9b1aa8291f062b5647ae5e16215108eb5a662",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-raid-capacity"
+}

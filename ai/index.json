@@ -1,6 +1,6 @@
 {
   "schemaVersion": "nodal.ai.index.v1",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "notes": [
     {
       "id": "heuer-2010",
@@ -1425,7 +1425,7 @@
       "title": "Limits",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-limits-foundation",
       "resource": "ai/notes/node-limits-foundation.json",
-      "contentSha256": "079ebd77887526c148bbb13fc622de2f3552578876fe1d3a9a37b73da7c00b76",
+      "contentSha256": "92d29159065bf8ad80eb643a53b042678e2a3d5a89a5cb95ed2ee8ef122f84d8",
       "sections": [
         {
           "id": "sec-limits-core",
@@ -1434,6 +1434,14 @@
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-limits-foundation&section=sec-limits-core",
           "resource": "ai/sections/node-limits-foundation/sec-limits-core.json"
+        },
+        {
+          "id": "sec-limits-indeterminate",
+          "title": "Indeterminate Forms｜极限不定型",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-limits-foundation&section=sec-limits-indeterminate",
+          "resource": "ai/sections/node-limits-foundation/sec-limits-indeterminate.json"
         }
       ]
     },
@@ -1456,14 +1464,22 @@
     },
     {
       "id": "node-trees-heaps-q3",
-      "title": "Q3 · Trees & Heaps",
+      "title": "Tree & Heap",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3",
       "resource": "ai/notes/node-trees-heaps-q3.json",
-      "contentSha256": "ff06049d27889f0f78f48ce8674ddd75f99f3fa16b21e7c79e54efa6cda2488b",
+      "contentSha256": "5f0df9d5705fbd04dcc4a6dc55f6f3c7ec336a76535d940f202d86fc3768e707",
       "sections": [
         {
+          "id": "sec-ds-dimensions",
+          "title": "Position in the Data Structure Framework",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-ds-dimensions",
+          "resource": "ai/sections/node-trees-heaps-q3/sec-ds-dimensions.json"
+        },
+        {
           "id": "sec-q3-vocab",
-          "title": "Q3 词汇",
+          "title": "Terminology",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-q3-vocab",
@@ -1471,7 +1487,7 @@
         },
         {
           "id": "sec-tree-subtree",
-          "title": "Tree 与 subtree",
+          "title": "Tree & Subtree",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-tree-subtree",
@@ -1479,7 +1495,7 @@
         },
         {
           "id": "sec-heap-props",
-          "title": "Heap 性质与数组表示",
+          "title": "Heap Properties & Array Representation",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-heap-props",
@@ -1487,7 +1503,7 @@
         },
         {
           "id": "sec-height-index",
-          "title": "高度与索引",
+          "title": "Height & Array Indexing",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-height-index",
@@ -1495,7 +1511,7 @@
         },
         {
           "id": "sec-heap-ops",
-          "title": "Heap 基本操作",
+          "title": "Heap Operations & Complexity",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-heap-ops",
@@ -1503,7 +1519,7 @@
         },
         {
           "id": "sec-java-impl",
-          "title": "Java 实现",
+          "title": "Java Implementation",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-java-impl",
@@ -1511,7 +1527,7 @@
         },
         {
           "id": "sec-mistakes",
-          "title": "错题点",
+          "title": "Common Mistakes",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-mistakes",
@@ -1524,7 +1540,7 @@
       "title": "Modular Arithmetic（模运算）",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-modular-arithmetic",
       "resource": "ai/notes/node-modular-arithmetic.json",
-      "contentSha256": "f5b999c02550c5f39c03cbdd78a52bc05b9be5f21ab4b0f8952dcdb0b3e3929e",
+      "contentSha256": "bd55fea53861d50170adb5954d724cd5e13ac191a78f26457969e18f7fd5c64e",
       "sections": [
         {
           "id": "sec-modular-arithmetic-core",
@@ -1541,7 +1557,7 @@
       "title": "Algebraic Factorization（代数因式分解）",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-algebraic-factorization",
       "resource": "ai/notes/node-algebraic-factorization.json",
-      "contentSha256": "0fb9b685e96effe609ad30582d807720f447efee2bf350386c348f6844b50458",
+      "contentSha256": "384f799c0dc8388b7c57b361595d4f3df23974cbf933eaa5ab4898f4a292e1c6",
       "sections": [
         {
           "id": "sec-algebraic-factorization-core",
@@ -1550,27 +1566,43 @@
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-algebraic-factorization&section=sec-algebraic-factorization-core",
           "resource": "ai/sections/node-algebraic-factorization/sec-algebraic-factorization-core.json"
+        },
+        {
+          "id": "sec-conjugate-rationalization",
+          "title": "Conjugate Rationalization｜共轭有理化",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-algebraic-factorization&section=sec-conjugate-rationalization",
+          "resource": "ai/sections/node-algebraic-factorization/sec-conjugate-rationalization.json"
         }
       ]
     },
     {
       "id": "quiz6-linked-list",
-      "title": "Quiz 6 · Linked List",
+      "title": "Linked List",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list",
       "resource": "ai/notes/quiz6-linked-list.json",
-      "contentSha256": "14ddd5e20e6135d671454c946b25419f997929fc8ca876f9bef157e16622b643",
+      "contentSha256": "df511b7c401bae7fb4a30128ff4e6ca6f7d1e0cb29733b06b6bbe289636352b0",
       "sections": [
         {
           "id": "sec-structure",
-          "title": "1. Structure",
+          "title": "Structure",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list&section=sec-structure",
           "resource": "ai/sections/quiz6-linked-list/sec-structure.json"
         },
         {
+          "id": "sec-ds-dimensions",
+          "title": "Position in the Data Structure Framework",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list&section=sec-ds-dimensions",
+          "resource": "ai/sections/quiz6-linked-list/sec-ds-dimensions.json"
+        },
+        {
           "id": "sec-memory-layout",
-          "title": "2. Memory Layout — 核心区别",
+          "title": "Storage Representation — Memory Layout",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list&section=sec-memory-layout",
@@ -1578,7 +1610,7 @@
         },
         {
           "id": "sec-complexity",
-          "title": "3. Operations",
+          "title": "Operations & Time Complexity",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list&section=sec-complexity",
@@ -1586,7 +1618,7 @@
         },
         {
           "id": "sec-common-mistakes",
-          "title": "4. Practice",
+          "title": "Common Mistakes & Practice",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list&section=sec-common-mistakes",
@@ -1607,11 +1639,11 @@
       "title": "Architecture, Datapath & Instructions",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions",
       "resource": "ai/notes/cis224-midterm-architecture-datapath-instructions.json",
-      "contentSha256": "64671d6dadc89b1d79c287b8893ef3ae6c7f44f5d5cee0b181e7184c944548ee",
+      "contentSha256": "2da5f9c61afb0c899fdf3db947ac3c8f36c1fb10337fd2f77861ed8a04412e6c",
       "sections": [
         {
           "id": "sec-04-original-content",
-          "title": "sec-04-original-content",
+          "title": "Original Content Placeholder",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-04-original-content",
@@ -1664,27 +1696,35 @@
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-instruction-types-bf17ec",
           "resource": "ai/sections/cis224-midterm-architecture-datapath-instructions/sec-instruction-types-bf17ec.json"
+        },
+        {
+          "id": "sec-load-store-trace",
+          "title": "Load / Store Trace",
+          "parentId": "sec-instruction-types-bf17ec",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-load-store-trace",
+          "resource": "ai/sections/cis224-midterm-architecture-datapath-instructions/sec-load-store-trace.json"
         }
       ]
     },
     {
       "id": "cis224-midterm-bits-integers-bitwise",
-      "title": "Binary, Integers & Bitwise Operations",
+      "title": "Number Representation",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise",
       "resource": "ai/notes/cis224-midterm-bits-integers-bitwise.json",
-      "contentSha256": "10c8fc34c42aa7b497100191f363b5d197a764934eabe3edc8a3a64109524da6",
+      "contentSha256": "c79b34f3d8e07f11c2842570dcea2822df30ac4b5475f2658b8c7b2dda8e0467",
       "sections": [
         {
           "id": "sec-01-original-content",
-          "title": "sec-01-original-content",
+          "title": "Archived placeholder",
           "parentId": null,
-          "hidden": false,
+          "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-01-original-content",
           "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-01-original-content.json"
         },
         {
           "id": "sec-unit-2-number-representation-conversion-e2bb64",
-          "title": "Unit 2 — Number Representation & Conversion 数字表示与转换",
+          "title": "Integer Representation",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-unit-2-number-representation-conversion-e2bb64",
@@ -1692,65 +1732,129 @@
         },
         {
           "id": "sec-binary-hex-5c22cc",
-          "title": "Binary & Hex",
-          "parentId": null,
+          "title": "Binary & Hexadecimal",
+          "parentId": "sec-unit-2-number-representation-conversion-e2bb64",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-binary-hex-5c22cc",
           "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-binary-hex-5c22cc.json"
         },
         {
           "id": "sec-bitwise-operations-extension-shifts-masks-e3a242",
-          "title": "Bitwise Operations — Extension, Shifts & Masks 位操作",
-          "parentId": null,
+          "title": "Bitwise Operations · Shifts & Masks",
+          "parentId": "sec-unit-2-number-representation-conversion-e2bb64",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-bitwise-operations-extension-shifts-masks-e3a242",
           "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-bitwise-operations-extension-shifts-masks-e3a242.json"
         },
         {
+          "id": "sec-solving-master-2026-10-14-unit-2-numbers-a45d20",
+          "title": "Legacy Index",
+          "parentId": "sec-unit-2-number-representation-conversion-e2bb64",
+          "hidden": true,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-solving-master-2026-10-14-unit-2-numbers-a45d20",
+          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-solving-master-2026-10-14-unit-2-numbers-a45d20.json"
+        },
+        {
           "id": "sec-integer-two-s-complement-e3bfae",
-          "title": "Integer / Two's Complement",
-          "parentId": null,
+          "title": "Fixed-Width Integers",
+          "parentId": "sec-unit-2-number-representation-conversion-e2bb64",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-integer-two-s-complement-e3bfae",
           "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-integer-two-s-complement-e3bfae.json"
         },
         {
           "id": "sec-conversion-56813d",
-          "title": "Conversion 补码转换",
-          "parentId": null,
+          "title": "Two's Complement",
+          "parentId": "sec-unit-2-number-representation-conversion-e2bb64",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-conversion-56813d",
           "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-conversion-56813d.json"
         },
         {
           "id": "sec-arithmetic-6b0785",
-          "title": "Arithmetic 运算",
-          "parentId": null,
+          "title": "Integer Arithmetic",
+          "parentId": "sec-unit-2-number-representation-conversion-e2bb64",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-arithmetic-6b0785",
           "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-arithmetic-6b0785.json"
         },
         {
-          "id": "sec-solving-master-2026-10-14-unit-2-numbers-a45d20",
-          "title": "【补充术语速查｜Solving Master 对照｜2026-10-14】 UNIT 2 — Numbers（附加，不改原笔记）",
-          "parentId": null,
-          "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-solving-master-2026-10-14-unit-2-numbers-a45d20",
-          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-solving-master-2026-10-14-unit-2-numbers-a45d20.json"
-        },
-        {
           "id": "sec-unit-2-numbers-ieee-754-f932c3",
-          "title": "UNIT 2 — NUMBERS / IEEE 754",
+          "title": "Floating-Point Representation",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-unit-2-numbers-ieee-754-f932c3",
           "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-unit-2-numbers-ieee-754-f932c3.json"
         },
         {
-          "id": "sec-unit-2-numbers-binary-ieee-754-165946",
-          "title": "UNIT 2 — Numbers · Binary · IEEE 754",
-          "parentId": null,
+          "id": "sec-ieee-754-half-precision-11515b",
+          "title": "IEEE 754 Half Precision",
+          "parentId": "sec-unit-2-numbers-ieee-754-f932c3",
           "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-ieee-754-half-precision-11515b",
+          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-ieee-754-half-precision-11515b.json"
+        },
+        {
+          "id": "sec-format-formula-6e61f4",
+          "title": "Format / Formula",
+          "parentId": "sec-ieee-754-half-precision-11515b",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-format-formula-6e61f4",
+          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-format-formula-6e61f4.json"
+        },
+        {
+          "id": "sec-binary-fractions-normalization-333a01",
+          "title": "Binary Fractions / Normalization",
+          "parentId": "sec-ieee-754-half-precision-11515b",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-binary-fractions-normalization-333a01",
+          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-binary-fractions-normalization-333a01.json"
+        },
+        {
+          "id": "sec-value-16-bit-float-621d0f",
+          "title": "Value → 16-bit Float",
+          "parentId": "sec-ieee-754-half-precision-11515b",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-value-16-bit-float-621d0f",
+          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-value-16-bit-float-621d0f.json"
+        },
+        {
+          "id": "sec-16-bit-float-hex-value-3aa4de",
+          "title": "16-bit Float / Hex → Value",
+          "parentId": "sec-ieee-754-half-precision-11515b",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-16-bit-float-hex-value-3aa4de",
+          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-16-bit-float-hex-value-3aa4de.json"
+        },
+        {
+          "id": "sec-special-cases-bec141",
+          "title": "Special Exponents",
+          "parentId": "sec-ieee-754-half-precision-11515b",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-special-cases-bec141",
+          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-special-cases-bec141.json"
+        },
+        {
+          "id": "sec-precision-rounding-ae64f7",
+          "title": "Precision / Rounding",
+          "parentId": "sec-ieee-754-half-precision-11515b",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-precision-rounding-ae64f7",
+          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-precision-rounding-ae64f7.json"
+        },
+        {
+          "id": "sec-one-full-conversion-17ab9b",
+          "title": "Full Conversion · Decimal ↔ Half Precision",
+          "parentId": "sec-ieee-754-half-precision-11515b",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-one-full-conversion-17ab9b",
+          "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-one-full-conversion-17ab9b.json"
+        },
+        {
+          "id": "sec-unit-2-numbers-binary-ieee-754-165946",
+          "title": "Legacy Index",
+          "parentId": "sec-unit-2-numbers-ieee-754-f932c3",
+          "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-unit-2-numbers-binary-ieee-754-165946",
           "resource": "ai/sections/cis224-midterm-bits-integers-bitwise/sec-unit-2-numbers-binary-ieee-754-165946.json"
         }
@@ -1761,11 +1865,11 @@
       "title": "CPU Performance, Pipeline & Prediction",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline",
       "resource": "ai/notes/cis224-midterm-cpu-performance-pipeline.json",
-      "contentSha256": "d86a9acd3cee4afc36e23c74fd276215868a27bfd8c3eb3d55347d9b8ce5c19e",
+      "contentSha256": "62f12253e08c9e4bf71a9d0ed3d8bed5e4c880c75ad56dbd59929a28b21f7a21",
       "sections": [
         {
           "id": "sec-05-original-content",
-          "title": "sec-05-original-content",
+          "title": "Original Content Placeholder",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline&section=sec-05-original-content",
@@ -1895,22 +1999,22 @@
     },
     {
       "id": "cis224-midterm-ieee754-floating-point",
-      "title": "IEEE 754 Floating Point & Precision",
+      "title": "IEEE 754 — Legacy Redirect",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point",
       "resource": "ai/notes/cis224-midterm-ieee754-floating-point.json",
-      "contentSha256": "bd395a2c1b97deb6156201386c37de5a820e7240ac47a51529dbd07f48fadc7a",
+      "contentSha256": "0ee9e01463859086d29be0e0d3dda554c78fb1921da68f74831a4a8034b1912e",
       "sections": [
         {
           "id": "sec-02-original-content",
-          "title": "sec-02-original-content",
+          "title": "Archived placeholder",
           "parentId": null,
-          "hidden": false,
+          "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-02-original-content",
           "resource": "ai/sections/cis224-midterm-ieee754-floating-point/sec-02-original-content.json"
         },
         {
           "id": "sec-ieee-754-half-precision-11515b",
-          "title": "IEEE 754 — Half Precision 浮点表示与转换",
+          "title": "Moved to Number Representation",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-ieee-754-half-precision-11515b",
@@ -1934,7 +2038,7 @@
         },
         {
           "id": "sec-value-16-bit-float-621d0f",
-          "title": "Value → 16-bit Float 编码",
+          "title": "Value → 16-bit Float",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-value-16-bit-float-621d0f",
@@ -1942,7 +2046,7 @@
         },
         {
           "id": "sec-16-bit-float-hex-value-3aa4de",
-          "title": "16-bit Float / Hex → Value 解码",
+          "title": "16-bit Float / Hex → Value",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-16-bit-float-hex-value-3aa4de",
@@ -1950,7 +2054,7 @@
         },
         {
           "id": "sec-special-cases-bec141",
-          "title": "Special Cases 保留指数",
+          "title": "Special Cases",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-special-cases-bec141",
@@ -1958,7 +2062,7 @@
         },
         {
           "id": "sec-precision-rounding-ae64f7",
-          "title": "Precision / Rounding 精度",
+          "title": "Precision / Rounding",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-precision-rounding-ae64f7",
@@ -1966,7 +2070,7 @@
         },
         {
           "id": "sec-one-full-conversion-17ab9b",
-          "title": "One Full Conversion 双向验算",
+          "title": "Full Conversion · Original SVG Preserved",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-one-full-conversion-17ab9b",
@@ -1976,22 +2080,22 @@
     },
     {
       "id": "cis224-midterm-logic-circuits-alu",
-      "title": "Logic Gates, Adders & ALU",
+      "title": "Digital Logic",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu",
       "resource": "ai/notes/cis224-midterm-logic-circuits-alu.json",
-      "contentSha256": "c3b058edb2dbe764672833898203d07d324e78a8770201cff68e08c40f1d777a",
+      "contentSha256": "c1972cec70be86da4a743f06ad6bb817cd9c1e9d64cf84d8d48af73bb62e70e1",
       "sections": [
         {
           "id": "sec-03-original-content",
-          "title": "sec-03-original-content",
+          "title": "Archived placeholder",
           "parentId": null,
-          "hidden": false,
+          "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-03-original-content",
           "resource": "ai/sections/cis224-midterm-logic-circuits-alu/sec-03-original-content.json"
         },
         {
           "id": "sec-logic-gates-recognition-523fbc",
-          "title": "Logic Gates — Recognition 逻辑门识别",
+          "title": "Logic Gates & Truth Tables",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-logic-gates-recognition-523fbc",
@@ -1999,7 +2103,7 @@
         },
         {
           "id": "sec-boolean-identities-de-morgan-848887",
-          "title": "Boolean Identities / De Morgan — 逻辑定律速查",
+          "title": "Boolean Algebra",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-boolean-identities-de-morgan-848887",
@@ -2007,7 +2111,7 @@
         },
         {
           "id": "sec-solving-master-2026-10-14-unit-3-logic-alu-03b71f",
-          "title": "【补充术语速查｜Solving Master 对照｜2026-10-14】 UNIT 3 — Logic & ALU（附加，不改原笔记）",
+          "title": "Combinational Circuits",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-solving-master-2026-10-14-unit-3-logic-alu-03b71f",
@@ -2015,7 +2119,7 @@
         },
         {
           "id": "sec-unit-3-logic-alu-50ac18",
-          "title": "UNIT 3 — LOGIC / ALU",
+          "title": "Sequential Circuits",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-unit-3-logic-alu-50ac18",
@@ -2023,9 +2127,9 @@
         },
         {
           "id": "sec-unit-3-logic-gates-alu-7ad9dd",
-          "title": "UNIT 3 — Logic · Gates · ALU",
+          "title": "Legacy Index",
           "parentId": null,
-          "hidden": false,
+          "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-unit-3-logic-gates-alu-7ad9dd",
           "resource": "ai/sections/cis224-midterm-logic-circuits-alu/sec-unit-3-logic-gates-alu-7ad9dd.json"
         }
@@ -2033,18 +2137,26 @@
     },
     {
       "id": "quiz6-stack-and-queue",
-      "title": "Quiz 6 · Stack & Queue",
+      "title": "Stack & Queue",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue",
       "resource": "ai/notes/quiz6-stack-and-queue.json",
-      "contentSha256": "11cbe60f5cd18df03f5db3d177e2a958124855680eb07c8afb398478321166b1",
+      "contentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
       "sections": [
         {
           "id": "sec-lifo",
-          "title": "Stack vs Queue",
+          "title": "Legacy Overview · Retired",
           "parentId": null,
-          "hidden": false,
+          "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-lifo",
           "resource": "ai/sections/quiz6-stack-and-queue/sec-lifo.json"
+        },
+        {
+          "id": "sec-ds-dimensions",
+          "title": "Framework Reference · Retired",
+          "parentId": null,
+          "hidden": true,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-ds-dimensions",
+          "resource": "ai/sections/quiz6-stack-and-queue/sec-ds-dimensions.json"
         },
         {
           "id": "sec-stack",
@@ -2056,7 +2168,7 @@
         },
         {
           "id": "sec-stack-operations",
-          "title": "Array Stack",
+          "title": "Array Implementation",
           "parentId": "sec-stack",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-stack-operations",
@@ -2096,7 +2208,7 @@
         },
         {
           "id": "sec-queue-array",
-          "title": "Array Queue",
+          "title": "Array Implementation",
           "parentId": "sec-queue",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-array",
@@ -2120,7 +2232,7 @@
         },
         {
           "id": "sec-queue-pseudocode",
-          "title": "Pseudocode",
+          "title": "Circular Queue Pseudocode · CLRS §10.1",
           "parentId": "sec-queue-circular",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-pseudocode",
@@ -2128,15 +2240,15 @@
         },
         {
           "id": "sec-queue-complexity",
-          "title": "Big-O",
-          "parentId": "sec-queue-array",
+          "title": "Time Complexity",
+          "parentId": "sec-queue",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-complexity",
           "resource": "ai/sections/quiz6-stack-and-queue/sec-queue-complexity.json"
         },
         {
           "id": "sec-queue-trap",
-          "title": "Head / Tail",
+          "title": "Head / Tail State Updates",
           "parentId": "sec-queue-circular",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-trap",
@@ -2144,31 +2256,39 @@
         },
         {
           "id": "sec-logical-vs-physical",
-          "title": "逻辑删除 ≠ 物理清空",
+          "title": "Logical Deletion · Legacy Reference",
           "parentId": null,
-          "hidden": false,
+          "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-logical-vs-physical",
           "resource": "ai/sections/quiz6-stack-and-queue/sec-logical-vs-physical.json"
         },
         {
           "id": "sec-explicit-state-update",
-          "title": "计算 ≠ 状态更新",
+          "title": "State Update · Legacy Reference",
           "parentId": null,
-          "hidden": false,
+          "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-explicit-state-update",
           "resource": "ai/sections/quiz6-stack-and-queue/sec-explicit-state-update.json"
         },
         {
-          "id": "sec-queue-boundary",
-          "title": "Reserved Slot / Capacity：Legacy Section",
+          "id": "sec-queue-linked",
+          "title": "Linked List Queue",
           "parentId": "sec-queue",
           "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-linked",
+          "resource": "ai/sections/quiz6-stack-and-queue/sec-queue-linked.json"
+        },
+        {
+          "id": "sec-queue-boundary",
+          "title": "Reserved Slot / Capacity · Legacy Section",
+          "parentId": "sec-queue",
+          "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-boundary",
           "resource": "ai/sections/quiz6-stack-and-queue/sec-queue-boundary.json"
         },
         {
           "id": "sec-queue-trap-answer",
-          "title": "Queue Head / Tail Answer：Legacy Section",
+          "title": "Queue Head / Tail Answer · Legacy Section",
           "parentId": "sec-queue",
           "hidden": true,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-trap-answer",
@@ -2181,7 +2301,7 @@
       "title": "Algorithms · Shared Pitfalls",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=algorithms-shared-pitfalls",
       "resource": "ai/notes/algorithms-shared-pitfalls.json",
-      "contentSha256": "18bba26e3b12aec52552747f6a515f94b45f77e9b7becf979908dcb446429c2e",
+      "contentSha256": "edd4b14c35b51dae7363cd54be8f68723ea0aee37c2957bac265622c275b82d3",
       "sections": [
         {
           "id": "sec-index-vs-value",
@@ -2193,7 +2313,7 @@
         },
         {
           "id": "sec-compute-vs-write",
-          "title": "Calculation ≠ State Update",
+          "title": "Hash Table · Initial Index ≠ Stored Entry",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=algorithms-shared-pitfalls&section=sec-compute-vs-write",
@@ -2214,7 +2334,7 @@
       "title": "CIS 223 · Sorting & Selection",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection",
       "resource": "ai/notes/cis223-sorting-selection.json",
-      "contentSha256": "526a7780d0c80c2a47e9746e995b06dd73e8f6138a3f05e0685cbc8dd86d3876",
+      "contentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
       "sections": [
         {
           "id": "sec-overview",
@@ -2223,6 +2343,14 @@
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-overview",
           "resource": "ai/sections/cis223-sorting-selection/sec-overview.json"
+        },
+        {
+          "id": "sec-runtime-analysis",
+          "title": "Running Time Analysis",
+          "parentId": "sec-overview",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-runtime-analysis",
+          "resource": "ai/sections/cis223-sorting-selection/sec-runtime-analysis.json"
         },
         {
           "id": "sec-comparison-sort",
@@ -2457,6 +2585,14 @@
           "resource": "ai/sections/cis223-sorting-selection/sec-selection.json"
         },
         {
+          "id": "sec-minmax-pairs",
+          "title": "Simultaneous Minimum and Maximum",
+          "parentId": "sec-selection",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-minmax-pairs",
+          "resource": "ai/sections/cis223-sorting-selection/sec-minmax-pairs.json"
+        },
+        {
           "id": "sec-quickselect",
           "title": "Quickselect",
           "parentId": "sec-selection",
@@ -2569,7 +2705,7 @@
       "title": "Calculus · Riemann Sums & Curves",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-calculus-riemann-curves",
       "resource": "ai/notes/node-calculus-riemann-curves.json",
-      "contentSha256": "7e5fd198a9c88e44ded353030828610eee201f213a7b0009c20a08115337f6a8",
+      "contentSha256": "a45f14fdebd79c90279687ac6fceea83bcbc9cffc4802d9abc4be8afde01f09f",
       "sections": [
         {
           "id": "sec-calc-riemann-endpoints-bounds",
@@ -2586,6 +2722,14 @@
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-calculus-riemann-curves&section=sec-calc-polar-series-dynamics",
           "resource": "ai/sections/node-calculus-riemann-curves/sec-calc-polar-series-dynamics.json"
+        },
+        {
+          "id": "sec-calc-arc-length",
+          "title": "Arc Length of Curves（曲线弧长）",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-calculus-riemann-curves&section=sec-calc-arc-length",
+          "resource": "ai/sections/node-calculus-riemann-curves/sec-calc-arc-length.json"
         }
       ]
     },
@@ -2594,7 +2738,7 @@
       "title": "Discrete Mathematics · Mathematical Logic & Set Theory",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-discrete-logic-set-theory",
       "resource": "ai/notes/node-discrete-logic-set-theory.json",
-      "contentSha256": "22517d5be93f394764ca7a606caa6f55bfe809a8167fa2142e2fb575e13c64d3",
+      "contentSha256": "ceaf556b085480a3575c5291f1fc37dad8437e3a711cdbe805b4ab0144eb4b09",
       "sections": [
         {
           "id": "sec-logic-propositions-connectives",
@@ -2763,14 +2907,14 @@
     },
     {
       "id": "quiz7-hash-tables",
-      "title": "Quiz 7 · Hash Tables",
+      "title": "Hash Table",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables",
       "resource": "ai/notes/quiz7-hash-tables.json",
-      "contentSha256": "c84fd66e5e9eb4870c56960983192a2e8835be86a8d2dfa3d7651c38ff45d67a",
+      "contentSha256": "841b2afcc63b8f07a5e9f63e7b98b5bb9e0627629088e05542a920880184f09d",
       "sections": [
         {
           "id": "sec-hash-model",
-          "title": "1. Structure",
+          "title": "Hash Table Structure",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&section=sec-hash-model",
@@ -2817,8 +2961,16 @@
           "resource": "ai/sections/quiz7-hash-tables/sec-lookup-flow.json"
         },
         {
+          "id": "sec-ds-dimensions",
+          "title": "Position in the Data Structure Framework",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&section=sec-ds-dimensions",
+          "resource": "ai/sections/quiz7-hash-tables/sec-ds-dimensions.json"
+        },
+        {
           "id": "sec-collision-notes",
-          "title": "2. Collision Resolution",
+          "title": "Collision Resolution",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&section=sec-collision-notes",
@@ -2898,7 +3050,7 @@
         },
         {
           "id": "sec-dictionary-operations",
-          "title": "3. Operations & Complexity (Application)",
+          "title": "Operations & Time Complexity",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&section=sec-dictionary-operations",
@@ -2906,7 +3058,7 @@
         },
         {
           "id": "sec-hash-complexity",
-          "title": "Big-O",
+          "title": "Time Complexity",
           "parentId": "sec-dictionary-operations",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&section=sec-hash-complexity",
@@ -2916,14 +3068,14 @@
     },
     {
       "id": "quiz8-study-notes",
-      "title": "Quiz 8 · Study Notes",
+      "title": "Algorithm Topics",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz8-study-notes",
       "resource": "ai/notes/quiz8-study-notes.json",
-      "contentSha256": "3881d08ec430c74eb65879d075e56a13706fa26af65fcb07e6731615210aac0f",
+      "contentSha256": "9b55ca869063c9c712134c6b1450bf17535ac88316205d943930451a689dd2e0",
       "sections": [
         {
           "id": "sec-quiz8-overview",
-          "title": "Quiz 8 · 记录入口",
+          "title": "Topic Intake",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz8-study-notes&section=sec-quiz8-overview",
@@ -3013,14 +3165,14 @@
     },
     {
       "id": "binary-search-trees",
-      "title": "BST",
+      "title": "Binary Search Tree",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees",
       "resource": "ai/notes/binary-search-trees.json",
-      "contentSha256": "0aba4c9f5dadfa66a6ac19fdddb6f667ac5901976f15d99317311d64aff13429",
+      "contentSha256": "be99f1b3823b5dba5d7d4cd419c061c072cfdd266372ca670f9fed706e201ad6",
       "sections": [
         {
           "id": "sec-bst-invariant-bounds",
-          "title": "Property",
+          "title": "BST Property",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees&section=sec-bst-invariant-bounds",
@@ -3043,8 +3195,16 @@
           "resource": "ai/sections/binary-search-trees/sec-bst-isbst-source.json"
         },
         {
+          "id": "sec-ds-dimensions",
+          "title": "Position in the Data Structure Framework",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees&section=sec-ds-dimensions",
+          "resource": "ai/sections/binary-search-trees/sec-ds-dimensions.json"
+        },
+        {
           "id": "sec-bst-inorder-traversal",
-          "title": "Tree Walk & Output",
+          "title": "Traversal & Output",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees&section=sec-bst-inorder-traversal",
@@ -3052,7 +3212,7 @@
         },
         {
           "id": "sec-bst-operations",
-          "title": "Basic Operations",
+          "title": "Operations & Algorithms",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees&section=sec-bst-operations",
@@ -3076,7 +3236,7 @@
         },
         {
           "id": "sec-bst-time-complexity",
-          "title": "Complexity",
+          "title": "Time & Space Complexity",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees&section=sec-bst-time-complexity",
@@ -3084,7 +3244,7 @@
         },
         {
           "id": "sec-bst-build-balanced",
-          "title": "buildBalanced",
+          "title": "Balanced Construction",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees&section=sec-bst-build-balanced",
@@ -3137,7 +3297,7 @@
       "title": "CIS 224 — Quiz 2 Exam Quick Reference",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-quiz2-exam-quick-reference",
       "resource": "ai/notes/cis224-quiz2-exam-quick-reference.json",
-      "contentSha256": "3ffe6c3c1d13162658f3eec51c8664a87d9ca496e3ad8ed4d6e2527c01914672",
+      "contentSha256": "8d958c768997640c57b95c1c0281ec3a85ff58c3f88153191ab7e0a88fcb8fa7",
       "sections": [
         {
           "id": "sec-c224-q2-router",
@@ -3303,10 +3463,10 @@
     },
     {
       "id": "cpu-cache-architecture",
-      "title": "CPU Cache Architecture",
+      "title": "Cache Architecture — Legacy Index",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture",
       "resource": "ai/notes/cpu-cache-architecture.json",
-      "contentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
+      "contentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
       "sections": [
         {
           "id": "sec-cc-fundamentals",
@@ -3536,14 +3696,14 @@
     },
     {
       "id": "data-structures-review",
-      "title": "Data Structure",
+      "title": "Data Structures · Java Review",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-review",
       "resource": "ai/notes/data-structures-review.json",
-      "contentSha256": "32c51303483e61a98c5a079e6d7e6c04b2317305ae7be21589a7516ae1d7c7f7",
+      "contentSha256": "60ff9479415cb1f3240cad67840ce5eb511f96003ba1e10877e87a5d83e88389",
       "sections": [
         {
           "id": "sec-ds-review-index",
-          "title": "Data Structure · 复习总入口",
+          "title": "Data Structures · Java Review",
           "parentId": null,
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-review&section=sec-ds-review-index",
@@ -3577,10 +3737,10 @@
     },
     {
       "id": "memory-hierarchy-locality",
-      "title": "Memory Hierarchy & Locality",
+      "title": "Memory Architecture",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality",
       "resource": "ai/notes/memory-hierarchy-locality.json",
-      "contentSha256": "d413eafd1e6640191ec1a780be87e89fec010ae2053be4ed562684ae3ba0ffbc",
+      "contentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
       "sections": [
         {
           "id": "sec-mh-design",
@@ -3709,6 +3869,62 @@
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-traversal",
           "resource": "ai/sections/memory-hierarchy-locality/sec-mh-traversal.json"
+        },
+        {
+          "id": "sec-memory-cache-structure",
+          "title": "Cache Structure & Organization",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-structure",
+          "resource": "ai/sections/memory-hierarchy-locality/sec-memory-cache-structure.json"
+        },
+        {
+          "id": "sec-memory-cache-geometry",
+          "title": "Cache Geometry",
+          "parentId": "sec-memory-cache-structure",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-geometry",
+          "resource": "ai/sections/memory-hierarchy-locality/sec-memory-cache-geometry.json"
+        },
+        {
+          "id": "sec-memory-cache-mapping",
+          "title": "Address Mapping",
+          "parentId": "sec-memory-cache-structure",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-mapping",
+          "resource": "ai/sections/memory-hierarchy-locality/sec-memory-cache-mapping.json"
+        },
+        {
+          "id": "sec-memory-cache-locality",
+          "title": "Locality",
+          "parentId": "sec-memory-cache-structure",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-locality",
+          "resource": "ai/sections/memory-hierarchy-locality/sec-memory-cache-locality.json"
+        },
+        {
+          "id": "sec-memory-cache-behavior",
+          "title": "Cache Hits, Misses & Replacement",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-behavior",
+          "resource": "ai/sections/memory-hierarchy-locality/sec-memory-cache-behavior.json"
+        },
+        {
+          "id": "sec-memory-cache-replacement",
+          "title": "Replacement Policies",
+          "parentId": "sec-memory-cache-behavior",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-replacement",
+          "resource": "ai/sections/memory-hierarchy-locality/sec-memory-cache-replacement.json"
+        },
+        {
+          "id": "sec-memory-cache-performance",
+          "title": "Cache Performance",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-performance",
+          "resource": "ai/sections/memory-hierarchy-locality/sec-memory-cache-performance.json"
         }
       ]
     },
@@ -3717,7 +3933,7 @@
       "title": "Parallel Execution Models & GPU",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-execution-models-gpu",
       "resource": "ai/notes/parallel-execution-models-gpu.json",
-      "contentSha256": "4f404e5b6ac58a5dc7560703e6a0b04365b6d0c839bd94a1a2d81cea9e4cbcb9",
+      "contentSha256": "90c771fe421a97f4ee6fb79ad4c784e1007d7a362d0f853d111a176f3dc7ffe1",
       "sections": [
         {
           "id": "sec-pe-taxonomy",
@@ -3800,6 +4016,14 @@
           "resource": "ai/sections/parallel-execution-models-gpu/sec-pe-gpu.json"
         },
         {
+          "id": "sec-pe-cpu-vs-gpu",
+          "title": "CPU vs GPU",
+          "parentId": "sec-pe-gpu",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-execution-models-gpu&section=sec-pe-cpu-vs-gpu",
+          "resource": "ai/sections/parallel-execution-models-gpu/sec-pe-cpu-vs-gpu.json"
+        },
+        {
           "id": "sec-pe-gpu-exec",
           "title": "Execution Model",
           "parentId": "sec-pe-gpu",
@@ -3846,7 +4070,7 @@
       "title": "Parallel Performance & Scalability",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability",
       "resource": "ai/notes/parallel-performance-scalability.json",
-      "contentSha256": "17cb8a6f05a18ff004c0bd67303bcc085fcda1bb24f9d98127fac7667ea16d10",
+      "contentSha256": "ef793e6b64a84d44beb78d712143f9f7b9b4c02d77d40f3987bd285a40a82ab3",
       "sections": [
         {
           "id": "sec-pp-work",
@@ -3967,6 +4191,911 @@
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability&section=sec-pp-limits",
           "resource": "ai/sections/parallel-performance-scalability/sec-pp-limits.json"
+        }
+      ]
+    },
+    {
+      "id": "computer-system-and-architecture",
+      "title": "Computer System & Computer Architecture",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=computer-system-and-architecture",
+      "resource": "ai/notes/computer-system-and-architecture.json",
+      "contentSha256": "6aa632a12b0386023f42d69f8c45fef46ad6ba94fdf3436ea269ea0f713ddebc",
+      "sections": [
+        {
+          "id": "sec-computer-system",
+          "title": "Computer System",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=computer-system-and-architecture&section=sec-computer-system",
+          "resource": "ai/sections/computer-system-and-architecture/sec-computer-system.json"
+        },
+        {
+          "id": "sec-computer-architecture",
+          "title": "Computer Architecture",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=computer-system-and-architecture&section=sec-computer-architecture",
+          "resource": "ai/sections/computer-system-and-architecture/sec-computer-architecture.json"
+        }
+      ]
+    },
+    {
+      "id": "cpu-processor",
+      "title": "CPU / Processor",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-processor",
+      "resource": "ai/notes/cpu-processor.json",
+      "contentSha256": "4bdd30bab6a643bb4cd1cf1a6e1945a01ab3ee681050697b4b405787ac2af890",
+      "sections": [
+        {
+          "id": "sec-cpu-structure",
+          "title": "CPU / Processor",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-processor&section=sec-cpu-structure",
+          "resource": "ai/sections/cpu-processor/sec-cpu-structure.json"
+        },
+        {
+          "id": "sec-logical-datapath-vs-physical-cpu",
+          "title": "Logical Datapath vs. Physical CPU",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-processor&section=sec-logical-datapath-vs-physical-cpu",
+          "resource": "ai/sections/cpu-processor/sec-logical-datapath-vs-physical-cpu.json"
+        }
+      ]
+    },
+    {
+      "id": "data-structures-concept-map",
+      "title": "Data Structure",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map",
+      "resource": "ai/notes/data-structures-concept-map.json",
+      "contentSha256": "99d849c0ae3e50071da5bb2f4e0bb4f0db6bb285a27e66d4a7f80c88a306e23e",
+      "sections": [
+        {
+          "id": "sec-ds-overview",
+          "title": "Data Structure · Five-Dimension Framework",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-overview",
+          "resource": "ai/sections/data-structures-concept-map/sec-ds-overview.json"
+        },
+        {
+          "id": "sec-ds-foundations",
+          "title": "1. Foundations",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-foundations",
+          "resource": "ai/sections/data-structures-concept-map/sec-ds-foundations.json"
+        },
+        {
+          "id": "sec-ds-adt",
+          "title": "2. ADT · Abstract Data Type",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-adt",
+          "resource": "ai/sections/data-structures-concept-map/sec-ds-adt.json"
+        },
+        {
+          "id": "sec-ds-hashset",
+          "title": "Java HashSet",
+          "parentId": "sec-ds-adt",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-hashset",
+          "resource": "ai/sections/data-structures-concept-map/sec-ds-hashset.json"
+        },
+        {
+          "id": "sec-ds-logical-structure",
+          "title": "3. Logical Structure",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-logical-structure",
+          "resource": "ai/sections/data-structures-concept-map/sec-ds-logical-structure.json"
+        },
+        {
+          "id": "sec-ds-representation",
+          "title": "4. Implementation / Representation",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-representation",
+          "resource": "ai/sections/data-structures-concept-map/sec-ds-representation.json"
+        },
+        {
+          "id": "sec-ds-operations-performance",
+          "title": "5. Operations / Performance",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-operations-performance",
+          "resource": "ai/sections/data-structures-concept-map/sec-ds-operations-performance.json"
+        },
+        {
+          "id": "sec-ds-space-overhead-locality",
+          "title": "Space Complexity · Memory Overhead · Cache Locality",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-space-overhead-locality",
+          "resource": "ai/sections/data-structures-concept-map/sec-ds-space-overhead-locality.json"
+        },
+        {
+          "id": "sec-ds-related-notes",
+          "title": "Related Notes · Deep Dives",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-related-notes",
+          "resource": "ai/sections/data-structures-concept-map/sec-ds-related-notes.json"
+        }
+      ]
+    },
+    {
+      "id": "datapath-architecture",
+      "title": "Datapath",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture",
+      "resource": "ai/notes/datapath-architecture.json",
+      "contentSha256": "4193b15931e7571a18cd36bb38ce8f23638725055f9bb250cac889efa0c24f05",
+      "sections": [
+        {
+          "id": "sec-datapath-five-components",
+          "title": "Five Components",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-five-components",
+          "resource": "ai/sections/datapath-architecture/sec-datapath-five-components.json"
+        },
+        {
+          "id": "sec-datapath-five-steps",
+          "title": "Five Steps — F / D / E / M / W",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-five-steps",
+          "resource": "ai/sections/datapath-architecture/sec-datapath-five-steps.json"
+        },
+        {
+          "id": "sec-datapath-instruction-behavior",
+          "title": "Instruction Behavior",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-instruction-behavior",
+          "resource": "ai/sections/datapath-architecture/sec-datapath-instruction-behavior.json"
+        },
+        {
+          "id": "sec-datapath-branch-mux",
+          "title": "Branch MUX",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-branch-mux",
+          "resource": "ai/sections/datapath-architecture/sec-datapath-branch-mux.json"
+        },
+        {
+          "id": "sec-datapath-pipeline",
+          "title": "Pipeline",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-pipeline",
+          "resource": "ai/sections/datapath-architecture/sec-datapath-pipeline.json"
+        },
+        {
+          "id": "sec-datapath-physical-boundary",
+          "title": "Logical Datapath vs. Physical CPU",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-physical-boundary",
+          "resource": "ai/sections/datapath-architecture/sec-datapath-physical-boundary.json"
+        }
+      ]
+    },
+    {
+      "id": "error-detection-correction",
+      "title": "Error Detection & Correction",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction",
+      "resource": "ai/notes/error-detection-correction.json",
+      "contentSha256": "23bf17d44bd7dd32603e4b66559c06fa0417a552a9eab1dfb46c4a6f515ad4b4",
+      "sections": [
+        {
+          "id": "sec-foundation",
+          "title": "Foundation",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-foundation",
+          "resource": "ai/sections/error-detection-correction/sec-foundation.json"
+        },
+        {
+          "id": "sec-bit-errors",
+          "title": "Bit Errors & Data Integrity",
+          "parentId": "sec-foundation",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-bit-errors",
+          "resource": "ai/sections/error-detection-correction/sec-bit-errors.json"
+        },
+        {
+          "id": "sec-even-parity",
+          "title": "Even Parity",
+          "parentId": "sec-foundation",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-even-parity",
+          "resource": "ai/sections/error-detection-correction/sec-even-parity.json"
+        },
+        {
+          "id": "sec-hamming-code",
+          "title": "Hamming Code",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-hamming-code",
+          "resource": "ai/sections/error-detection-correction/sec-hamming-code.json"
+        },
+        {
+          "id": "sec-hamming-12-8-overview",
+          "title": "Hamming(12,8)",
+          "parentId": "sec-hamming-code",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-hamming-12-8-overview",
+          "resource": "ai/sections/error-detection-correction/sec-hamming-12-8-overview.json"
+        },
+        {
+          "id": "sec-hamming-12-8",
+          "title": "Encoding",
+          "parentId": "sec-hamming-12-8-overview",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-hamming-12-8",
+          "resource": "ai/sections/error-detection-correction/sec-hamming-12-8.json"
+        },
+        {
+          "id": "sec-syndrome-correction",
+          "title": "Decoding",
+          "parentId": "sec-hamming-12-8-overview",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-syndrome-correction",
+          "resource": "ai/sections/error-detection-correction/sec-syndrome-correction.json"
+        },
+        {
+          "id": "sec-secded",
+          "title": "Extended Hamming Code — SECDED",
+          "parentId": "sec-hamming-code",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-secded",
+          "resource": "ai/sections/error-detection-correction/sec-secded.json"
+        },
+        {
+          "id": "sec-hamming-distance",
+          "title": "Error-Correction Capability — Hamming Distance",
+          "parentId": "sec-hamming-code",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-hamming-distance",
+          "resource": "ai/sections/error-detection-correction/sec-hamming-distance.json"
+        }
+      ]
+    },
+    {
+      "id": "graph-algorithms",
+      "title": "Graph",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms",
+      "resource": "ai/notes/graph-algorithms.json",
+      "contentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+      "sections": [
+        {
+          "id": "sec-graph-fundamentals",
+          "title": "Graph Fundamentals",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-fundamentals",
+          "resource": "ai/sections/graph-algorithms/sec-graph-fundamentals.json"
+        },
+        {
+          "id": "sec-vertex-attributes",
+          "title": "Vertex Attributes",
+          "parentId": "sec-graph-fundamentals",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-vertex-attributes",
+          "resource": "ai/sections/graph-algorithms/sec-vertex-attributes.json"
+        },
+        {
+          "id": "sec-graph-structure",
+          "title": "Graph Structure",
+          "parentId": "sec-graph-fundamentals",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-structure",
+          "resource": "ai/sections/graph-algorithms/sec-graph-structure.json"
+        },
+        {
+          "id": "sec-graph-paths-connectivity",
+          "title": "Paths & Connectivity",
+          "parentId": "sec-graph-fundamentals",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-paths-connectivity",
+          "resource": "ai/sections/graph-algorithms/sec-graph-paths-connectivity.json"
+        },
+        {
+          "id": "sec-graph-representation",
+          "title": "Storage Representation & Complexity",
+          "parentId": "sec-graph-fundamentals",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-representation",
+          "resource": "ai/sections/graph-algorithms/sec-graph-representation.json"
+        },
+        {
+          "id": "sec-ds-dimensions",
+          "title": "Position in the Data Structure Framework",
+          "parentId": "sec-graph-fundamentals",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-ds-dimensions",
+          "resource": "ai/sections/graph-algorithms/sec-ds-dimensions.json"
+        },
+        {
+          "id": "sec-graph-algorithms",
+          "title": "Graph Algorithms",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-algorithms",
+          "resource": "ai/sections/graph-algorithms/sec-graph-algorithms.json"
+        },
+        {
+          "id": "sec-graph-traversal",
+          "title": "Graph Traversal",
+          "parentId": "sec-graph-algorithms",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-traversal",
+          "resource": "ai/sections/graph-algorithms/sec-graph-traversal.json"
+        },
+        {
+          "id": "sec-bfs",
+          "title": "Breadth-First Search (BFS) · Traversal",
+          "parentId": "sec-graph-traversal",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-bfs",
+          "resource": "ai/sections/graph-algorithms/sec-bfs.json"
+        },
+        {
+          "id": "sec-dfs",
+          "title": "Depth-First Search (DFS) · Traversal",
+          "parentId": "sec-graph-traversal",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-dfs",
+          "resource": "ai/sections/graph-algorithms/sec-dfs.json"
+        },
+        {
+          "id": "sec-graph-java-implementation",
+          "title": "Implementation · BFS & DFS in Java",
+          "parentId": "sec-graph-traversal",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-java-implementation",
+          "resource": "ai/sections/graph-algorithms/sec-graph-java-implementation.json"
+        },
+        {
+          "id": "sec-minimum-spanning-trees",
+          "title": "Minimum Spanning Trees",
+          "parentId": "sec-graph-algorithms",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-minimum-spanning-trees",
+          "resource": "ai/sections/graph-algorithms/sec-minimum-spanning-trees.json"
+        },
+        {
+          "id": "sec-mst-fundamentals",
+          "title": "MST Fundamentals",
+          "parentId": "sec-minimum-spanning-trees",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-mst-fundamentals",
+          "resource": "ai/sections/graph-algorithms/sec-mst-fundamentals.json"
+        },
+        {
+          "id": "sec-kruskal",
+          "title": "Kruskal",
+          "parentId": "sec-minimum-spanning-trees",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-kruskal",
+          "resource": "ai/sections/graph-algorithms/sec-kruskal.json"
+        },
+        {
+          "id": "sec-union-find",
+          "title": "Disjoint Set / Union-Find 并查集",
+          "parentId": "sec-kruskal",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-union-find",
+          "resource": "ai/sections/graph-algorithms/sec-union-find.json"
+        },
+        {
+          "id": "sec-prim",
+          "title": "Prim",
+          "parentId": "sec-minimum-spanning-trees",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-prim",
+          "resource": "ai/sections/graph-algorithms/sec-prim.json"
+        },
+        {
+          "id": "sec-shortest-paths",
+          "title": "Shortest Paths",
+          "parentId": "sec-graph-algorithms",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-shortest-paths",
+          "resource": "ai/sections/graph-algorithms/sec-shortest-paths.json"
+        },
+        {
+          "id": "sec-frontier-optimization",
+          "title": "2. Frontier Optimization",
+          "parentId": "sec-shortest-paths",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-frontier-optimization",
+          "resource": "ai/sections/graph-algorithms/sec-frontier-optimization.json"
+        },
+        {
+          "id": "sec-spfa",
+          "title": "Queue-based Bellman-Ford (SPFA)",
+          "parentId": "sec-frontier-optimization",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-spfa",
+          "resource": "ai/sections/graph-algorithms/sec-spfa.json"
+        },
+        {
+          "id": "sec-quiz-code-cues",
+          "title": "Quiz code cues",
+          "parentId": "sec-shortest-paths",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-quiz-code-cues",
+          "resource": "ai/sections/graph-algorithms/sec-quiz-code-cues.json"
+        },
+        {
+          "id": "sec-negative-weight-directed-cycle",
+          "title": "Negative-Weight Directed Cycle",
+          "parentId": "sec-shortest-paths",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-negative-weight-directed-cycle",
+          "resource": "ai/sections/graph-algorithms/sec-negative-weight-directed-cycle.json"
+        },
+        {
+          "id": "sec-dag-shortest-paths",
+          "title": "DAG Shortest Paths",
+          "parentId": "sec-shortest-paths",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-dag-shortest-paths",
+          "resource": "ai/sections/graph-algorithms/sec-dag-shortest-paths.json"
+        },
+        {
+          "id": "sec-topological-sort",
+          "title": "Topological Sort",
+          "parentId": "sec-graph-algorithms",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-topological-sort",
+          "resource": "ai/sections/graph-algorithms/sec-topological-sort.json"
+        },
+        {
+          "id": "sec-scc",
+          "title": "Strongly Connected Components (SCC)",
+          "parentId": "sec-graph-algorithms",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-scc",
+          "resource": "ai/sections/graph-algorithms/sec-scc.json"
+        }
+      ]
+    },
+    {
+      "id": "instruction-set-architecture-risc-v",
+      "title": "ISA / RISC-V",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v",
+      "resource": "ai/notes/instruction-set-architecture-risc-v.json",
+      "contentSha256": "b07c1ad6f0ff5b60d6618deb029b7be0c8e03efa18c5a2911a1e7cfd171cb438",
+      "sections": [
+        {
+          "id": "sec-isa",
+          "title": "ISA",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-isa",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-isa.json"
+        },
+        {
+          "id": "sec-isa-design-styles",
+          "title": "ISA Design Styles",
+          "parentId": "sec-isa",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-isa-design-styles",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-isa-design-styles.json"
+        },
+        {
+          "id": "sec-isa-microarchitecture",
+          "title": "ISA vs Microarchitecture",
+          "parentId": "sec-isa",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-isa-microarchitecture",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-isa-microarchitecture.json"
+        },
+        {
+          "id": "sec-isa-families",
+          "title": "ISA Families",
+          "parentId": "sec-isa",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-isa-families",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-isa-families.json"
+        },
+        {
+          "id": "sec-x86-64",
+          "title": "x86-64 · $\\scriptscriptstyle\\text{CISC}$",
+          "parentId": "sec-isa-families",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-x86-64",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-x86-64.json"
+        },
+        {
+          "id": "sec-arm",
+          "title": "Arm（ARMv8） · $\\scriptscriptstyle\\text{RISC}$",
+          "parentId": "sec-isa-families",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-arm",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-arm.json"
+        },
+        {
+          "id": "sec-risc-v",
+          "title": "RISC-V · $\\scriptscriptstyle\\text{RISC}$",
+          "parentId": "sec-isa-families",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-risc-v",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-risc-v.json"
+        },
+        {
+          "id": "sec-risc-v-base",
+          "title": "Base ISA",
+          "parentId": "sec-risc-v",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-risc-v-base",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-risc-v-base.json"
+        },
+        {
+          "id": "sec-risc-v-extensions",
+          "title": "Optional Extensions",
+          "parentId": "sec-risc-v",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-risc-v-extensions",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-risc-v-extensions.json"
+        },
+        {
+          "id": "sec-rv64i",
+          "title": "RV64I",
+          "parentId": "sec-risc-v",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-rv64i",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-rv64i.json"
+        },
+        {
+          "id": "sec-rv64i-assembly",
+          "title": "Assembly Language",
+          "parentId": "sec-rv64i",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-rv64i-assembly",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-rv64i-assembly.json"
+        },
+        {
+          "id": "sec-rv64i-array-addressing",
+          "title": "Array Addressing",
+          "parentId": "sec-rv64i-assembly",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-rv64i-array-addressing",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-rv64i-array-addressing.json"
+        },
+        {
+          "id": "sec-risc-v-toolchain",
+          "title": "Compiler / Toolchain",
+          "parentId": "sec-risc-v",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-risc-v-toolchain",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-risc-v-toolchain.json"
+        },
+        {
+          "id": "sec-risc-v-openness",
+          "title": "Openness & Compatibility",
+          "parentId": "sec-isa",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-risc-v-openness",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-risc-v-openness.json"
+        },
+        {
+          "id": "sec-hardware-context",
+          "title": "Parallelism / Hardware Context",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-hardware-context",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-hardware-context.json"
+        },
+        {
+          "id": "sec-recycle-bin",
+          "title": "Recycle Bin",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-recycle-bin",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-recycle-bin.json"
+        },
+        {
+          "id": "sec-stack-frame",
+          "title": "Stack Frame",
+          "parentId": "sec-recycle-bin",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-stack-frame",
+          "resource": "ai/sections/instruction-set-architecture-risc-v/sec-stack-frame.json"
+        }
+      ]
+    },
+    {
+      "id": "node-circular-arc-length",
+      "title": "Circular Arc Length（圆弧长）",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-circular-arc-length",
+      "resource": "ai/notes/node-circular-arc-length.json",
+      "contentSha256": "d60daa77059e35215fdbfd62c618b7487c84b57daa9f20cf4937f7360873453a",
+      "sections": [
+        {
+          "id": "sec-circular-arc-length",
+          "title": "Circular Arc Length（圆弧长）",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-circular-arc-length&section=sec-circular-arc-length",
+          "resource": "ai/sections/node-circular-arc-length/sec-circular-arc-length.json"
+        }
+      ]
+    },
+    {
+      "id": "node-cubic-equations",
+      "title": "Cubic Equations（Cardano 三次方程求根）",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-cubic-equations",
+      "resource": "ai/notes/node-cubic-equations.json",
+      "contentSha256": "2529ae702b9534b8c620d697893be499b38d402fe53f4818e0526edf1e9c6f64",
+      "sections": [
+        {
+          "id": "sec-cubic-cardano-core",
+          "title": "Cubic Equations（Cardano 三次方程求根）",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-cubic-equations&section=sec-cubic-cardano-core",
+          "resource": "ai/sections/node-cubic-equations/sec-cubic-cardano-core.json"
+        }
+      ]
+    },
+    {
+      "id": "node-inequalities-foundation",
+      "title": "Inequalities（不等式）",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-inequalities-foundation",
+      "resource": "ai/notes/node-inequalities-foundation.json",
+      "contentSha256": "ccbc41398383dcd5893f0b7b111f9141ae8988cf1675bc7e9f645d3c1e88179c",
+      "sections": [
+        {
+          "id": "sec-inequalities-difference",
+          "title": "Comparison via Difference｜差值比较",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-inequalities-foundation&section=sec-inequalities-difference",
+          "resource": "ai/sections/node-inequalities-foundation/sec-inequalities-difference.json"
+        },
+        {
+          "id": "sec-inequalities-square-bound",
+          "title": "Square Bound｜平方非负与上界",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-inequalities-foundation&section=sec-inequalities-square-bound",
+          "resource": "ai/sections/node-inequalities-foundation/sec-inequalities-square-bound.json"
+        },
+        {
+          "id": "sec-inequalities-am-gm",
+          "title": "AM-GM Inequality（算术几何平均不等式）",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-inequalities-foundation&section=sec-inequalities-am-gm",
+          "resource": "ai/sections/node-inequalities-foundation/sec-inequalities-am-gm.json"
+        }
+      ]
+    },
+    {
+      "id": "node-integration-formulas",
+      "title": "Integration Formulas（常用积分公式）",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-integration-formulas",
+      "resource": "ai/notes/node-integration-formulas.json",
+      "contentSha256": "0f0eb9b8fe3475561e251bac7524d58222dff833034a44c2147a174398575f26",
+      "sections": [
+        {
+          "id": "sec-integration-formulas-core",
+          "title": "Integration Formulas（常用积分公式）",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-integration-formulas&section=sec-integration-formulas-core",
+          "resource": "ai/sections/node-integration-formulas/sec-integration-formulas-core.json"
+        }
+      ]
+    },
+    {
+      "id": "node-prime-numbers",
+      "title": "Prime Numbers（质数）",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-prime-numbers",
+      "resource": "ai/notes/node-prime-numbers.json",
+      "contentSha256": "a9ff2ff059490c6750a77741ff5b45fea7038e5bae4fbe07e2c34eb459e4b689",
+      "sections": [
+        {
+          "id": "sec-prime-numbers-core",
+          "title": "Prime Numbers（质数）",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-prime-numbers&section=sec-prime-numbers-core",
+          "resource": "ai/sections/node-prime-numbers/sec-prime-numbers-core.json"
+        }
+      ]
+    },
+    {
+      "id": "node-quadratic-equations",
+      "title": "Quadratic Equations（二次方程）",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-quadratic-equations",
+      "resource": "ai/notes/node-quadratic-equations.json",
+      "contentSha256": "4847bd05ee10e2180236f82075ad174e1d19d765625717a7e2de218f3b3429cd",
+      "sections": [
+        {
+          "id": "sec-quadratic-equations-core",
+          "title": "Quadratic Equations（二次方程）",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-quadratic-equations&section=sec-quadratic-equations-core",
+          "resource": "ai/sections/node-quadratic-equations/sec-quadratic-equations-core.json"
+        }
+      ]
+    },
+    {
+      "id": "node-special-right-triangles",
+      "title": "Special Right Triangles（特殊直角三角形）",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-special-right-triangles",
+      "resource": "ai/notes/node-special-right-triangles.json",
+      "contentSha256": "11650003b42f003b68740d4c5c9662f972c1ee3ed800fc60d72eeb81b29c7b13",
+      "sections": [
+        {
+          "id": "sec-special-right-triangles",
+          "title": "Special Right Triangles（特殊直角三角形）",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-special-right-triangles&section=sec-special-right-triangles",
+          "resource": "ai/sections/node-special-right-triangles/sec-special-right-triangles.json"
+        }
+      ]
+    },
+    {
+      "id": "node-symmetric-matrix",
+      "title": "Symmetric Matrix",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-symmetric-matrix",
+      "resource": "ai/notes/node-symmetric-matrix.json",
+      "contentSha256": "4488d92f5d2ca21ec866049f1281e01aba2f395edbbe709b049959c3ce60bffb",
+      "sections": [
+        {
+          "id": "sec-definition",
+          "title": "Definition",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-symmetric-matrix&section=sec-definition",
+          "resource": "ai/sections/node-symmetric-matrix/sec-definition.json"
+        },
+        {
+          "id": "sec-example",
+          "title": "Example",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-symmetric-matrix&section=sec-example",
+          "resource": "ai/sections/node-symmetric-matrix/sec-example.json"
+        },
+        {
+          "id": "sec-graph-application",
+          "title": "Graph Application",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-symmetric-matrix&section=sec-graph-application",
+          "resource": "ai/sections/node-symmetric-matrix/sec-graph-application.json"
+        }
+      ]
+    },
+    {
+      "id": "quiz10-algorithm-design-techniques",
+      "title": "Algorithm Design Techniques",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques",
+      "resource": "ai/notes/quiz10-algorithm-design-techniques.json",
+      "contentSha256": "475a0d3565206fda30ecc82ed4369791fe23b6daa3c2d1861eacbd062d21ffdd",
+      "sections": [
+        {
+          "id": "sec-q10-divide-conquer",
+          "title": "Divide-and-Conquer",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-divide-conquer",
+          "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-divide-conquer.json"
+        },
+        {
+          "id": "sec-q10-core-pattern-recurrence",
+          "title": "Core Pattern & Recurrence",
+          "parentId": "sec-q10-divide-conquer",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-core-pattern-recurrence",
+          "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-core-pattern-recurrence.json"
+        },
+        {
+          "id": "sec-q10-binary-search",
+          "title": "Binary Search",
+          "parentId": "sec-q10-divide-conquer",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-binary-search",
+          "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-binary-search.json"
+        },
+        {
+          "id": "sec-q10-fast-exponentiation",
+          "title": "Fast Exponentiation",
+          "parentId": "sec-q10-divide-conquer",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-fast-exponentiation",
+          "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-fast-exponentiation.json"
+        },
+        {
+          "id": "sec-q10-maximum-subarray",
+          "title": "Maximum Subarray",
+          "parentId": "sec-q10-divide-conquer",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-maximum-subarray",
+          "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-maximum-subarray.json"
+        },
+        {
+          "id": "sec-q10-dynamic-programming",
+          "title": "Dynamic Programming",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-dynamic-programming",
+          "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-dynamic-programming.json"
+        },
+        {
+          "id": "sec-q10-greedy-algorithms",
+          "title": "Greedy Algorithms",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-greedy-algorithms",
+          "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-greedy-algorithms.json"
+        }
+      ]
+    },
+    {
+      "id": "reliability",
+      "title": "Reliability",
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability",
+      "resource": "ai/notes/reliability.json",
+      "contentSha256": "93856121934535e4790bae3c397a4161ab4e76d7223e6de03d3506d4e35a9121",
+      "sections": [
+        {
+          "id": "sec-reliability-metrics",
+          "title": "Reliability Metrics",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-reliability-metrics",
+          "resource": "ai/sections/reliability/sec-reliability-metrics.json"
+        },
+        {
+          "id": "sec-reliability-formulas",
+          "title": "MTTF",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-reliability-formulas",
+          "resource": "ai/sections/reliability/sec-reliability-formulas.json"
+        },
+        {
+          "id": "sec-availability-downtime",
+          "title": "Availability & Downtime",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-availability-downtime",
+          "resource": "ai/sections/reliability/sec-availability-downtime.json"
+        },
+        {
+          "id": "sec-raid-capacity",
+          "title": "RAID Capacity",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-raid-capacity",
+          "resource": "ai/sections/reliability/sec-raid-capacity.json"
+        },
+        {
+          "id": "sec-disk-failure-tolerance",
+          "title": "Disk Failure Tolerance",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-disk-failure-tolerance",
+          "resource": "ai/sections/reliability/sec-disk-failure-tolerance.json"
+        },
+        {
+          "id": "sec-raid-parity-recovery",
+          "title": "RAID Parity & Recovery",
+          "parentId": null,
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-raid-parity-recovery",
+          "resource": "ai/sections/reliability/sec-raid-parity-recovery.json"
         }
       ]
     }

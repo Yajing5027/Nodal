@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-mst-fundamentals",
+  "title": "MST Fundamentals",
+  "parentId": "sec-minimum-spanning-trees",
+  "hidden": false,
+  "markdown": "\n### MST Fundamentals\n\n- **Subgraph 子图**：由原图的部分或全部顶点和边组成，不要求覆盖和连通\n- **Spanning Subgraph 生成子图**：覆盖原图所有顶点\n- **Spanning Tree 生成树**：覆盖并连通所有顶点，且无环\n- **Minimum Spanning Tree 最小生成树**：Edge Weight 总和最小的生成树\n\n- **易错点** — 标准 MST 的无向图定义与课堂对 directed spanning structure 的广义表述不同；原 Poll 按老师口径判断 → [练习 · Directed MST](https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&mode=practice&section=sec-mst-fundamentals&question=cis223-mst-directed-poll-v1)\n- **易错点** — 最小总权重不代表边集合唯一；不同生成树可能具有相同最小总权重 → [练习 · MST Uniqueness](https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&mode=practice&section=sec-mst-fundamentals&question=cis223-mst-uniqueness-v1)\n- **易错点** — 所有生成树都有 |V|−1 条边 → 统一加常数使每棵树的总权重增加相同数值，最优边集合不变 → [练习 · Uniform Weight Shift](https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&mode=practice&section=sec-mst-fundamentals&question=cis223-mst-uniform-weight-shift-v1)\n\n**MST vs. Shortest Paths**\n\n- **MST**：连接所有顶点的整体总权重最小\n- **Shortest Paths**：两点之间的路径权重最小\n\n**Kruskal vs. Prim**：Edge-based vs. Vertex-based；Forest vs. Single Growing Tree；Union-Find + Edge PQ vs. Vertex PQ",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+  "contentSha256": "d481289d4b772eb07cc567ac991de078dcf297168f86dfc1e16964340746c7d7",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-mst-fundamentals"
+}

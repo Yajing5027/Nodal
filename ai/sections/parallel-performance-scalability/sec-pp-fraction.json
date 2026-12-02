@@ -6,11 +6,11 @@
   "title": "Parallel Fraction & Serial Bottleneck",
   "parentId": "sec-pp-work",
   "hidden": false,
-  "markdown": "#### Parallel Fraction & Serial Bottleneck",
+  "markdown": "##### Parallel Fraction & Serial Bottleneck\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-performance-scalability.md",
-  "noteContentSha256": "17cb8a6f05a18ff004c0bd67303bcc085fcda1bb24f9d98127fac7667ea16d10",
-  "contentSha256": "9fec178cf0c82a0a4a710a8bb1d8d7ff2e90620b4189aaf31c10a9bb2ff1730a",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ef793e6b64a84d44beb78d712143f9f7b9b4c02d77d40f3987bd285a40a82ab3",
+  "contentSha256": "beed13b995fb01da033ab0750174ba52f3cbfa26f0018ef6b137047794ac6cb5",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability&section=sec-pp-fraction"
 }

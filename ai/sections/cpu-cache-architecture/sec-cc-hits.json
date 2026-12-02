@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-hits",
   "title": "Hits & Misses",
   "parentId": "sec-cc-fundamentals",
   "hidden": false,
-  "markdown": "#### Hits & Misses",
+  "markdown": "#### Hits & Misses\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-behavior); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "b879b677cae624cff424e74f28d92f82c16d4562f0f257abd05591d54da4d9d7",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "75a6c0a35b4cb71bad6f388d92fd1602e4be65e91a8905bb467729706f3c1a5e",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-hits"
 }

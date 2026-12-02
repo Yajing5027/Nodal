@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-kruskal",
+  "title": "Kruskal",
+  "parentId": "sec-minimum-spanning-trees",
+  "hidden": false,
+  "markdown": "\n### Kruskal\n\n- 按 Edge Weight 从小到大选边，跳过会形成 Cycle 的 Edge\n- **Priority Queue**：初始存放所有 Edges，按 Edge Weight 取出最小边",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+  "contentSha256": "95f41efc13e496a9e793b39af1996b1f7350064ac472ab614356af9ee5e2a3d0",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-kruskal"
+}

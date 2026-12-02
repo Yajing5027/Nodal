@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "error-detection-correction",
+  "noteTitle": "Error Detection & Correction",
+  "id": "sec-bit-errors",
+  "title": "Bit Errors & Data Integrity",
+  "parentId": "sec-foundation",
+  "hidden": false,
+  "markdown": "### Bit Errors & Data Integrity\n\n- Bit flip：存储/传输中 `0 ↔ 1`\n- Redundancy：额外 bits → detect / correct；无 Redundancy 时，错误后仍可能形成合法 bit pattern，接收端无法判断数据已变化",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/error-detection-correction.md",
+  "noteContentSha256": "23bf17d44bd7dd32603e4b66559c06fa0417a552a9eab1dfb46c4a6f515ad4b4",
+  "contentSha256": "b711ec49e6faf3e6bc4589d00c9d1482e37d743623ab47605513a2b938619673",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-bit-errors"
+}

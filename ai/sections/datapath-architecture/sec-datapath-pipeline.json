@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "datapath-architecture",
+  "noteTitle": "Datapath",
+  "id": "sec-datapath-pipeline",
+  "title": "Pipeline",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "## Pipeline\n\nPipelining overlaps multiple instructions by placing them in different stages during the same cycle\n\n- The five stages are **F → D → E → M → W**\n- With \\(n\\) instructions and \\(k\\) stages, an ideal pipeline takes \\(n+k-1\\) cycles, assuming one new instruction enters per cycle, every stage takes one cycle, and there are no stalls\n- Pipelining increases **throughput**; it does not inherently reduce the **latency** of one instruction\n\n**Hazards**\n\n- **Structural Hazard** — instructions compete for the same hardware resource\n- **Data Hazard (RAW)** — a later instruction needs a value that is not ready; use Forwarding or Stall\n- **Load-use** — when a dependent instruction immediately follows `lw`, the course pipeline with Forwarding still needs one bubble\n- **Control Hazard** — the next instruction path depends on a branch; a taken branch with a not-taken prediction flushes two younger instructions\n\nDetailed branch-prediction and speculation exam material remains in [CPU Performance, Pipeline & Prediction](nodal://note/cis224-midterm-cpu-performance-pipeline/sec-clock-prediction-speculation-61f465)",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/datapath-architecture.md",
+  "noteContentSha256": "4193b15931e7571a18cd36bb38ce8f23638725055f9bb250cac889efa0c24f05",
+  "contentSha256": "9c3fb9bf6325de5a68729aba78a943984b750de984dffeeeb8f1d617d6d8560e",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-pipeline"
+}

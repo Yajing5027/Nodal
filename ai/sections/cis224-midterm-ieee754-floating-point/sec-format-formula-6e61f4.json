@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cis224-midterm-ieee754-floating-point",
-  "noteTitle": "IEEE 754 Floating Point & Precision",
+  "noteTitle": "IEEE 754 — Legacy Redirect",
   "id": "sec-format-formula-6e61f4",
   "title": "Format / Formula",
   "parentId": null,
   "hidden": false,
-  "markdown": "##### Format / Formula\n\n• S | E | F = Sign (1 bit) | Exponent (5 bits) | Fraction (10 bits)\n\n  ◦ 共 16 bits；Bias = 15\n\n• Sign Bit (S)：0 - Positive；1 - Negative\n\n• Exponent (E) 指数：E=1–30 Stored Exponent；e=E−15 Real Exponent\n\n• Normalized 规格化：Value = (−1)ˢ × 1.F₂ × 2ᴱ⁻¹⁵；Hidden 1 隐藏的 1 不存入 F\n",
+  "markdown": "### Format / Formula\n\nS | E | F = Sign (1 bit) | Exponent (5 bits) | Fraction (10 bits)；Bias = 15\n\n(−1)ˢ × 1.F₂ × 2ᴱ⁻¹⁵\n\nCurrent content → [Number Representation](nodal://note/cis224-midterm-bits-integers-bitwise/sec-format-formula-6e61f4)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-ieee754-floating-point.md",
-  "noteContentSha256": "bd395a2c1b97deb6156201386c37de5a820e7240ac47a51529dbd07f48fadc7a",
-  "contentSha256": "4e3b0a9039a4cb97d2ce7b40661144dc20d5ce315f545245556bec11bd0ced82",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "0ee9e01463859086d29be0e0d3dda554c78fb1921da68f74831a4a8034b1912e",
+  "contentSha256": "ed89988ab924cd6bb23fcf697aad666b421f7688b1ad7827b0a378ec1f5c241f",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-format-formula-6e61f4"
 }

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "node-inequalities-foundation",
+  "noteTitle": "Inequalities（不等式）",
+  "id": "sec-inequalities-square-bound",
+  "title": "Square Bound｜平方非负与上界",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "\n### Square Bound｜平方非负与上界\n\n$$\n(a-b)^2\\ge0\\iff2ab\\le a^2+b^2\n$$\n\n$$\n(a+b)^2\\le2(a^2+b^2)\n$$\n\n两边非负时可平方；直角三角形 $a^2+b^2=c^2$，所以 $a+b\\le c\\sqrt2$，在 $a=b$ 时取等号",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/node-inequalities-foundation.md",
+  "noteContentSha256": "ccbc41398383dcd5893f0b7b111f9141ae8988cf1675bc7e9f645d3c1e88179c",
+  "contentSha256": "50d3e819315f5e9e4aa2d037cfc1501d420284ed2323b10801ef3f6f1268b164",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-inequalities-foundation&section=sec-inequalities-square-bound"
+}

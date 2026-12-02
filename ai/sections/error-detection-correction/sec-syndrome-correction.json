@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "error-detection-correction",
+  "noteTitle": "Error Detection & Correction",
+  "id": "sec-syndrome-correction",
+  "title": "Decoding",
+  "parentId": "sec-hamming-12-8-overview",
+  "hidden": false,
+  "markdown": "### Decoding\n\n- **Parity Check**：`Σ1` 偶0Pass 奇1Fail → `S8 S4 S2 S1` 组成 4-bit Syndrome\n\n$\\color{gray}{\\footnotesize \\textsf{S}_{2^n}\\ne\\textsf{P}_{2^n}\\quad\\vert\\quad\\textsf{S}_{2^n}:\\text{Parity-check result}\\quad\\vert\\quad\\textsf{P}_{2^n}:\\text{stored Parity Bit}}$\n\n\n- **Syndrome → Error Position**\n\n```math\nSyndrome=(S_8S_4S_2S_1)_2\n```\n\n- `0000` → No error detected（S₈、S₄、S₂、S₁ 全部为 0）\n- `≠ 0000` → 至少一个 Check Result 为 1；以下两种方法适用于 single-bit-error assumption\n\n**①Method 1 — Binary → Decimal**\n```math\nError Position=S_8×8+S_4×4+S_2×2+S_1×1\n```\n\ne.g. 1010₂ → 1×8 + 0×4 + 1×2 + 0×1 = 10 → Error Position 10\n\n\n②**Method 2 — Intersection + Exclusion**\n\n\nFailed Groups (S = 1) 取交集 → 排除Passed Groups (S = 0)位置后剩 Error Position → Flip 对应 bit\n\n\nP1∩P2→3,7,11 | P1∩P4→5,7 | P1∩P8→9,11 | P2∩P4→6,7 | P2∩P8→10,11 | P4∩P8→12 | P1∩P2∩P4→7 | P1∩P2∩P8→11",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/error-detection-correction.md",
+  "noteContentSha256": "23bf17d44bd7dd32603e4b66559c06fa0417a552a9eab1dfb46c4a6f515ad4b4",
+  "contentSha256": "08e1bc032a29ab13b9b9ee3c2df1a76315dc8e073f1ceb6ba8dfd0e952e92ea0",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-syndrome-correction"
+}

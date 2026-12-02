@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-graph-representation",
+  "title": "Storage Representation & Complexity",
+  "parentId": "sec-graph-fundamentals",
+  "hidden": false,
+  "markdown": "\n### Storage Representation & Complexity\n\n- **Matrix 与 Cycle**：Cycle 取决于真实 Edge 序列，而不是矩阵里的 `1` 是否围成视觉上的圈。例如 A→B→D→C→A 对应 M[A,B]=M[B,D]=M[D,C]=M[C,A]=1；重新排列行列不会改变 Graph 的 Cycle\n- **Undirected**：M[u,v]=M[v,u]；Self-loop M[F,F]=1，但计算无向 Degree 时这个 Self-loop 贡献 2；正式矩阵定义见 [Symmetric Matrix](nodal://note/node-symmetric-matrix/sec-definition)\n- **Directed**：行表示起点、列表示终点；M[J,K]=1 本身不意味着 M[K,J]=1。当前图中 J→K、K→J 两条边都存在，因此 M[J,K]=M[K,J]=1；它们仍是两个独立的有向 Edge\n- **Weight**：Weight 是由外部数据或建模规则指定、附在 Edge 上的数值属性（例如距离、成本、时间）。w(E,F)=5 是给定值，与图上绘制长度无关；0/1 Matrix 只表示是否存在边，Weighted Adjacency Matrix 可以记录实际权重，缺边的表示方式需明确\n- **Directed Adjacency List — Outgoing vs. Incoming Neighbors**：对于有向边 `u → v`，`Adj[u]` 保存 `v`，因为边从 `u` 出发；因此 `Adj[u]` stores the **outgoing neighbors** of `u`，不保存它的 incoming neighbors。Java 中 `for (Vertex v : u.adj)` 就是在 **enumerate u's outgoing neighbors**（逐个枚举 u 的出邻居）。形式化地，`Adj[u] = { v | (u, v) ∈ E }`。\n- **Incoming Neighbors**：`u` 的 incoming neighbors 是所有满足 `(v, u) ∈ E` 的顶点 `v`。它们不会自动出现在 `Adj[u]` 中。若要高效枚举 incoming neighbors，需要额外维护 reverse/incoming adjacency list；否则只能扫描整个 Adjacency List，时间为 `Θ(V + E)`。若使用 Adjacency Matrix，则扫描第 `u` 列可以枚举 incoming neighbors，时间为 `Θ(V)`。\n- **Enumerate — Operation Cost**：在 Adjacency List 中，枚举单个顶点 `u` 的所有 outgoing neighbors 需要 `Θ(out-degree(u))`；在 Adjacency Matrix 中，需要扫描 `u` 对应的整行，时间为 `Θ(V)`。对于 Undirected Graph，`out-degree(u)` 不适用，此时使用 `degree(u)`。\n- **Do Not Mix the Scopes**：枚举单个 Vertex 的邻居，与枚举整个 Graph 的所有 Edges 是两种不同操作。前者：List `Θ(degree(u))`（Directed Graph 用 `Θ(out-degree(u))`），Matrix `Θ(V)`。后者：List `Θ(V + E)`，Matrix `Θ(V²)`。检查指定 Edge 是否存在：List 最坏 `O(degree(u))`（Directed Graph 用 `O(out-degree(u))`），Matrix `Θ(1)`。\n\n**Space Complexity by Representation**\n\n| Representation | Space Complexity | Stored Structure |\n|---|---|---|\n| Adjacency List | **O(V + E)** | V vertex records + adjacency entries for E edges |\n| Adjacency Matrix | **O(V²)** | V × V cells |",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+  "contentSha256": "50e7781b3b6a61698c5fa4bb39411b7c978cef0e077468732e437994265cf711",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-representation"
+}

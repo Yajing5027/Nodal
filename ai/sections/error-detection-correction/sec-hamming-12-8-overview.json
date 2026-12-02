@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "error-detection-correction",
+  "noteTitle": "Error Detection & Correction",
+  "id": "sec-hamming-12-8-overview",
+  "title": "Hamming(12,8)",
+  "parentId": "sec-hamming-code",
+  "hidden": false,
+  "markdown": "### Hamming(12,8)\n\n- **Layout**：`12 = 8 data bits + 4 parity bits`；P positions = $2^n$ → `1,2,4,8`",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/error-detection-correction.md",
+  "noteContentSha256": "23bf17d44bd7dd32603e4b66559c06fa0417a552a9eab1dfb46c4a6f515ad4b4",
+  "contentSha256": "6ec54a6c5e6da4428ec03786410e375d8789540134f189b79ceab3d4d2e0bd44",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-hamming-12-8-overview"
+}

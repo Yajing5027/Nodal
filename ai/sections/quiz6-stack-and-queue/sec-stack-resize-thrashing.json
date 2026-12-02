@@ -1,7 +1,7 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "quiz6-stack-and-queue",
-  "noteTitle": "Quiz 6 · Stack & Queue",
+  "noteTitle": "Stack & Queue",
   "id": "sec-stack-resize-thrashing",
   "title": "Resize Thrashing",
   "parentId": "sec-stack-operations",
@@ -9,8 +9,8 @@
   "markdown": "### Resize Thrashing\n\n**易错点**：Grow / Shrink 触发阈值间隔太小 → 少量 Push / Pop 就频繁 Resize，每次 Copy Θ(n) 个元素 → **Amortized Θ(n)，不再是 O(1)** → [练习 · Resize Thrashing](https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&mode=practice&section=sec-stack-resize-thrashing&question=cis223-q6-stack-resize-thrashing-v1)",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "11cbe60f5cd18df03f5db3d177e2a958124855680eb07c8afb398478321166b1",
+  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
   "contentSha256": "565f0fe27b9fe78a295a7d1f77d8919410faae39feb5b26797b5215cfb772eb0",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-stack-resize-thrashing"
 }

@@ -6,11 +6,11 @@
   "title": "Weak Scaling",
   "parentId": "sec-pp-scaling",
   "hidden": false,
-  "markdown": "#### Weak Scaling",
+  "markdown": "##### Weak Scaling\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-performance-scalability.md",
-  "noteContentSha256": "17cb8a6f05a18ff004c0bd67303bcc085fcda1bb24f9d98127fac7667ea16d10",
-  "contentSha256": "a913035c8b37705add2b8fb11d9dfc0172fd4a787ec097e28083ce9c9801b13e",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ef793e6b64a84d44beb78d712143f9f7b9b4c02d77d40f3987bd285a40a82ab3",
+  "contentSha256": "82f67700f3c51a8bb53fab25c737c1c03a8af529ebe8c359ebb8d90a264e3771",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability&section=sec-pp-weak"
 }

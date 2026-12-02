@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "nodal.ai.note.v1",
+  "id": "node-circular-arc-length",
+  "title": "Circular Arc Length（圆弧长）",
+  "markdown": "<!-- nodal-panel:sec-circular-arc-length:visible -->\n# Circular Arc Length（圆弧长）\n\n**Degree（角度制）：**\n\n$$\ns=2\\pi r\\cdot\\frac{\\theta}{360^\\circ}\n$$\n\n**Radian（弧度制）：**\n\n$$\ns=r\\theta\n$$\n\n$r$：半径；$\\theta$：圆心角（对应角度单位）\n",
+  "svgBlocks": [],
+  "sections": [
+    {
+      "id": "sec-circular-arc-length",
+      "title": "Circular Arc Length（圆弧长）",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-circular-arc-length&section=sec-circular-arc-length",
+      "resource": "ai/sections/node-circular-arc-length/sec-circular-arc-length.json"
+    }
+  ],
+  "sourcePath": "content/notes/node-circular-arc-length.md",
+  "contentSha256": "d60daa77059e35215fdbfd62c618b7487c84b57daa9f20cf4937f7360873453a",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-circular-arc-length"
+}

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-plru",
   "title": "Pseudo-LRU",
   "parentId": "sec-cc-replacement",
   "hidden": false,
-  "markdown": "##### Pseudo-LRU",
+  "markdown": "#### Pseudo-LRU\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-replacement); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "65002f4b44195c2765b0ef5411fbb18ac6767c4be41da03c992ccc9e10d9965c",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "3e0b731a174844a6b9a573ca047e5e73e92fe734e5c127ad33db5f915e344c75",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-plru"
 }

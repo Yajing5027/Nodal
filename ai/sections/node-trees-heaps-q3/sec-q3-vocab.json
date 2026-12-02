@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "node-trees-heaps-q3",
-  "noteTitle": "Q3 · Trees & Heaps",
+  "noteTitle": "Tree & Heap",
   "id": "sec-q3-vocab",
-  "title": "Q3 词汇",
+  "title": "Terminology",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### Q3 词汇\n- slot：槽位、位置、格子。\n- arbitrary：任意指定的、普通的某一个。",
+  "markdown": "\n### Terminology\n- slot：槽位、位置、格子。\n- arbitrary：任意指定的、普通的某一个。",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-trees-heaps-q3.md",
-  "noteContentSha256": "ff06049d27889f0f78f48ce8674ddd75f99f3fa16b21e7c79e54efa6cda2488b",
-  "contentSha256": "ae6c489e7e0852911e5409a5344f136071b507cfc5b0a8e7bfc7e9eab9a93f51",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "5f0df9d5705fbd04dcc4a6dc55f6f3c7ec336a76535d940f202d86fc3768e707",
+  "contentSha256": "a76d561d849c13651c53f60dad67bc8e9bd42ac6453487b65eab45007c1c2ee1",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-q3-vocab"
 }

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-fields",
   "title": "Tag / Index / Offset",
   "parentId": "sec-cc-address",
   "hidden": false,
-  "markdown": "##### Tag / Index / Offset",
+  "markdown": "#### Tag / Index / Offset\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-mapping); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "71e7c64fed4af5ff520fcd0ef0924f75af417b6e43fe100206ea163af1ca2244",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "e99d4b0074902853bb86923011e001642349d3546d8ff0c43e11f9c44e219f4d",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-fields"
 }

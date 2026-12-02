@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "node-algebraic-factorization",
+  "noteTitle": "Algebraic Factorization（代数因式分解）",
+  "id": "sec-conjugate-rationalization",
+  "title": "Conjugate Rationalization｜共轭有理化",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "\n### Conjugate Rationalization｜共轭有理化\n\n$$\n\\sqrt A-\\sqrt B=\\frac{A-B}{\\sqrt A+\\sqrt B}\n$$\n\n根式相减 → 乘共轭式 → 平方差化简（要求 $A,B\\ge0$ 且分母非零）\n",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/node-algebraic-factorization.md",
+  "noteContentSha256": "384f799c0dc8388b7c57b361595d4f3df23974cbf933eaa5ab4898f4a292e1c6",
+  "contentSha256": "388ef899f8c7c610c2bba159a6f3c945c8812a7dff26eb79a2cca81fa99c2c45",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-algebraic-factorization&section=sec-conjugate-rationalization"
+}

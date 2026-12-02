@@ -6,11 +6,11 @@
   "title": "Inverse Amdahl Problems",
   "parentId": "sec-pp-amdahl",
   "hidden": false,
-  "markdown": "##### Inverse Amdahl Problems",
+  "markdown": "##### Inverse Amdahl Problems\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-performance-scalability.md",
-  "noteContentSha256": "17cb8a6f05a18ff004c0bd67303bcc085fcda1bb24f9d98127fac7667ea16d10",
-  "contentSha256": "c5c86c8f9db8874174c562e24b5aa22af440eaa496c1fa44b813848502cb45c8",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ef793e6b64a84d44beb78d712143f9f7b9b4c02d77d40f3987bd285a40a82ab3",
+  "contentSha256": "47d387f814e46cda7683289b7730eb798dfe2e5d16b5d124d40dcfd6e0844294",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability&section=sec-pp-inverse"
 }

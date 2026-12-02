@@ -6,11 +6,11 @@
   "title": "Execution Model",
   "parentId": "sec-pe-gpu",
   "hidden": false,
-  "markdown": "#### Execution Model",
+  "markdown": "##### Execution Model\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-execution-models-gpu.md",
-  "noteContentSha256": "4f404e5b6ac58a5dc7560703e6a0b04365b6d0c839bd94a1a2d81cea9e4cbcb9",
-  "contentSha256": "9a004ce0f47d36cb944b6b9ebaead86a61c1a9319b8fcc0c041851c04f2ab433",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "90c771fe421a97f4ee6fb79ad4c784e1007d7a362d0f853d111a176f3dc7ffe1",
+  "contentSha256": "29f0da60ddcbb37499c5735b003b6f5dcf25bdcda3dabe684d3f69fbfe9f04c1",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-execution-models-gpu&section=sec-pe-gpu-exec"
 }

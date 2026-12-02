@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "memory-hierarchy-locality",
+  "noteTitle": "Memory Architecture",
+  "id": "sec-memory-cache-geometry",
+  "title": "Cache Geometry",
+  "parentId": "sec-memory-cache-structure",
+  "hidden": false,
+  "markdown": "### Cache Geometry\n\n\\[\nL=\\frac{C}{B}\n\\qquad\nS=\\frac{C}{B\\cdot W}\n\\]\n\n\\[\no=\\log_2 B\n\\qquad\ni=\\log_2 S\n\\qquad\nt=A-i-o\n\\]\n\n\\[\n\\begin{gathered}\nC=\\text{Cache Bytes};\\quad B=\\text{Line Bytes};\\quad W=\\text{Ways};\\\\\nL=\\text{Total Lines};\\quad S=\\text{Sets};\\quad A=\\text{Address Bits};\\\\\no=\\text{Offset Bits};\\quad i=\\text{Index Bits};\\quad t=\\text{Tag Bits}\n\\end{gathered}\n\\]",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/memory-hierarchy-locality.md",
+  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
+  "contentSha256": "ca51531510ca3cf6c0710bbee754de4b17cd83bb253a5e3e9c64cbdd27bd0519",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-geometry"
+}

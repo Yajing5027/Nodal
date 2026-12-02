@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "node-limits-foundation",
+  "noteTitle": "Limits",
+  "id": "sec-limits-indeterminate",
+  "title": "Indeterminate Forms｜极限不定型",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "\n### Indeterminate Forms｜极限不定型\n\n先判断形式，$\\infty$ 不是普通数字\n\n| 形式 | 常用处理 |\n| --- | --- |\n| $\\frac{0}{0}$ | 因式分解、约分、有理化；符合条件可用洛必达 |\n| $\\frac{\\infty}{\\infty}$ | 提取最高次幂、比较增长速度；符合条件可用洛必达 |\n| $\\infty-\\infty$ | 通分、共轭有理化 |\n| $0\\cdot\\infty$ | 改写成分式 |\n| $1^\\infty,\\ 0^0,\\ \\infty^0$ | 若底数为正，先对 $y=f(x)^{g(x)}$ 取对数 $\\ln y=g(x)\\ln f(x)$，求极限后取指数 |\n\n**非不定型**\n\n- $\\frac{0}{c}\\to0$，$c\\ne0$\n- $\\frac{c}{\\infty}\\to0$，$c$ 为有限常数\n- $\\frac{c}{0}$，$c\\ne0$ 时检查左右极限与符号\n\n例：$\\sqrt{x^2+3x}-x$ → 共轭有理化 → 分子分母同除 $x$（$x\\to+\\infty$）\n",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/node-limits-foundation.md",
+  "noteContentSha256": "92d29159065bf8ad80eb643a53b042678e2a3d5a89a5cb95ed2ee8ef122f84d8",
+  "contentSha256": "37f16ee3fae9ea13207ca6154a5e4d9e628eedd81896fe1ed894f72e8367860f",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-limits-foundation&section=sec-limits-indeterminate"
+}

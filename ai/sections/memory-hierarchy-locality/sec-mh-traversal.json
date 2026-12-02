@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "memory-hierarchy-locality",
-  "noteTitle": "Memory Hierarchy & Locality",
+  "noteTitle": "Memory Architecture",
   "id": "sec-mh-traversal",
   "title": "Array Traversal & Access Patterns",
   "parentId": "sec-mh-locality",
   "hidden": false,
-  "markdown": "#### Array Traversal & Access Patterns\n\n",
+  "markdown": "\n##### Array Traversal & Access Patterns\n\n- A **64-byte Cache Line** can hold **16 × 4-byte integers**; reading one element may bring nearby elements into Cache\n- **Row-wise traversal** of a 1024 × 1024 array reads contiguous elements and uses Spatial Locality\n- **Column-wise traversal** jumps between rows and may touch many Cache Lines; earlier lines can be evicted before reuse, causing more Cache Misses and longer execution time\n- Two programs can both be `O(n)` yet have different real runtimes because their Memory Locality differs\n- The lecture also mentions **Columnar Databases** as a layout suited to column-oriented analytical scans",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "d413eafd1e6640191ec1a780be87e89fec010ae2053be4ed562684ae3ba0ffbc",
-  "contentSha256": "a21d3d75fc3b6c3f8135846d14f8308d175a02a7eff77ebee3eae4fe3146e454",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
+  "contentSha256": "b96e601e7140b0b0e28ee34527f353e236f7857144598e51cf9e6cf7a94f5e1d",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-traversal"
 }

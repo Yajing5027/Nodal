@@ -1,7 +1,7 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "quiz6-linked-list",
-  "noteTitle": "Quiz 6 · Linked List",
+  "noteTitle": "Linked List",
   "id": "sec-common-mistakes-answer",
   "title": "sec-common-mistakes-answer",
   "parentId": "sec-common-mistakes",
@@ -9,8 +9,8 @@
   "markdown": "\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-linked-list.md",
-  "noteContentSha256": "14ddd5e20e6135d671454c946b25419f997929fc8ca876f9bef157e16622b643",
+  "noteContentSha256": "df511b7c401bae7fb4a30128ff4e6ca6f7d1e0cb29733b06b6bbe289636352b0",
   "contentSha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list&section=sec-common-mistakes-answer"
 }

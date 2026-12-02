@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-write-hit",
   "title": "Write-Through vs Write-Back",
   "parentId": "sec-cc-write",
   "hidden": false,
-  "markdown": "#### Write-Through vs Write-Back",
+  "markdown": "#### Write-Through vs Write-Back\n\nThis unfilled topic is recorded in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "7d750a0bdf933b664dd6f19a2b2be5de0e97a8415cf847668ccb5e98ff5030da",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "bf8bd85cd332a1bd042f94c603665bc0ef66305ae24fa167f7d5a4ea4fb41d7c",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-write-hit"
 }

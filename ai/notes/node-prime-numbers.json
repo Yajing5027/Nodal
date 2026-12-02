@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "nodal.ai.note.v1",
+  "id": "node-prime-numbers",
+  "title": "Prime Numbers（质数）",
+  "markdown": "<!-- nodal-panel:sec-prime-numbers-core:visible -->\n# Prime Numbers（质数）\n\n- 质数：整数 $p>1$，只有 $1$ 和 $p$ 两个正因数；$1$ 不是质数\n- **Prime ↔ Composite：** 对 $N>1$，质数 $\\iff$ 不是合数；合数 $\\iff$ 不是质数\n- 判断合数：找到 $N=ab$ 且 $a,b>1$，或找到非平凡因子 $1<d<N$ 使 $N\\equiv0\\pmod d$\n- **Practice · 易错点：** 因式分解是用来证明非质数；按奇偶分类，分别寻找因子或同余整除 → [2024 P3 · Looking for Primes](https://yajing5027.github.io/Nodal/?view=note&id=heuer-2024&mode=practice&section=heuer-2024-p03&question=heuer-2024-p03-practice)\n",
+  "svgBlocks": [],
+  "sections": [
+    {
+      "id": "sec-prime-numbers-core",
+      "title": "Prime Numbers（质数）",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-prime-numbers&section=sec-prime-numbers-core",
+      "resource": "ai/sections/node-prime-numbers/sec-prime-numbers-core.json"
+    }
+  ],
+  "sourcePath": "content/notes/node-prime-numbers.md",
+  "contentSha256": "a9ff2ff059490c6750a77741ff5b45fea7038e5bae4fbe07e2c34eb459e4b689",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-prime-numbers"
+}

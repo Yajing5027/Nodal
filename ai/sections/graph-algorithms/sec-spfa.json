@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-spfa",
+  "title": "Queue-based Bellman-Ford (SPFA)",
+  "parentId": "sec-frontier-optimization",
+  "hidden": false,
+  "markdown": "##### Queue-based Bellman-Ford (SPFA)\n\nSPFA = Shortest Path Faster Algorithm。\n\nSPFA 是一种 Queue-based Bellman-Ford 实现：用 FIFO Queue 管理 Frontier，并跟踪每个 Vertex 当前是否在 Queue 中的状态，以便入队前去重。\n\n`Queue<Vertex> queue` → 保存待处理的 Vertex\n\n`HashSet<Vertex> inQueue` → 记录当前在 Queue 中的 Vertex，用于快速判断是否已入队；[HashSet.add(x) returns boolean](nodal://note/data-structures-concept-map/sec-ds-hashset)\n\n<small style=\"display:block;color:var(--nodal-svg-muted);font-size:0.78em;line-height:1.5\">入队状态跟踪也可用 Boolean Array（按 Vertex Index 记录）</small>\n\n\n~~~java\n// Initialization\nQueue<Vertex> queue = new ArrayDeque<>();\nHashSet<Vertex> inQueue = new HashSet<>();\n\n// EnQueue\nif (inQueue.add(X)) { // HashSet.add(x) returns boolean\n    queue.add(X);\n}\n\n// DeQueue\nVertex u = queue.remove(); // FIFO\ninQueue.remove(u);     // allow later re-EnQueue\n~~~",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+  "contentSha256": "83f7240ba79bd75c32a8c371b1743bfa0ee41807dca72a4ba872e57b50b65f15",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-spfa"
+}

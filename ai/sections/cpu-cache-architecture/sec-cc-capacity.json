@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-capacity",
   "title": "Capacity Miss",
   "parentId": "sec-cc-miss-types",
   "hidden": false,
-  "markdown": "##### Capacity Miss",
+  "markdown": "#### Capacity Miss\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-behavior); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "b4ed8cffa2c0705a5e1ef49b653f262a9908a3d2338393cdc2547c453bc85bf3",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "7236b6194106245a52d00152b2d7b9c4b04cc4627b52936da18e1e31a9beb81d",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-capacity"
 }

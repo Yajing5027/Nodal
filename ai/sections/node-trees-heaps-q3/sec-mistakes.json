@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "node-trees-heaps-q3",
-  "noteTitle": "Q3 · Trees & Heaps",
+  "noteTitle": "Tree & Heap",
   "id": "sec-mistakes",
-  "title": "错题点",
+  "title": "Common Mistakes",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### 错题点\n- `L=2i+1`、`R=2i+2` 只得到候选索引，仍须用 heap size `n` 检查；`index < n` 才存在，`index ≥ n` 不存在，等于 n 也越界。\n- 判断 Min-Heap 不能比较数组里相邻的元素。例：`A = [2, 5, 3, 8, 7, 4]` 中虽然 7 后面是 4，但二者不是父子，因此不能据此判错。\n- 对应树形结构：\n\n```text\n        2\n       / \\\n      5   3\n     / \\  /\n    8  7 4\n```\n\n- 检查父子关系：2≤5、2≤3、5≤8、5≤7、3≤4，均成立，所以 A 是有效的 Min-Heap。\n",
+  "markdown": "\n### Common Mistakes\n- `L=2i+1`、`R=2i+2` 只得到候选索引，仍须用 heap size `n` 检查；`index < n` 才存在，`index ≥ n` 不存在，等于 n 也越界。\n- 判断 Min-Heap 不能比较数组里相邻的元素。例：`A = [2, 5, 3, 8, 7, 4]` 中虽然 7 后面是 4，但二者不是父子，因此不能据此判错。\n- 对应树形结构：\n\n```text\n        2\n       / \\\n      5   3\n     / \\  /\n    8  7 4\n```\n\n- 检查父子关系：2≤5、2≤3、5≤8、5≤7、3≤4，均成立，所以 A 是有效的 Min-Heap。\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-trees-heaps-q3.md",
-  "noteContentSha256": "ff06049d27889f0f78f48ce8674ddd75f99f3fa16b21e7c79e54efa6cda2488b",
-  "contentSha256": "ed9983da6cd934320a46ca228730f63ca6d454b343266f33dc133bf1461e78c9",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "5f0df9d5705fbd04dcc4a6dc55f6f3c7ec336a76535d940f202d86fc3768e707",
+  "contentSha256": "f9cc0c2c5acae031dec20d69b9d4f36e0deb2368e3193191c87ff406ba5c2228",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-mistakes"
 }

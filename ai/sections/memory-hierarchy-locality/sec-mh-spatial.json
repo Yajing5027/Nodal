@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "memory-hierarchy-locality",
-  "noteTitle": "Memory Hierarchy & Locality",
+  "noteTitle": "Memory Architecture",
   "id": "sec-mh-spatial",
   "title": "Spatial Locality",
   "parentId": "sec-mh-locality",
   "hidden": false,
-  "markdown": "#### Spatial Locality",
+  "markdown": "\n##### Spatial Locality\n\n- After one address is accessed, nearby addresses are likely to be accessed soon\n- Examples: sequential array elements and consecutive instruction fetches",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "d413eafd1e6640191ec1a780be87e89fec010ae2053be4ed562684ae3ba0ffbc",
-  "contentSha256": "62b55384be2cc211f7f687ee348c8403c83f750a7ee370bdfe996f3167e519b2",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
+  "contentSha256": "ef705738d0d4592b2f27c31af1682a5c2d1613b0da90c004bb0addc2d1f86dd9",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-spatial"
 }

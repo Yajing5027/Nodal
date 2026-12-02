@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "nodal.ai.note.v1",
+  "id": "quiz10-algorithm-design-techniques",
+  "title": "Algorithm Design Techniques",
+  "markdown": "\n<!-- nodal-panel:sec-q10-divide-conquer:visible -->\n### Divide-and-Conquer\n\n已讲：1201 · 2026-11-09 · Lecture 20（CLRS Ch. 4 §4.1–4.2）\n\n<!-- nodal-panel:sec-q10-core-pattern-recurrence:visible:parent=sec-q10-divide-conquer -->\n### Core Pattern & Recurrence\n\n<!-- nodal-panel:sec-q10-binary-search:visible:parent=sec-q10-divide-conquer -->\n### Binary Search\n\n<!-- nodal-panel:sec-q10-fast-exponentiation:visible:parent=sec-q10-divide-conquer -->\n### Fast Exponentiation\n\n<!-- nodal-panel:sec-q10-maximum-subarray:visible:parent=sec-q10-divide-conquer -->\n### Maximum Subarray\n\n<!-- nodal-panel:sec-q10-dynamic-programming:visible -->\n### Dynamic Programming\n\n课程表计划：11/16 · Lecture 21（CLRS Ch. 14 §14.1–14.3）。待真实课堂材料补充后再决定是否拆分子 Section。\n\n<!-- nodal-panel:sec-q10-greedy-algorithms:visible -->\n### Greedy Algorithms\n\n课程表计划：11/18 · Lecture 22（CLRS Ch. 15 §15.1–15.3）。待真实课堂材料补充后再决定是否拆分子 Section。\n\n",
+  "svgBlocks": [],
+  "sections": [
+    {
+      "id": "sec-q10-divide-conquer",
+      "title": "Divide-and-Conquer",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-divide-conquer",
+      "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-divide-conquer.json"
+    },
+    {
+      "id": "sec-q10-core-pattern-recurrence",
+      "title": "Core Pattern & Recurrence",
+      "parentId": "sec-q10-divide-conquer",
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-core-pattern-recurrence",
+      "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-core-pattern-recurrence.json"
+    },
+    {
+      "id": "sec-q10-binary-search",
+      "title": "Binary Search",
+      "parentId": "sec-q10-divide-conquer",
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-binary-search",
+      "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-binary-search.json"
+    },
+    {
+      "id": "sec-q10-fast-exponentiation",
+      "title": "Fast Exponentiation",
+      "parentId": "sec-q10-divide-conquer",
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-fast-exponentiation",
+      "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-fast-exponentiation.json"
+    },
+    {
+      "id": "sec-q10-maximum-subarray",
+      "title": "Maximum Subarray",
+      "parentId": "sec-q10-divide-conquer",
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-maximum-subarray",
+      "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-maximum-subarray.json"
+    },
+    {
+      "id": "sec-q10-dynamic-programming",
+      "title": "Dynamic Programming",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-dynamic-programming",
+      "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-dynamic-programming.json"
+    },
+    {
+      "id": "sec-q10-greedy-algorithms",
+      "title": "Greedy Algorithms",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-greedy-algorithms",
+      "resource": "ai/sections/quiz10-algorithm-design-techniques/sec-q10-greedy-algorithms.json"
+    }
+  ],
+  "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
+  "contentSha256": "475a0d3565206fda30ecc82ed4369791fe23b6daa3c2d1861eacbd062d21ffdd",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques"
+}

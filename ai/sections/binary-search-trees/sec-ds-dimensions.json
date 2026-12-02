@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "binary-search-trees",
+  "noteTitle": "Binary Search Tree",
+  "id": "sec-ds-dimensions",
+  "title": "Position in the Data Structure Framework",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "### Position in the Data Structure Framework\n\nA **Binary Search Tree** is a hierarchical, ordered Binary Tree. It can implement an ordered Set or Search Dictionary. Its Search / Insert / Delete costs depend on height h; Balanced BSTs maintain a height bound to achieve O(log n) worst-case operations.\n\n[Open the central Data Structure framework](nodal://note/data-structures-concept-map/sec-ds-overview) · [BST property](nodal://note/binary-search-trees/sec-bst-invariant-bounds) · [Balanced BST](nodal://note/binary-search-trees/sec-balanced-bst)\n",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/binary-search-trees.md",
+  "noteContentSha256": "be99f1b3823b5dba5d7d4cd419c061c072cfdd266372ca670f9fed706e201ad6",
+  "contentSha256": "f3dda824242a54d100d65ed4cf6f7530d499fbb497080226b33796097f38efce",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees&section=sec-ds-dimensions"
+}

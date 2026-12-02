@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "data-structures-concept-map",
+  "noteTitle": "Data Structure",
+  "id": "sec-ds-hashset",
+  "title": "Java HashSet",
+  "parentId": "sec-ds-adt",
+  "hidden": false,
+  "markdown": "### Java HashSet\n\n*Java API 补充*\n\n- `Set<E>` 是 Java Interface\n- `HashSet<E>` 是实现 `Set` 的 Class，使用 Hash Table 存储\n  - **Unique Elements**（不允许重复元素）→ `add(E)` returns `boolean`：不存在 `true` / 已存在 `false`",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/data-structures-concept-map.md",
+  "noteContentSha256": "99d849c0ae3e50071da5bb2f4e0bb4f0db6bb285a27e66d4a7f80c88a306e23e",
+  "contentSha256": "9a119730681baa7bd5e91cad8e22e26a2e065a97e30e880543a5d481ca4ec26a",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map&section=sec-ds-hashset"
+}

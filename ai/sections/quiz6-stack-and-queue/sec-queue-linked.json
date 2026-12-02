@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "quiz6-stack-and-queue",
+  "noteTitle": "Stack & Queue",
+  "id": "sec-queue-linked",
+  "title": "Linked List Queue",
+  "parentId": "sec-queue",
+  "hidden": false,
+  "markdown": "### Linked List Queue\n\nLinked Queue 用两个 Node References 维护两端：\n- `head`：下一次 Dequeue 要移除的第一个 Node\n- `tail`：下一次 Enqueue 要连接的最后一个 Node\n- Empty invariant：`head == null && tail == null`；非空时 Tail 指向最后一个 Node，`tail.next == null`\n\n**Enqueue · O(1)**\n\n```java\nNode n = new Node(value);\nif (tail == null) {\n    head = n;\n} else {\n    tail.next = n;\n}\ntail = n;\n```\n\n**Dequeue · O(1)**\n\n```java\nif (head == null) throw new NoSuchElementException(\"Queue is empty\");\nint value = head.value;\nhead = head.next;\nif (head == null) tail = null;\nreturn value;\n```\n\n**Search · O(n)**\n\n```java\nfor (Node cur = head; cur != null; cur = cur.next) {\n    if (cur.value == target) return true;\n}\nreturn false;\n```\n\n| State | Condition |\n|---|---|\n| **Empty** | `head == null && tail == null` |\n| **Full** | No fixed Capacity; limited by available memory / allocation resources |\n\n**Underflow**：Empty Queue 执行 `Dequeue()` 失败。**Overflow**：没有可用内存 / Node allocation 失败；Linked Queue 没有固定 Array 容量上限\n\n**易错点** — 移除最后一个 Node 后，`head` 变为 `null` 时也必须令 `tail = null`；Search 沿 `next` 遍历并比较 `Node.value` → [Practice · Official Q6](https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&mode=practice&section=sec-queue-linked&question=cis223-official-q6-06-original)",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/quiz6-stack-and-queue.md",
+  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
+  "contentSha256": "6ee93dee8a4cb0cf978e9c2921b596d7f5492f36caba10f0e972ef578c70685f",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-linked"
+}

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-geometry",
   "title": "Geometry: Size, Lines, Sets & Ways",
   "parentId": "sec-cc-organization",
   "hidden": false,
-  "markdown": "#### Geometry: Size, Lines, Sets & Ways",
+  "markdown": "#### Geometry: Size, Lines, Sets & Ways\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-geometry); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "a79beba5fc2de4145f50b3caa399011a9c2590130e76b29f9b24ef9777039bf5",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "98d368f2aa993d558258ff4ec327436b26a2303071301e404e33f3983b5ab435",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-geometry"
 }

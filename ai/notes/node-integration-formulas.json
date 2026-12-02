@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "nodal.ai.note.v1",
+  "id": "node-integration-formulas",
+  "title": "Integration Formulas（常用积分公式）",
+  "markdown": "<!-- nodal-panel:sec-integration-formulas-core:visible -->\n# Integration Formulas（常用积分公式）\n\n$$\n\\int\\frac{dx}{1+x^2}=\\arctan x+C\n\\qquad\n\\int\\frac{dx}{a^2+x^2}=\\frac1a\\arctan\\frac xa+C\\ (a>0)\n$$\n\n$$\n\\int\\frac{dx}{\\sqrt{1-x^2}}=\\arcsin x+C \\qquad (|x|<1)\n$$\n\n$$\n\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\ (n\\ne-1)\n\\qquad\n\\int\\frac{dx}{x}=\\ln|x|+C\n$$\n\n$$\n\\int e^x\\,dx=e^x+C,\\quad\n\\int\\sin x\\,dx=-\\cos x+C,\\quad\n\\int\\cos x\\,dx=\\sin x+C\n$$\n\n**Chain Rule（反向链式法则）：**\n\n$$\n\\int\\frac{f'(x)}{1+[f(x)]^2}\\,dx=\\arctan(f(x))+C\n$$\n\n**Integration by Parts（分部积分）：**\n\n$$\n\\int u\\,dv=uv-\\int v\\,du\n$$\n",
+  "svgBlocks": [],
+  "sections": [
+    {
+      "id": "sec-integration-formulas-core",
+      "title": "Integration Formulas（常用积分公式）",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-integration-formulas&section=sec-integration-formulas-core",
+      "resource": "ai/sections/node-integration-formulas/sec-integration-formulas-core.json"
+    }
+  ],
+  "sourcePath": "content/notes/node-integration-formulas.md",
+  "contentSha256": "0f0eb9b8fe3475561e251bac7524d58222dff833034a44c2147a174398575f26",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-integration-formulas"
+}

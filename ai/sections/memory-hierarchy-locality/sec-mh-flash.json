@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "memory-hierarchy-locality",
-  "noteTitle": "Memory Hierarchy & Locality",
+  "noteTitle": "Memory Architecture",
   "id": "sec-mh-flash",
   "title": "Flash",
   "parentId": "sec-mh-tech",
   "hidden": false,
-  "markdown": "#### Flash",
+  "markdown": "\n##### Flash\n\n- **Flash** is non-volatile: it retains data without power. It is used in SSDs and USB drives and has finite **write endurance**\n- **NAND vs. NOR (classroom comparison)**\n  - **NAND Flash**: commonly used in SSDs and USB drives; accessed in sectors / blocks; the lecture describes it as faster, cheaper, and higher-capacity than NOR\n  - **NOR Flash**: supports individual-byte access; BIOS firmware is the lecture's example; the lecture describes it as slower than NAND\n- **SSD vs. HDD**\n  - **SSD** uses Flash and has no spinning platter or moving read/write head\n  - **HDD** uses spinning platters and a moving head; mechanical positioning adds access latency. The lecture's comparison places SSD access in the microsecond range and traditional HDD access in the millisecond range\n- **Arduino 8-bit AVR example**\n  - Flash: **32 KB** for program storage; SRAM: **2 KB** for data; EEPROM: **1 KB**\n  - `LD` reads data memory; `LPM` reads program Flash; `PROGMEM` places constants in Flash; `SPM` writes Flash from the bootloader section",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "d413eafd1e6640191ec1a780be87e89fec010ae2053be4ed562684ae3ba0ffbc",
-  "contentSha256": "4438a787c47281b8c2a1c58146fc4cb1c8661abe11a72bc73cf0c6471870fc07",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
+  "contentSha256": "4c1ed0fc1fbd09270489e030fe3b1655a3f8dcb7be2d23d40a405ad2427acb44",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-flash"
 }

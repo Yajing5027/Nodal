@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-cpi",
   "title": "Memory Stalls & CPI",
   "parentId": "sec-cc-perf",
   "hidden": false,
-  "markdown": "#### Memory Stalls & CPI",
+  "markdown": "#### Memory Stalls & CPI\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-performance); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "159e7cae056a5d4026dbae6636f33efeafb9df9f6289cc08a26337742a2b773c",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "98b308472c9ca64b70785851b9284c1da87a019d785494e8539d441c4029ff5e",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-cpi"
 }

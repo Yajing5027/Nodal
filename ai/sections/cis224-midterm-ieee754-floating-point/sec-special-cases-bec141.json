@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cis224-midterm-ieee754-floating-point",
-  "noteTitle": "IEEE 754 Floating Point & Precision",
+  "noteTitle": "IEEE 754 — Legacy Redirect",
   "id": "sec-special-cases-bec141",
-  "title": "Special Cases 保留指数",
+  "title": "Special Cases",
   "parentId": null,
   "hidden": false,
-  "markdown": "##### Special Cases 保留指数\n\n• E=00000：F=0 → ±0（+0 == −0 为 True）；F≠0 → Subnormal 非规格化\n\n  ◦ Value = (−1)ˢ × 0.F₂ × 2⁻¹⁴（无 Hidden 1）\n\n• E=11111：F=0 → ±Infinity；F≠0 → NaN（Not a Number）\n\n  ◦ NaN Comparison（Quiz 1 Q12）：x != x 为 True → x 是 NaN（NaN != NaN）；−0.0 == +0.0 为 True\n",
+  "markdown": "### Special Cases\n\nE=00000：F=0 → ±0；F≠0 → Subnormal\n\n(−1)ˢ × 0.F₂ × 2⁻¹⁴\n\nE=11111：F=0 → ±Infinity；F≠0 → NaN\n\nCurrent content → [Number Representation](nodal://note/cis224-midterm-bits-integers-bitwise/sec-special-cases-bec141)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-ieee754-floating-point.md",
-  "noteContentSha256": "bd395a2c1b97deb6156201386c37de5a820e7240ac47a51529dbd07f48fadc7a",
-  "contentSha256": "a1273452537895c500d1d0c58b149f259e7bbbb6b2f387aad7962075f12e20dc",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "0ee9e01463859086d29be0e0d3dda554c78fb1921da68f74831a4a8034b1912e",
+  "contentSha256": "3564059bbea956a4b56c348eacfc1b58e08985110b562bcffec2eb193d53b675",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-special-cases-bec141"
 }

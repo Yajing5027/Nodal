@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "node-trees-heaps-q3",
+  "noteTitle": "Tree & Heap",
+  "id": "sec-ds-dimensions",
+  "title": "Position in the Data Structure Framework",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "### Position in the Data Structure Framework\n\nA **Tree** is a hierarchical Logical Structure. A **Heap** is a Complete Binary Tree with Heap-order and commonly implements the Priority Queue ADT; its complete-tree layout is usually stored in an Array.\n\n[Open the central Data Structure framework](nodal://note/data-structures-concept-map/sec-ds-overview) · [Tree / Subtree](nodal://note/node-trees-heaps-q3/sec-tree-subtree) · [Heap](nodal://note/node-trees-heaps-q3/sec-heap-props)\n",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/node-trees-heaps-q3.md",
+  "noteContentSha256": "5f0df9d5705fbd04dcc4a6dc55f6f3c7ec336a76535d940f202d86fc3768e707",
+  "contentSha256": "0bd4a205f89b1bd3174160e6f0bbf3350398d629149ae98e2546a2c99850b4e4",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-ds-dimensions"
+}

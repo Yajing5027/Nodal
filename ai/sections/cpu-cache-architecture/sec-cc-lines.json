@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-lines",
   "title": "Lines & Blocks",
   "parentId": "sec-cc-fundamentals",
   "hidden": false,
-  "markdown": "#### Lines & Blocks",
+  "markdown": "#### Lines & Blocks\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-structure); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "bdc9f3168463c8e629805bbecb7623707de0ed6a42ca00aa179774c53275fc29",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "ad434da25dc8c31da21828669cc874be7a5c1b51ad2956241e43b665c3dc559c",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-lines"
 }

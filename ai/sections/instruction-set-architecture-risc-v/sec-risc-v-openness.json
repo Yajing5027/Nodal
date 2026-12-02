@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "instruction-set-architecture-risc-v",
+  "noteTitle": "ISA / RISC-V",
+  "id": "sec-risc-v-openness",
+  "title": "Openness & Compatibility",
+  "parentId": "sec-isa",
+  "hidden": false,
+  "markdown": "### Openness & Compatibility\n\n**Open ISA ≠ Open-source CPU** — 开放的是 ISA 规范，不代表处理器内部设计也必须开源\n\n**Openness → Flexibility ↛ Guaranteed Compatibility** — 可选扩展与自定义指令给予实现者更大自由；非标准指令需要对应的 Compiler Backend 与 Libraries，软件兼容性不会自动得到保证",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/instruction-set-architecture-risc-v.md",
+  "noteContentSha256": "b07c1ad6f0ff5b60d6618deb029b7be0c8e03efa18c5a2911a1e7cfd171cb438",
+  "contentSha256": "1181c9e92bd5c00e9503e5dda34243d50e9659a983af85d5d68051e3240b7bbf",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-risc-v-openness"
+}

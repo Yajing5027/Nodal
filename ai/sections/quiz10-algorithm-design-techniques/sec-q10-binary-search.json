@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "quiz10-algorithm-design-techniques",
+  "noteTitle": "Algorithm Design Techniques",
+  "id": "sec-q10-binary-search",
+  "title": "Binary Search",
+  "parentId": "sec-q10-divide-conquer",
+  "hidden": false,
+  "markdown": "\n### Binary Search",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
+  "noteContentSha256": "475a0d3565206fda30ecc82ed4369791fe23b6daa3c2d1861eacbd062d21ffdd",
+  "contentSha256": "58fbb3f424e5d667eb04146dc3a887b523836609e63744e36197f75001a1392f",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-binary-search"
+}

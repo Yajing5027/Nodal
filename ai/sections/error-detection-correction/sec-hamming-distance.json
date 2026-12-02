@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "error-detection-correction",
+  "noteTitle": "Error Detection & Correction",
+  "id": "sec-hamming-distance",
+  "title": "Error-Correction Capability — Hamming Distance",
+  "parentId": "sec-hamming-code",
+  "hidden": false,
+  "markdown": "### Error-Correction Capability — Hamming Distance\n\n- Hamming Distance：两个等长 bit strings 不同 bit positions 的数量\n- Minimum Distance：所有有效 codewords 两两 Hamming Distance 的最小值\n- `d_min = 3` → correct 1-bit error；detect 2-bit error（不能 correct 2-bit）\n",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/error-detection-correction.md",
+  "noteContentSha256": "23bf17d44bd7dd32603e4b66559c06fa0417a552a9eab1dfb46c4a6f515ad4b4",
+  "contentSha256": "34d35e2978f63a2ffb1a18f64d064d2fb40b995ca73fc81ace229b854d2f2bc3",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-hamming-distance"
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "datapath-architecture",
+  "noteTitle": "Datapath",
+  "id": "sec-datapath-branch-mux",
+  "title": "Branch MUX",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "## Branch MUX\n\nThe **Branch MUX** selects the next value written to PC\n\n- **Not taken** → select **PC + 4**\n- **Taken** → select **Branch Target**\n- For `beq`, the ALU compares the two register operands by subtraction; the comparison result controls the selection\n- In the course's RISC-V model, the comparison result is not stored in a flags register; it directly controls the MUX",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/datapath-architecture.md",
+  "noteContentSha256": "4193b15931e7571a18cd36bb38ce8f23638725055f9bb250cac889efa0c24f05",
+  "contentSha256": "0b263d8caad14ead26f2d1be5852628ff6f5e93d9155eca8d9b3c731a12f909a",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-branch-mux"
+}

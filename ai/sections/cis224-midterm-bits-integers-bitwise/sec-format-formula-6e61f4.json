@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "cis224-midterm-bits-integers-bitwise",
+  "noteTitle": "Number Representation",
+  "id": "sec-format-formula-6e61f4",
+  "title": "Format / Formula",
+  "parentId": "sec-ieee-754-half-precision-11515b",
+  "hidden": false,
+  "markdown": "#### Format / Formula\n\n| Field | Width | Meaning |\n|---|---:|---|\n| \\(S\\) | 1 bit | Sign：0 positive；1 negative |\n| \\(E\\) | 5 bits | Stored exponent |\n| \\(F\\) | 10 bits | Stored fraction |\n\n\\[\nBias=15\n\\qquad\ne=E-15\n\\]\n\nNormalized：\\(1\\le E\\le30\\)\n\n\\[\nV=(-1)^S\\times1.F_2\\times2^{E-15}\n\\]\n\n- Hidden 1：Normalized significand 的开头 \\(1.\\) 不存入 \\(F\\)\n- \\(F\\) 只存小数部分的 10 bits\n",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/cis224-midterm-bits-integers-bitwise.md",
+  "noteContentSha256": "c79b34f3d8e07f11c2842570dcea2822df30ac4b5475f2658b8c7b2dda8e0467",
+  "contentSha256": "d2672a39fa63a75102c859fb3d2ca8794c7826b6dbc70aac517e61d1334079a9",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-format-formula-6e61f4"
+}

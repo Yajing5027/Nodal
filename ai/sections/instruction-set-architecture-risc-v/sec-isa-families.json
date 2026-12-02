@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "instruction-set-architecture-risc-v",
+  "noteTitle": "ISA / RISC-V",
+  "id": "sec-isa-families",
+  "title": "ISA Families",
+  "parentId": "sec-isa",
+  "hidden": false,
+  "markdown": "### ISA Families",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/instruction-set-architecture-risc-v.md",
+  "noteContentSha256": "b07c1ad6f0ff5b60d6618deb029b7be0c8e03efa18c5a2911a1e7cfd171cb438",
+  "contentSha256": "2c23bbb79ed5935dd34b6e7e451770ee15ca2752ee1ce5256d8c7e7f2c17eea2",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-isa-families"
+}

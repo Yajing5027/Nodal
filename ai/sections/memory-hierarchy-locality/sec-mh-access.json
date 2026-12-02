@@ -1,7 +1,7 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "memory-hierarchy-locality",
-  "noteTitle": "Memory Hierarchy & Locality",
+  "noteTitle": "Memory Architecture",
   "id": "sec-mh-access",
   "title": "Access Characteristics",
   "parentId": null,
@@ -9,8 +9,8 @@
   "markdown": "### Access Characteristics",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "d413eafd1e6640191ec1a780be87e89fec010ae2053be4ed562684ae3ba0ffbc",
+  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
   "contentSha256": "49a2764268817aae4c4912756c00aa4fa7e74ea149003aebcda74c82516563a1",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-access"
 }

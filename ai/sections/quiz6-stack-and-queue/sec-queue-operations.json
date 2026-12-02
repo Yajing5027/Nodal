@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "quiz6-stack-and-queue",
-  "noteTitle": "Quiz 6 · Stack & Queue",
+  "noteTitle": "Stack & Queue",
   "id": "sec-queue-operations",
   "title": "Linear Array Queue",
   "parentId": "sec-queue-array",
   "hidden": false,
-  "markdown": "\n### Linear Array Queue\n\n**优点**：Head / Tail Index 单向后移、不回绕，规则直观\n\n**局限**：Tail 到末尾时无法直接复用前方空槽；Empty 后可显式 Reset，未 Empty 时需移动元素或采用其他策略",
+  "markdown": "\n### Linear Array Queue\n\n**Index convention**：使用 1-based `Q[1..n]`；Head 指向下一次 Dequeue 的槽位，Tail 指向下一次 Enqueue 的槽位；Linear Queue 不回绕\n\n**优点**：Head / Tail Index 单向后移、不回绕，规则直观\n\n**局限**：Tail 到数组末端后，不能直接复用 Head 前方的空槽；未 Empty 时需移动 / Compact 元素或采用其他策略。最后一个元素出队后，可以把 Head / Tail Reset 到 1，重新使用整个 Array\n\n| State | Condition |\n|---|---|\n| **Empty** | `head = tail` |\n| **Tail Exhausted** | `tail = n + 1` 且 `head < tail`（不回绕、也不先 Compact） |\n\n**Underflow**：Empty 时执行 `Dequeue()` 失败\n\n**Overflow / Enqueue Rejected**：Tail 已到 `n + 1` 且没有执行 Compact / Resize 时，不能继续 Enqueue。Head 前方可能有空槽，但必须先移动元素才能复用\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "11cbe60f5cd18df03f5db3d177e2a958124855680eb07c8afb398478321166b1",
-  "contentSha256": "69c86e1fe61c848c75fa3bd44c53ffeb0e89845d32bf01924bdd077b24b62743",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
+  "contentSha256": "736b4c0950077bb83e1281239083a6e95f434d890de9d5c51ddc9ede1b8ae628",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-operations"
 }

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "node-trees-heaps-q3",
-  "noteTitle": "Q3 · Trees & Heaps",
+  "noteTitle": "Tree & Heap",
   "id": "sec-tree-subtree",
-  "title": "Tree 与 subtree",
+  "title": "Tree & Subtree",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### Tree 与 subtree\n- Tree：hierarchical structure。\n- Node：parent-child relationship。\n- **Binary Tree**：∀ Node，`#Children ≤ 2`（Left / Right）；不要求 Balanced。Single Chain 也属于 Binary Tree。\n- Root；Internal node：至少有一个 child；Leaf / External node：没有 child。\n- ancestors；Depth：一个 node 到 root 之间的 edge 数，root depth = 0；最大 depth 对应树的 Height。\n- depth 为 i 的一层最多有 2^i 个 nodes。\n- descendants：从某节点向下寻找其后代。\n- subset：只要求选出一些 elements。\n- subtree：选定一个 root，连同它下面原有的所有 descendants 一起取出。\n- 单独一个 node 可以是一棵 tree，也可以构成 subtree；整棵 tree 也可以视为自己的 subtree。\n- Heap（complete + heap-order）是 Binary Tree 的一种；Binary Tree 是 Tree 的一种。",
+  "markdown": "\n### Tree & Subtree\n- Tree：hierarchical structure。\n- Node：parent-child relationship。\n- **Binary Tree**：∀ Node，`#Children ≤ 2`（Left / Right）；不要求 Balanced。Single Chain 也属于 Binary Tree。\n- Root；Internal node：至少有一个 child；Leaf / External node：没有 child。\n- ancestors；Depth：一个 node 到 root 之间的 edge 数，root depth = 0；最大 depth 对应树的 Height。\n- depth 为 i 的一层最多有 2^i 个 nodes。\n- descendants：从某节点向下寻找其后代。\n- subset：只要求选出一些 elements。\n- subtree：选定一个 root，连同它下面原有的所有 descendants 一起取出。\n- 单独一个 node 可以是一棵 tree，也可以构成 subtree；整棵 tree 也可以视为自己的 subtree。\n- Heap（complete + heap-order）是 Binary Tree 的一种；Binary Tree 是 Tree 的一种。",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-trees-heaps-q3.md",
-  "noteContentSha256": "ff06049d27889f0f78f48ce8674ddd75f99f3fa16b21e7c79e54efa6cda2488b",
-  "contentSha256": "e275d9393266e0522e02b36aa84adc697525048423b9a499eea9f01e2c144cc5",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "5f0df9d5705fbd04dcc4a6dc55f6f3c7ec336a76535d940f202d86fc3768e707",
+  "contentSha256": "4d459135d928b4aa3253db9146fcbb48dcf6750665d34d3614c62dc245cd5874",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-tree-subtree"
 }

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cis224-midterm-ieee754-floating-point",
-  "noteTitle": "IEEE 754 Floating Point & Precision",
+  "noteTitle": "IEEE 754 — Legacy Redirect",
   "id": "sec-precision-rounding-ae64f7",
-  "title": "Precision / Rounding 精度",
+  "title": "Precision / Rounding",
   "parentId": null,
   "hidden": false,
-  "markdown": "##### Precision / Rounding 精度\n\n• 精确性：Binary 小数能有限展开 ⇔ 约分后分母为 2 的幂\n\n  ◦ Half Precision 仍受位数/范围限制\n\n  ◦ 0.375=3/8 可精确，0.1₁₀ 无限循环 → 需近似/舍入\n",
+  "markdown": "### Precision / Rounding\n\n1.F₂ × 2ᵉ；finite binary fraction ⇔ reduced denominator is a power of 2\n\nCurrent content → [Number Representation](nodal://note/cis224-midterm-bits-integers-bitwise/sec-precision-rounding-ae64f7)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-ieee754-floating-point.md",
-  "noteContentSha256": "bd395a2c1b97deb6156201386c37de5a820e7240ac47a51529dbd07f48fadc7a",
-  "contentSha256": "46a9257fecf518060a1c8eb1e3309895b4eb9f4aa4c61c44194ee1c210139a8e",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "0ee9e01463859086d29be0e0d3dda554c78fb1921da68f74831a4a8034b1912e",
+  "contentSha256": "c24a212a15b60b509aa74613c96b92a5a44e00f04264ba3f4b9fe5652cf3fbb9",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-precision-rounding-ae64f7"
 }

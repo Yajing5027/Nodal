@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "quiz10-algorithm-design-techniques",
+  "noteTitle": "Algorithm Design Techniques",
+  "id": "sec-q10-greedy-algorithms",
+  "title": "Greedy Algorithms",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "\n### Greedy Algorithms\n\n课程表计划：11/18 · Lecture 22（CLRS Ch. 15 §15.1–15.3）。待真实课堂材料补充后再决定是否拆分子 Section。\n\n",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
+  "noteContentSha256": "475a0d3565206fda30ecc82ed4369791fe23b6daa3c2d1861eacbd062d21ffdd",
+  "contentSha256": "9076e6fe6b28e3a87441dbcf73b53a7083a0504a2f386a806027e1c78399f537",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-greedy-algorithms"
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-graph-fundamentals",
+  "title": "Graph Fundamentals",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "\n### Graph Fundamentals\n\nGraph = (V, E)，由 Vertices（顶点）和 Edges（边）组成",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+  "contentSha256": "84c1646bbb3634afee7c6c2717f232afe0193128646a21cd1541cbd47242d4ae",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-fundamentals"
+}

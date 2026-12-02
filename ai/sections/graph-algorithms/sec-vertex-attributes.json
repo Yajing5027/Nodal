@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-vertex-attributes",
+  "title": "Vertex Attributes",
+  "parentId": "sec-graph-fundamentals",
+  "hidden": false,
+  "markdown": "\n### Vertex Attributes\n\n| Attribute | Description |\n|---|---|\n| `d` | BFS: distance from the source in number of edges / DFS: discovery time / Shortest Paths: distance estimate |\n| `π` (Java field: `pi`) | Textbook predecessor notation; stored in `Vertex.pi`. BFS: predecessor / DFS: parent in the DFS forest / Prim (CLRS): parent in the MST / Shortest Paths: predecessor |\n| `f` | DFS: finish time → Topological Sort / SCC |\n| `color` | BFS / DFS: WHITE → GRAY → BLACK; also used by DFS-based Topological Sort and SCC |\n| `key` | Prim: minimum weight of an edge connecting `v` to the current MST; Priority Queue priority. Lecture 18 denotes this value as `d(v)`; CLRS uses `key[v]`. |\n| `adj` | Adjacency List; stores the adjacent vertices of the current vertex. |\n\n<small style=\"display:block;color:var(--nodal-svg-muted);font-size:0.78em;line-height:1.5\">大部分 Graph 算法不会直接创建并返回独立的路径集合，而用 Vertex Attributes 记录状态</small>\n\n<p style=\"text-align:center;margin:0.15em 0;color:var(--nodal-svg-muted);font-size:0.78em\">↓</p>\n\n<small style=\"display:block;color:var(--nodal-svg-muted);font-size:0.78em;line-height:1.5\">需要具体路径时，可根据 `π` 回溯出一条最短路径（但路径并非唯一，可能存在多条等长最短路径）</small>\n\n`time` is DFS's global clock, not a per-vertex attribute. `name` is a structural field. Kruskal's Priority Queue uses edge weights as keys, while Union-Find maintains set membership; neither is a shared Vertex Attribute.",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+  "contentSha256": "e9c2401bfd8d67c881d9a77a4d91c802d482068cf21a180c3893c50ea6a2d6cc",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-vertex-attributes"
+}

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-misses-repl",
   "title": "Misses & Replacement",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Misses & Replacement",
+  "markdown": "### Misses & Replacement\n\nMiss behavior and replacement are maintained in [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-behavior)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "ee39e744fec9d9e9f7d60950ebae31877586aca8787852e26609f6eb74f8e6a0",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "da3306d0b4ba5d0b5a58d08c00bbd9184a9dbee1364d53bde469cb20d5b5cd39",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-misses-repl"
 }

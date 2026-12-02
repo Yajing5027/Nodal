@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-conflict",
   "title": "Conflict Miss",
   "parentId": "sec-cc-miss-types",
   "hidden": false,
-  "markdown": "##### Conflict Miss",
+  "markdown": "#### Conflict Miss\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-behavior); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "687646ca671dbe2b72e5ce4db931fd4a8b2c00578726282932ae855e4edcace9",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "9f40a486d052d0e7b93d0cdbc0e1a9cc3e2f0ad8533fd5acd4bd1a476af602aa",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-conflict"
 }

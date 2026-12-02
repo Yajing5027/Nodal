@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "quiz10-algorithm-design-techniques",
+  "noteTitle": "Algorithm Design Techniques",
+  "id": "sec-q10-divide-conquer",
+  "title": "Divide-and-Conquer",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "\n### Divide-and-Conquer\n\n已讲：1201 · 2026-11-09 · Lecture 20（CLRS Ch. 4 §4.1–4.2）",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
+  "noteContentSha256": "475a0d3565206fda30ecc82ed4369791fe23b6daa3c2d1861eacbd062d21ffdd",
+  "contentSha256": "5d869e0eb51872a7786d0d7403c89211a74634211306ec059bc94282a4bb21ec",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-divide-conquer"
+}

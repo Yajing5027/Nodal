@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "memory-hierarchy-locality",
+  "noteTitle": "Memory Architecture",
+  "id": "sec-memory-cache-replacement",
+  "title": "Replacement Policies",
+  "parentId": "sec-memory-cache-behavior",
+  "hidden": false,
+  "markdown": "### Replacement Policies\n\n- **True LRU (Least Recently Used)** — evicts the Line that has not been accessed for the longest time; Hit / Fill updates recency\n- **Tree Pseudo-LRU** — uses fewer hardware bits to approximate recency; it does not guarantee the exact same victim as True LRU",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/memory-hierarchy-locality.md",
+  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
+  "contentSha256": "b1a9efccdea29f3a4e2d8a07a0e240e2b25b2ad2b444ecea21cd0ab6f653518b",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-replacement"
+}

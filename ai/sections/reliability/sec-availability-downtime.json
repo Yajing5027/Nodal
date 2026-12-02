@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "reliability",
+  "noteTitle": "Reliability",
+  "id": "sec-availability-downtime",
+  "title": "Availability & Downtime",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "### Availability & Downtime\n\n$$\nMTBF = MTTF + MTTR\n$$\n\n$$\nAvailability_{fraction} = \\frac{MTTF}{MTTF + MTTR}\n$$\n\n$$\nDowntime = (1 - Availability_{fraction}) \\times 8760\n$$\n\n$$\n\\color{gray}{\\scriptsize\nDowntime_{hour}=Downtime_{year}\\times8760\n\\quad\\cdot\\quad\nDowntime_{minute}=Downtime_{hour}\\times60\n\\quad\\cdot\\quad\nDowntime_{\\%}=Downtime_{year}\\times100\\%\n}\n$$\n",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/reliability.md",
+  "noteContentSha256": "93856121934535e4790bae3c397a4161ab4e76d7223e6de03d3506d4e35a9121",
+  "contentSha256": "cc7091b8ce5306b1d0b5c2317dcddbed2bca577c4a7226270d7af6a2b9348fc5",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-availability-downtime"
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "reliability",
+  "noteTitle": "Reliability",
+  "id": "sec-reliability-metrics",
+  "title": "Reliability Metrics",
+  "parentId": null,
+  "hidden": false,
+  "markdown": "### Reliability Metrics\n\n- **MTTF** — Mean Time To Failure（平均失效时间·寿命） $\\color{gray}{\\scriptsize \\uparrow}$\n- **MTBF** — Mean Time Between Failures（平均故障间隔） $\\color{gray}{\\scriptsize \\downarrow}$\n- **MTTR** — Mean Time To Repair（平均修复时间） $\\color{gray}{\\scriptsize \\downarrow}$\n\n$\\color{gray}{\\footnotesize \\uparrow\\ \\text{不可修复系统越长越好；}\\quad \\downarrow\\ \\text{可修复系统越短越好}}$",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/reliability.md",
+  "noteContentSha256": "93856121934535e4790bae3c397a4161ab4e76d7223e6de03d3506d4e35a9121",
+  "contentSha256": "f6031b4c2c99ddfa3199c44537ed1cd2c6b2110d2de8787a44a99fc7ec9ca00f",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-reliability-metrics"
+}

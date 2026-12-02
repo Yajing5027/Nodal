@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cis224-midterm-logic-circuits-alu",
-  "noteTitle": "Logic Gates, Adders & ALU",
+  "noteTitle": "Digital Logic",
   "id": "sec-03-original-content",
-  "title": "sec-03-original-content",
+  "title": "Archived placeholder",
   "parentId": null,
-  "hidden": false,
-  "markdown": "",
+  "hidden": true,
+  "markdown": "### Archived placeholder\n\nThis imported placeholder remains indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-logic-circuits-alu.md",
-  "noteContentSha256": "c3b058edb2dbe764672833898203d07d324e78a8770201cff68e08c40f1d777a",
-  "contentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c1972cec70be86da4a743f06ad6bb817cd9c1e9d64cf84d8d48af73bb62e70e1",
+  "contentSha256": "568fc6fe14e58081c1e67550811d23b84b2548972a5588941d51af8eb3b51f06",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-03-original-content"
 }

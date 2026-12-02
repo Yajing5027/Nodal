@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "nodal.ai.note.v1",
+  "id": "datapath-architecture",
+  "title": "Datapath",
+  "markdown": "\n<!-- nodal-panel:sec-datapath-five-components:visible -->\n\n## Five Components\n\nThe course's simplified Datapath model contains five components\n\n| Component | Role |\n|---|---|\n| **PC (Program Counter)** | Supplies the address of the instruction to fetch |\n| **Instruction Memory** | Returns the instruction stored at the address in PC |\n| **Register File** | Reads source-register operands and receives register write-back |\n| **ALU (Arithmetic Logic Unit)** | Performs arithmetic, logic, comparison, and effective-address calculations |\n| **Data Memory** | Is read by `lw` and written by `sw` |\n\n[CPU / Processor](nodal://note/cpu-processor/sec-cpu-structure) defines the processor components; this Note follows how the components work together\n\n<!-- nodal-panel:sec-datapath-five-steps:visible -->\n\n## Five Steps — F / D / E / M / W\n\n| Stage | Operation |\n|---|---|\n| **F — Fetch** | PC supplies an instruction address; Instruction Memory returns the instruction |\n| **D — Decode** | Control Unit decodes the instruction; Register File reads the required source registers |\n| **E — Execute** | ALU performs the operation, calculates an effective address, or compares branch operands |\n| **M — Memory** | `lw` reads Data Memory; `sw` writes Data Memory; other listed instructions do not access Data Memory |\n| **W — Write Back** | The destination register receives the ALU result or loaded data; stores and branches do not write a destination register |\n\nFor the 32-bit RISC-V instructions used in the course, the sequential next-PC candidate is **PC + 4**\n\n<!-- nodal-panel:sec-datapath-instruction-behavior:visible -->\n\n## Instruction Behavior\n\n| Instruction | ALU operation | Data Memory | Register write | Next PC |\n|---|---|---|---|---|\n| `add` / `sub` | Add / subtract | Not accessed | Write `rd` | PC + 4 |\n| `lw` | Base address + offset | Read | Write `rd` | PC + 4 |\n| `sw` | Base address + offset | Write | None | PC + 4 |\n| `beq` | Subtract to compare | Not accessed | None | PC + 4 if not taken; branch target if taken |\n\n<!-- nodal-panel:sec-datapath-branch-mux:visible -->\n\n## Branch MUX\n\nThe **Branch MUX** selects the next value written to PC\n\n- **Not taken** → select **PC + 4**\n- **Taken** → select **Branch Target**\n- For `beq`, the ALU compares the two register operands by subtraction; the comparison result controls the selection\n- In the course's RISC-V model, the comparison result is not stored in a flags register; it directly controls the MUX\n\n<!-- nodal-panel:sec-datapath-pipeline:visible -->\n\n## Pipeline\n\nPipelining overlaps multiple instructions by placing them in different stages during the same cycle\n\n- The five stages are **F → D → E → M → W**\n- With \\(n\\) instructions and \\(k\\) stages, an ideal pipeline takes \\(n+k-1\\) cycles, assuming one new instruction enters per cycle, every stage takes one cycle, and there are no stalls\n- Pipelining increases **throughput**; it does not inherently reduce the **latency** of one instruction\n\n**Hazards**\n\n- **Structural Hazard** — instructions compete for the same hardware resource\n- **Data Hazard (RAW)** — a later instruction needs a value that is not ready; use Forwarding or Stall\n- **Load-use** — when a dependent instruction immediately follows `lw`, the course pipeline with Forwarding still needs one bubble\n- **Control Hazard** — the next instruction path depends on a branch; a taken branch with a not-taken prediction flushes two younger instructions\n\nDetailed branch-prediction and speculation exam material remains in [CPU Performance, Pipeline & Prediction](nodal://note/cis224-midterm-cpu-performance-pipeline/sec-clock-prediction-speculation-61f465)\n\n<!-- nodal-panel:sec-datapath-physical-boundary:visible -->\n\n## Logical Datapath vs. Physical CPU\n\n- **Logical Datapath Model** — Instruction Memory and Data Memory can appear as functional blocks in the instruction-execution path\n- **Physical CPU Boundary** — Control Unit and the Core's internal Datapath belong to the CPU Core; Main Memory (DRAM) is normally outside the CPU Chip; Cache integration depends on the implementation\n- **Instruction Memory / Data Memory** are logical memory functions; their appearance in a Datapath diagram does not mean DRAM is physically inside the CPU\n- **System Level** — CPU, Main Memory, and I/O Devices communicate through a System Interconnect (Bus / Fabric)\n\n> A logical Datapath diagram explains functional relationships; a physical structure diagram explains chip boundaries\n\n[Computer System & Computer Architecture](nodal://note/computer-system-and-architecture) · [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-physical-hardware-memory-hierarchy) · [ISA / RISC-V](nodal://note/instruction-set-architecture-risc-v)\n",
+  "svgBlocks": [],
+  "sections": [
+    {
+      "id": "sec-datapath-five-components",
+      "title": "Five Components",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-five-components",
+      "resource": "ai/sections/datapath-architecture/sec-datapath-five-components.json"
+    },
+    {
+      "id": "sec-datapath-five-steps",
+      "title": "Five Steps — F / D / E / M / W",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-five-steps",
+      "resource": "ai/sections/datapath-architecture/sec-datapath-five-steps.json"
+    },
+    {
+      "id": "sec-datapath-instruction-behavior",
+      "title": "Instruction Behavior",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-instruction-behavior",
+      "resource": "ai/sections/datapath-architecture/sec-datapath-instruction-behavior.json"
+    },
+    {
+      "id": "sec-datapath-branch-mux",
+      "title": "Branch MUX",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-branch-mux",
+      "resource": "ai/sections/datapath-architecture/sec-datapath-branch-mux.json"
+    },
+    {
+      "id": "sec-datapath-pipeline",
+      "title": "Pipeline",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-pipeline",
+      "resource": "ai/sections/datapath-architecture/sec-datapath-pipeline.json"
+    },
+    {
+      "id": "sec-datapath-physical-boundary",
+      "title": "Logical Datapath vs. Physical CPU",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-physical-boundary",
+      "resource": "ai/sections/datapath-architecture/sec-datapath-physical-boundary.json"
+    }
+  ],
+  "sourcePath": "content/notes/datapath-architecture.md",
+  "contentSha256": "4193b15931e7571a18cd36bb38ce8f23638725055f9bb250cac889efa0c24f05",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture"
+}

@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cpu-cache-architecture",
-  "noteTitle": "CPU Cache Architecture",
+  "noteTitle": "Cache Architecture — Legacy Index",
   "id": "sec-cc-organization",
   "title": "Organization & Mapping",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Organization & Mapping",
+  "markdown": "### Organization & Mapping\n\nCache organization and geometry are maintained in [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-structure)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "1525c674c68b6e52529c11f785c252bb0aa70a0b262d08f5afed6f100d6cd7e2",
-  "contentSha256": "1edcc7d9a6a3efb3e028b4bd119513cb26f249dbae8218494efcb3580c254b09",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "contentSha256": "25f9c2c5a71272daba02b7350d859c7a365e8c10a6aa4c3fb59981f4419bb154",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-organization"
 }

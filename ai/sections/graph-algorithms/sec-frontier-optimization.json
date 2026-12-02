@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-frontier-optimization",
+  "title": "2. Frontier Optimization",
+  "parentId": "sec-shortest-paths",
+  "hidden": false,
+  "markdown": "#### 2. Frontier Optimization\n\n下一轮仅从上一轮被 Relax 的 Vertex 出发，检查它们的 `adj`，不必每轮遍历全部 `vertices()`。\n\n<small style=\"display:block;color:var(--nodal-svg-muted);font-size:0.78em;line-height:1.5\">在有向图中，`u.adj` 表示 `u` 的 outgoing neighbors（由 `u` 指向的邻接顶点）。</small>",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+  "contentSha256": "b578bad6b14b279aac569466293cf63dd62dd07ca6354b1f6df4aafdcf9c084c",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-frontier-optimization"
+}

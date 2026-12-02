@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "cis224-midterm-ieee754-floating-point",
-  "noteTitle": "IEEE 754 Floating Point & Precision",
+  "noteTitle": "IEEE 754 — Legacy Redirect",
   "id": "sec-02-original-content",
-  "title": "sec-02-original-content",
+  "title": "Archived placeholder",
   "parentId": null,
-  "hidden": false,
-  "markdown": "",
+  "hidden": true,
+  "markdown": "### Archived placeholder\n\nThis imported placeholder remains indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-ieee754-floating-point.md",
-  "noteContentSha256": "bd395a2c1b97deb6156201386c37de5a820e7240ac47a51529dbd07f48fadc7a",
-  "contentSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "0ee9e01463859086d29be0e0d3dda554c78fb1921da68f74831a4a8034b1912e",
+  "contentSha256": "568fc6fe14e58081c1e67550811d23b84b2548972a5588941d51af8eb3b51f06",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-02-original-content"
 }

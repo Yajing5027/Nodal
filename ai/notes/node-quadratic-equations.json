@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "nodal.ai.note.v1",
+  "id": "node-quadratic-equations",
+  "title": "Quadratic Equations（二次方程）",
+  "markdown": "<!-- nodal-panel:sec-quadratic-equations-core:visible -->\n# Quadratic Equations（二次方程）\n\n$$\nax^2+bx+c=0\\qquad(a\\ne0)\n$$\n\n**Discriminant（判别式）：**\n\n$$\n\\Delta=b^2-4ac\n$$\n\n- $\\Delta>0$：两个不同实根；$\\Delta=0$：一个二重实根；$\\Delta<0$：无实根\n\n**Quadratic Formula（求根公式）：**\n\n$$\nx=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}=\\frac{-b\\pm\\sqrt\\Delta}{2a}\n$$\n",
+  "svgBlocks": [],
+  "sections": [
+    {
+      "id": "sec-quadratic-equations-core",
+      "title": "Quadratic Equations（二次方程）",
+      "parentId": null,
+      "hidden": false,
+      "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-quadratic-equations&section=sec-quadratic-equations-core",
+      "resource": "ai/sections/node-quadratic-equations/sec-quadratic-equations-core.json"
+    }
+  ],
+  "sourcePath": "content/notes/node-quadratic-equations.md",
+  "contentSha256": "4847bd05ee10e2180236f82075ad174e1d19d765625717a7e2de218f3b3429cd",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-quadratic-equations"
+}

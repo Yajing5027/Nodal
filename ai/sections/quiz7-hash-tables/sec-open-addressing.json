@@ -1,7 +1,7 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "quiz7-hash-tables",
-  "noteTitle": "Quiz 7 · Hash Tables",
+  "noteTitle": "Hash Table",
   "id": "sec-open-addressing",
   "title": "Open Addressing",
   "parentId": "sec-collision-notes",
@@ -9,8 +9,8 @@
   "markdown": "### Open Addressing\n\n**Initial Slot occupied → Probe Sequence → Available Slot**（冲突元素仍存 Array 中，不额外使用 Linked Lists）\n\n- **Linear Probing**：逐格 +1；**Double Hashing**：Step = h₂(k)；Open Addressing 不一定逐格前进\n- **Full Table**：不能覆盖有效 Key；可能失败返回、抛异常或 Resize（依实现而定）",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz7-hash-tables.md",
-  "noteContentSha256": "c84fd66e5e9eb4870c56960983192a2e8835be86a8d2dfa3d7651c38ff45d67a",
+  "noteContentSha256": "841b2afcc63b8f07a5e9f63e7b98b5bb9e0627629088e05542a920880184f09d",
   "contentSha256": "c9a60049d9d483bddb654c16a40bf90258165ccd7cc7c1c50134edecdf7205f5",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&section=sec-open-addressing"
 }

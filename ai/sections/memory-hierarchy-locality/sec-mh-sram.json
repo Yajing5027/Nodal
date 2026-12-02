@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "memory-hierarchy-locality",
-  "noteTitle": "Memory Hierarchy & Locality",
+  "noteTitle": "Memory Architecture",
   "id": "sec-mh-sram",
   "title": "SRAM",
   "parentId": "sec-mh-tech",
   "hidden": false,
-  "markdown": "#### SRAM",
+  "markdown": "\n##### SRAM\n\n- **SRAM (Static RAM)** stores each bit in a bistable latch cell; the course explanation uses a flip-flop / latch model and records a 6-transistor cell\n- Once written, the state is retained while power is supplied; no periodic refresh is required\n- Faster but more expensive than DRAM; used for CPU Cache, where low access latency matters\n- Volatile: contents are lost when power is removed",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "d413eafd1e6640191ec1a780be87e89fec010ae2053be4ed562684ae3ba0ffbc",
-  "contentSha256": "806062b7f49f7b03d563c5dc40b980f0c5427689129c2cbc59fc1354d181dfe4",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
+  "contentSha256": "f7fc527854d2cb89d03a031c76cf480a2faf785141e1cd73770bf1485ca0efc2",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-sram"
 }

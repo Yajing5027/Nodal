@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "cis223-sorting-selection",
+  "noteTitle": "CIS 223 · Sorting & Selection",
+  "id": "sec-runtime-analysis",
+  "title": "Running Time Analysis",
+  "parentId": "sec-overview",
+  "hidden": false,
+  "markdown": "**Running Time & Growth** — Compare dominant asymptotic terms; sequential loops add costs, nested loops multiply, a single indexed lookup is O(1).\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 对数、线性、幂函数、指数、nⁿ 的增长阶不能按外观判断 → [Practice · Quiz 1 Q1](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-runtime-analysis&question=cis223-official-q1-01-original)\n- **易错点** — 按渐近增长率排序，不考虑常数因子 → [Practice · Quiz 2 Q1](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-runtime-analysis&question=cis223-official-q2-01-original)\n- **易错点** — 顺序循环是相加而非相乘 → [Practice · Quiz 2 Q2](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-runtime-analysis&question=cis223-official-q2-02-original)\n- **易错点** — 计算 mid 不意味着循环执行 Binary Search → [Practice · Quiz 2 Q3](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-runtime-analysis&question=cis223-official-q2-03-original)\n- **易错点** — 次数由 range(2**n) 决定，而不是由 i%n 决定 → [Practice · Quiz 2 Q4](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-runtime-analysis&question=cis223-official-q2-04-original)\n- **易错点** — 双重嵌套的两个 n 要相乘 → [Practice · Quiz 2 Q5](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-runtime-analysis&question=cis223-official-q2-05-original)",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/cis223-sorting-selection.md",
+  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
+  "contentSha256": "30062d010b9237c9ea8bfbf91cf52d1ef758a066e1eafe07d67db3e6124720ce",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-runtime-analysis"
+}

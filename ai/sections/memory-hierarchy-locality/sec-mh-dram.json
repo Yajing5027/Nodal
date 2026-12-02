@@ -1,16 +1,16 @@
 {
   "schemaVersion": "nodal.ai.section.v1",
   "noteId": "memory-hierarchy-locality",
-  "noteTitle": "Memory Hierarchy & Locality",
+  "noteTitle": "Memory Architecture",
   "id": "sec-mh-dram",
   "title": "DRAM",
   "parentId": "sec-mh-tech",
   "hidden": false,
-  "markdown": "#### DRAM",
+  "markdown": "\n##### DRAM\n\n- **DRAM (Dynamic RAM)** stores each bit using a transistor and a capacitor\n- Capacitor charge leaks over time, so a memory controller periodically refreshes DRAM by reading and rewriting its cells\n- Fewer components per bit allow higher density and lower cost; DRAM is therefore used for Main Memory\n- Refresh and access overhead make it slower than SRAM; it is volatile and loses data when power is removed\n- The archived class notes record approximately **64 ms** as a refresh-time example; treat it as a classroom illustration, not a universal DRAM specification",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "d413eafd1e6640191ec1a780be87e89fec010ae2053be4ed562684ae3ba0ffbc",
-  "contentSha256": "872457c8da2332b65987e2575e9b60b56a623789475f2d2def05028f4af119fd",
-  "publishedAt": "2026-11-11T08:27:11.632Z",
+  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
+  "contentSha256": "28613540aaec1af570563756898125281e0791dbe27d0b5d5575a6b817890446",
+  "publishedAt": "2026-12-02T19:53:56.730Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-dram"
 }
