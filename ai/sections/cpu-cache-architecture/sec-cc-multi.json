@@ -6,11 +6,11 @@
   "title": "Multilevel Design: L1 / L2 / L3",
   "parentId": "sec-cc-perf",
   "hidden": false,
-  "markdown": "#### Multilevel Design: L1 / L2 / L3\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-mh-levels); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
+  "markdown": "### Multilevel Design: L1 / L2 / L3\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-mh-levels); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
-  "contentSha256": "f8852b806306beba9f6b060529b1f54890846d9398c7407b430219eb17ba74a7",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "534a7049126ce15984e30f9bfac54b487b093c86da7d418e74f4cf1618f49fd3",
+  "contentSha256": "17cb4f4244c16d461f1703a8e6af95ae8451c0c64ecd7872656062367ca13b59",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-multi"
 }

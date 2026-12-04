@@ -6,11 +6,11 @@
   "title": "Computer Architecture & Processor Performance 计算机体系结构与处理器性能",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Computer Architecture & Processor Performance 计算机体系结构与处理器性能\n",
+  "markdown": "## Computer Architecture & Processor Performance 计算机体系结构与处理器性能\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-architecture-datapath-instructions.md",
-  "noteContentSha256": "2da5f9c61afb0c899fdf3db947ac3c8f36c1fb10337fd2f77861ed8a04412e6c",
-  "contentSha256": "af8b34e696dd8bfccebf47e37669db6eb57264c05f5f42e76410c1cd1e35e6a9",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ceb7de66d3c514ed3d3706abf9083112a25e43c47ee0b6f85708050efc1a99dc",
+  "contentSha256": "7f1b71176089f31d3064a9bbe5954588045237475fc2986c244b8acfd3576df1",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-computer-architecture-processor-performance-d87306"
 }

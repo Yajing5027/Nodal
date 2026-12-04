@@ -6,11 +6,11 @@
   "title": "Graph Application",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### Graph Application\n\nFor an **undirected graph**, an edge \\((u,v)\\) exists exactly when the reverse connection \\((v,u)\\) exists. Its Adjacency Matrix therefore satisfies:\n\n\\[\nM[u,v]=M[v,u]\n\\qquad\\Longrightarrow\\qquad\nM=M^T\n\\]\n\nA **directed graph** does not have to satisfy this condition: \\(u\\to v\\) does not imply \\(v\\to u\\).\n\nThis is the matrix property behind the symmetry of an undirected graph's Adjacency Matrix (see [Graph Representation](nodal://note/graph-algorithms/sec-graph-representation)).\n",
+  "markdown": "\n## Graph Application\n\nFor an **undirected graph**, an edge $(u,v)$ exists exactly when the reverse connection $(v,u)$ exists. Its Adjacency Matrix therefore satisfies:\n\n$$\nM[u,v]=M[v,u]\n\\qquad\\Longrightarrow\\qquad\nM=M^T\n$$\n\nA **directed graph** does not have to satisfy this condition: $u\\to v$ does not imply $v\\to u$.\n\nThis is the matrix property behind the symmetry of an undirected graph's Adjacency Matrix (see [Graph Representation](nodal://note/graph-algorithms/sec-graph-representation)).\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-symmetric-matrix.md",
-  "noteContentSha256": "4488d92f5d2ca21ec866049f1281e01aba2f395edbbe709b049959c3ce60bffb",
-  "contentSha256": "cd2cefaf7855c587993a71471293926aede0d322f41724e8024e48d11dc715c7",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "8e26fd4cd4f4c0a36f949eeb48ebe314485e5a23c46cca9892eb612dfe1f775c",
+  "contentSha256": "7c46155a2dbb0a5a462c8acb9a99215d88f3495049060770ebf8c4a2a66942b9",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-symmetric-matrix&section=sec-graph-application"
 }

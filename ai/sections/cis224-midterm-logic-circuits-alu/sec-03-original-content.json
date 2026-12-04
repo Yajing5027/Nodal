@@ -6,11 +6,11 @@
   "title": "Archived placeholder",
   "parentId": null,
   "hidden": true,
-  "markdown": "### Archived placeholder\n\nThis imported placeholder remains indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)\n",
+  "markdown": "## Archived placeholder\n\nThis imported placeholder remains indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-logic-circuits-alu.md",
-  "noteContentSha256": "c1972cec70be86da4a743f06ad6bb817cd9c1e9d64cf84d8d48af73bb62e70e1",
-  "contentSha256": "568fc6fe14e58081c1e67550811d23b84b2548972a5588941d51af8eb3b51f06",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "a61141ef4cc98208626bb5629908ccdc8847b5e2a0a92f9c23fbe2dfdeda5334",
+  "contentSha256": "87f498c0e680d145c4992f0d5d2936884078f25af45477d96ab947b2e583aa83",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-03-original-content"
 }

@@ -6,11 +6,11 @@
   "title": "Code",
   "parentId": "sec-insertion-sort",
   "hidden": false,
-  "markdown": "```java\nfor (int i = 1; i < a.length; i++) {\n    Key key = a[i];          // current key to insert\n    int j = i - 1;\n    // find position & shift\n    while (j >= 0 && a[j].compareTo(key) > 0) {\n        a[j + 1] = a[j];     // shift right\n        j--;\n    }\n    a[j + 1] = key;          // insert into vacant position\n}\n```\n\n- `i = 1` starts from the second element (a single element prefix $A[0]$ is trivially sorted).\n- Loop test `j >= 0` must precede `compareTo` to guard against index out-of-bounds.\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 先找 pos，再从右向左移动；不可从左向右覆盖未移动数据 → [Practice · Quiz 1 Q2 variant1](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-insertion-code&question=cis223-official-q1-02-variant1)\n- **易错点** — 先找 pos，再从右向左移动；不可从左向右覆盖未移动数据 → [Practice · Quiz 1 Q2 variant2](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-insertion-code&question=cis223-official-q1-02-variant2)",
+  "markdown": "#### Code\n\n```java\nfor (int i = 1; i < a.length; i++) {\n    Key key = a[i];          // current key to insert\n    int j = i - 1;\n    // find position & shift\n    while (j >= 0 && a[j].compareTo(key) > 0) {\n        a[j + 1] = a[j];     // shift right\n        j--;\n    }\n    a[j + 1] = key;          // insert into vacant position\n}\n```\n\n- `i = 1` starts from the second element (a single element prefix $A[0]$ is trivially sorted).\n- Loop test `j >= 0` must precede `compareTo` to guard against index out-of-bounds.\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 先找 pos，再从右向左移动；不可从左向右覆盖未移动数据 → [Practice · Quiz 1 Q2 variant1](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-insertion-code&question=cis223-official-q1-02-variant1)\n- **易错点** — 先找 pos，再从右向左移动；不可从左向右覆盖未移动数据 → [Practice · Quiz 1 Q2 variant2](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-insertion-code&question=cis223-official-q1-02-variant2)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
-  "contentSha256": "cf73fe6f15db04d5774963bfe81682009e47540c3fbf7280c1ace84da89fcacd",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
+  "contentSha256": "f7cf32e576f35144c24f7e384068993705310c3231cbad378500f7130bd6b013",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-insertion-code"
 }

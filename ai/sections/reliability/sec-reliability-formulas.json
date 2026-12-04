@@ -6,11 +6,11 @@
   "title": "MTTF",
   "parentId": null,
   "hidden": false,
-  "markdown": "### MTTF\n\n$$\n\\mathrm{AFR}_{\\mathrm{fraction}}=\\frac{8760}{\\mathrm{MTTF}}\\quad\\left[\\times100\\%\\right]\n$$\n\n$$\n\\mathrm{Failure\\ Count}=\\mathrm{Drive\\ Count}\\times\\mathrm{AFR}_{\\mathrm{fraction}}\n$$\n\n$\\color{gray}{\\footnotesize \\text{Failure Count = Expected Failures (预计) / Failed Drives (实际)}}$\n\n$$\n\\mathrm{Days\\ Between\\ Failures}=\\frac{365}{\\mathrm{Expected\\ Failures}}\n$$",
+  "markdown": "## MTTF\n\n$$\n\\mathrm{AFR}_{\\mathrm{fraction}}=\\frac{8760}{\\mathrm{MTTF}}\\quad\\left[\\times100\\%\\right]\n$$\n\n$$\n\\mathrm{Failure\\ Count}=\\mathrm{Drive\\ Count}\\times\\mathrm{AFR}_{\\mathrm{fraction}}\n$$\n\n$\\color{gray}{\\footnotesize \\text{Failure Count = Expected Failures (预计) / Failed Drives (实际)}}$\n\n$$\n\\mathrm{Days\\ Between\\ Failures}=\\frac{365}{\\mathrm{Expected\\ Failures}}\n$$",
   "svgBlocks": [],
   "sourcePath": "content/notes/reliability.md",
-  "noteContentSha256": "93856121934535e4790bae3c397a4161ab4e76d7223e6de03d3506d4e35a9121",
-  "contentSha256": "c86bfb62b73ac735a15fa022ea0cafbc51e5a936a17a2512b5e7445283b57d4d",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "e4a92abc70f0b1514c643e792d165cd52105564ca70920aadcfc4494056167b3",
+  "contentSha256": "f20a0f653ea7237b2f0a72a99af17f2a809eb55e2d51280c31e0983b1173f1bf",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-reliability-formulas"
 }

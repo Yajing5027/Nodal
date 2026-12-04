@@ -6,11 +6,11 @@
   "title": "Graph Traversal",
   "parentId": "sec-graph-algorithms",
   "hidden": false,
-  "markdown": "\n### Graph Traversal",
+  "markdown": "\n### Graph Traversal\n\n**BFS** 擅长寻找最短距离（无权图）；**DFS** 擅长探索图的结构。",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
-  "contentSha256": "d247c13c510ee48dd121d512f22c9592a700d561d34b1e845aba3618bb8de2d7",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
+  "contentSha256": "413468614e8b3615d91e1c5e7883fcc32dbddd08a06f316edbc348c520cb7764",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-traversal"
 }

@@ -6,11 +6,11 @@
   "title": "Resize Thrashing",
   "parentId": "sec-stack-operations",
   "hidden": false,
-  "markdown": "### Resize Thrashing\n\n**易错点**：Grow / Shrink 触发阈值间隔太小 → 少量 Push / Pop 就频繁 Resize，每次 Copy Θ(n) 个元素 → **Amortized Θ(n)，不再是 O(1)** → [练习 · Resize Thrashing](https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&mode=practice&section=sec-stack-resize-thrashing&question=cis223-q6-stack-resize-thrashing-v1)",
+  "markdown": "#### Resize Thrashing\n\n**易错点**：Grow / Shrink 触发阈值间隔太小 → 少量 Push / Pop 就频繁 Resize，每次 Copy Θ(n) 个元素 → **Amortized Θ(n)，不再是 O(1)** → [练习 · Resize Thrashing](https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&mode=practice&section=sec-stack-resize-thrashing&question=cis223-q6-stack-resize-thrashing-v1)",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
-  "contentSha256": "565f0fe27b9fe78a295a7d1f77d8919410faae39feb5b26797b5215cfb772eb0",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "contentSha256": "4c18eead301ed5ae90763172bf39820f1dca0be9957f44cafb9c30efab5e7bb6",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-stack-resize-thrashing"
 }

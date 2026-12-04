@@ -6,11 +6,11 @@
   "title": "Latency vs Bandwidth",
   "parentId": "sec-mh-access",
   "hidden": false,
-  "markdown": "\n##### Latency vs Bandwidth\n\n| Metric | What it measures | Key question |\n|---|---|---|\n| **Latency** | Waiting time for one request | How long until this access returns? |\n| **Bandwidth** | Data-transfer capacity per unit time | How much data can the path carry? |\n| **Throughput** | Actual data transferred or work completed per unit time | How much is actually completed? |\n\n- **Bandwidth ≠ Throughput**: a wide data path does not guarantee that it is fully used\n- Higher bandwidth does not automatically mean lower latency; multiple channels increase transfer capacity but do not remove the wait for an individual request",
+  "markdown": "\n### Latency vs Bandwidth\n\n| Metric | What it measures | Key question |\n|---|---|---|\n| **Latency** | Waiting time for one request | How long until this access returns? |\n| **Bandwidth** | Data-transfer capacity per unit time | How much data can the path carry? |\n| **Throughput** | Actual data transferred or work completed per unit time | How much is actually completed? |\n\n- **Bandwidth ≠ Throughput**: a wide data path does not guarantee that it is fully used\n- Higher bandwidth does not automatically mean lower latency; multiple channels increase transfer capacity but do not remove the wait for an individual request",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
-  "contentSha256": "581100bcdb56fbef70d776770aaf74f314a32401e088fb8a8b53ba2126aedc92",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "b6b96e997f7f0291c03c35260f04ca733f5f0c4c0b7cceec67396cda94757e3c",
+  "contentSha256": "19ee7b49dc65c7e82a61e3d61d6db75a2503014b910f1e1a4b3b2b42241019f7",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-contrast"
 }

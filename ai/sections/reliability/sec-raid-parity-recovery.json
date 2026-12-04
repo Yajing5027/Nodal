@@ -6,11 +6,11 @@
   "title": "RAID Parity & Recovery",
   "parentId": null,
   "hidden": false,
-  "markdown": "### RAID Parity & Recovery\n\nXOR (Exclusive OR)：同 0 · 异 1\n\n$$\n\\mathrm{Parity}=D_1\\oplus D_2\\oplus D_3\n$$\n\n$$\n\\mathrm{Lost\\ Block}=\\mathrm{Parity}\\oplus D_2\\oplus D_3\n$$\n",
+  "markdown": "## RAID Parity & Recovery\n\nXOR (Exclusive OR)：同 0 · 异 1\n\n$$\n\\mathrm{Parity}=D_1\\oplus D_2\\oplus D_3\n$$\n\n$$\n\\mathrm{Lost\\ Block}=\\mathrm{Parity}\\oplus D_2\\oplus D_3\n$$\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/reliability.md",
-  "noteContentSha256": "93856121934535e4790bae3c397a4161ab4e76d7223e6de03d3506d4e35a9121",
-  "contentSha256": "4cd244055c5fdb6d7509c992618a23d5c05f4b018870db3c8d5ce1b4f40eb5ff",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "e4a92abc70f0b1514c643e792d165cd52105564ca70920aadcfc4494056167b3",
+  "contentSha256": "e1fdeaf127e7859ce2c337316c87685366ef6d4bfa90bb826a8be50c87455a66",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-raid-parity-recovery"
 }

@@ -9,8 +9,8 @@
   "markdown": "## Five Steps — F / D / E / M / W\n\n| Stage | Operation |\n|---|---|\n| **F — Fetch** | PC supplies an instruction address; Instruction Memory returns the instruction |\n| **D — Decode** | Control Unit decodes the instruction; Register File reads the required source registers |\n| **E — Execute** | ALU performs the operation, calculates an effective address, or compares branch operands |\n| **M — Memory** | `lw` reads Data Memory; `sw` writes Data Memory; other listed instructions do not access Data Memory |\n| **W — Write Back** | The destination register receives the ALU result or loaded data; stores and branches do not write a destination register |\n\nFor the 32-bit RISC-V instructions used in the course, the sequential next-PC candidate is **PC + 4**",
   "svgBlocks": [],
   "sourcePath": "content/notes/datapath-architecture.md",
-  "noteContentSha256": "4193b15931e7571a18cd36bb38ce8f23638725055f9bb250cac889efa0c24f05",
+  "noteContentSha256": "a4e68c89aaefdc83926eb87472dbb41be0c3bcded57ef0fdb8c54a4c2e1b6700",
   "contentSha256": "a39bbc95949c78950c313bb4f7eb4bab1168d6f49fa9cc16ed974f4322ca1ca2",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-five-steps"
 }

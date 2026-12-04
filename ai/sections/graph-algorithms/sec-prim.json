@@ -6,11 +6,11 @@
   "title": "Prim",
   "parentId": "sec-minimum-spanning-trees",
   "hidden": false,
-  "markdown": "\n### Prim\n\n- 从任意 Vertex 开始，每次选择连接当前 Tree 与外部 Vertex 的最小权重 Edge\n- **Priority Queue**：初始存放所有 Vertices，按连接当前 Tree 的最小 Edge Weight（key）取出顶点，而非累计路径权重；未连接的顶点 key = ∞（起点除外）\n\n**Prim vs. Dijkstra**\n\nPrim 和 Dijkstra 的代码几乎一样，都是每次从优先队列里取最小的点，再更新邻居。区别在于看的东西不一样：Prim 看整体，只比单条边，要用总权重最小的边把所有点连起来；Dijkstra 看从起点出发的路径，比的是总距离，要找起点到每个点的最短路",
+  "markdown": "\n#### Prim\n\n- 从任意 Vertex 开始，每次选择连接当前 Tree 与外部 Vertex 的最小权重 Edge\n- **Priority Queue**：初始存放所有 Vertices，按连接当前 Tree 的最小 Edge Weight（key）取出顶点，而非累计路径权重；未连接的顶点 key = ∞（起点除外）\n\n**Prim vs. Dijkstra**\n\nPrim 和 Dijkstra 的代码几乎一样，都是每次从优先队列里取最小的点，再更新邻居。区别在于看的东西不一样：Prim 看整体，只比单条边，要用总权重最小的边把所有点连起来；Dijkstra 看从起点出发的路径，比的是总距离，要找起点到每个点的最短路",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
-  "contentSha256": "c5dc8662b7e458553625fbf70945f96572185851fba52d37b4707a96ff027e00",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
+  "contentSha256": "84373a62619309daeb872465d6d9b253fa99cd53ac49115769cd56aba002fdff",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-prim"
 }

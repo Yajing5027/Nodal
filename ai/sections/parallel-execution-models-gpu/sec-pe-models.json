@@ -6,11 +6,11 @@
   "title": "Execution & Programming Models",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Execution & Programming Models\n\nThe original outline is indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
+  "markdown": "## Execution & Programming Models\n\nThe original outline is indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-execution-models-gpu.md",
-  "noteContentSha256": "90c771fe421a97f4ee6fb79ad4c784e1007d7a362d0f853d111a176f3dc7ffe1",
-  "contentSha256": "49dd74c231c367b4a6712cf31f962b0da7d6a73bdb7adad6c8ca89e0d6c154f8",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "e6d2560d3a4f1f969a76c290518d2ee3a1de3d4d2b9efba20b893fd85f5ae0da",
+  "contentSha256": "082860bd05a1af0d89f92e0f00271294bdcc2ac1095fed4e146c1e69ce35c7f1",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-execution-models-gpu&section=sec-pe-models"
 }

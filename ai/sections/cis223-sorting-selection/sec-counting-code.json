@@ -6,11 +6,11 @@
   "title": "Code",
   "parentId": "sec-counting-sort",
   "hidden": false,
-  "markdown": "```java\nstatic void countingSort(int[] numbers, int k) {\n\n    // 1. 开 count\n    int[] count = new int[k];\n\n    // 2. 数每个数字出现几次\n    for (int number : numbers) {\n        count[number]++;\n    }\n\n    // 3. 把次数变成右边界\n    for (int i = 1; i < count.length; i++) {\n        count[i] += count[i - 1];\n    }\n\n    // 4. 开 output\n    int[] output = new int[numbers.length];\n\n    // 5. 从右往左，把每个数放到自己的位置\n    for (int i = numbers.length - 1; i >= 0; i--) {\n        int number = numbers[i];\n\n        count[number]--;\n\n        output[count[number]] = number;\n    }\n\n    // 6. copy back\n    for (int i = 0; i < numbers.length; i++) {\n        numbers[i] = output[i];\n    }\n}\n```",
+  "markdown": "#### Code\n\n```java\nstatic void countingSort(int[] numbers, int k) {\n\n    // 1. 开 count\n    int[] count = new int[k];\n\n    // 2. 数每个数字出现几次\n    for (int number : numbers) {\n        count[number]++;\n    }\n\n    // 3. 把次数变成右边界\n    for (int i = 1; i < count.length; i++) {\n        count[i] += count[i - 1];\n    }\n\n    // 4. 开 output\n    int[] output = new int[numbers.length];\n\n    // 5. 从右往左，把每个数放到自己的位置\n    for (int i = numbers.length - 1; i >= 0; i--) {\n        int number = numbers[i];\n\n        count[number]--;\n\n        output[count[number]] = number;\n    }\n\n    // 6. copy back\n    for (int i = 0; i < numbers.length; i++) {\n        numbers[i] = output[i];\n    }\n}\n```",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
-  "contentSha256": "1979defe88daf51e9af81a6e7f53eaacf3e54d94a64012a6bf277d745055a3b1",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
+  "contentSha256": "bc9fba316f5818c00ee7f4e1b3f030eddc511fa181b72fd96029d258dd10475a",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-counting-code"
 }

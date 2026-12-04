@@ -9,8 +9,8 @@
   "markdown": "### IEEE 754 Half Precision\n\n16-bit format：S|E|F = 1|5|10；Bias = 15\nStored fields → numeric value；E = stored exponent，e = real exponent",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-bits-integers-bitwise.md",
-  "noteContentSha256": "c79b34f3d8e07f11c2842570dcea2822df30ac4b5475f2658b8c7b2dda8e0467",
+  "noteContentSha256": "49ea2b4fb0cf3769cd74d14635c25c87c3905b218192c71687f6d60756a117fc",
   "contentSha256": "8dbbbb38777c7b1e192a8fafd9e9d11153db923554661f7211b4850bbdf4d382",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-ieee-754-half-precision-11515b"
 }

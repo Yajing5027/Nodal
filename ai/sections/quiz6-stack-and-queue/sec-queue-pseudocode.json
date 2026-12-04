@@ -6,11 +6,11 @@
   "title": "Circular Queue Pseudocode · CLRS §10.1",
   "parentId": "sec-queue-circular",
   "hidden": false,
-  "markdown": "\n### Circular Queue Pseudocode · CLRS §10.1\n\nCLRS 使用 1-based Array；Tail 指向下一插入槽位，Head 指向下一移除槽位。Tail / Head 到达数组末尾时回到 1\n\n```text\nENQUEUE(Q, x)\n    Q[Q.tail] = x\n    if Q.tail == Q.size\n        Q.tail = 1\n    else\n        Q.tail = Q.tail + 1\n\nDEQUEUE(Q)\n    x = Q[Q.head]\n    if Q.head == Q.size\n        Q.head = 1\n    else\n        Q.head = Q.head + 1\n    return x\n```\n\n**Boundary checks**：CLRS 这段伪代码省略了 Underflow / Overflow 检查；执行前仍需检查：\n- Enqueue 前：`next(tail) != head`，否则 Full\n- Dequeue 前：`head != tail`，否则 Empty\n",
+  "markdown": "\n##### Circular Queue Pseudocode · CLRS §10.1\n\nCLRS 使用 1-based Array；Tail 指向下一插入槽位，Head 指向下一移除槽位。Tail / Head 到达数组末尾时回到 1\n\n```text\nENQUEUE(Q, x)\n    Q[Q.tail] = x\n    if Q.tail == Q.size\n        Q.tail = 1\n    else\n        Q.tail = Q.tail + 1\n\nDEQUEUE(Q)\n    x = Q[Q.head]\n    if Q.head == Q.size\n        Q.head = 1\n    else\n        Q.head = Q.head + 1\n    return x\n```\n\n**Boundary checks**：CLRS 这段伪代码省略了 Underflow / Overflow 检查；执行前仍需检查：\n- Enqueue 前：`next(tail) != head`，否则 Full\n- Dequeue 前：`head != tail`，否则 Empty\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
-  "contentSha256": "d7c8443e8232e487cf587dc1490930940e952468f115f969de1062092cf50ccd",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "contentSha256": "12af7ec4e1f83f789434b11c1fa79f1cca06c1e809ade1bab7effc48d34c1dbc",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-pseudocode"
 }

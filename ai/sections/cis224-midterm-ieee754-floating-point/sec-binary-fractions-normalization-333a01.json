@@ -4,13 +4,13 @@
   "noteTitle": "IEEE 754 — Legacy Redirect",
   "id": "sec-binary-fractions-normalization-333a01",
   "title": "Binary Fractions / Normalization",
-  "parentId": null,
+  "parentId": "sec-ieee-754-half-precision-11515b",
   "hidden": false,
   "markdown": "### Binary Fractions / Normalization\n\n.b₁b₂…₂ = b₁×2⁻¹ + b₂×2⁻² + …\n\nCurrent content → [Number Representation](nodal://note/cis224-midterm-bits-integers-bitwise/sec-binary-fractions-normalization-333a01)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-ieee754-floating-point.md",
-  "noteContentSha256": "0ee9e01463859086d29be0e0d3dda554c78fb1921da68f74831a4a8034b1912e",
+  "noteContentSha256": "3350637b3c11c058e2a88a366ed238ea4d1091cce44079e4e665cbeb43c31db0",
   "contentSha256": "af3936c563efb6686e5dd98e47dff8e8b23c77a807aa301e1c976d72f437de0d",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-binary-fractions-normalization-333a01"
 }

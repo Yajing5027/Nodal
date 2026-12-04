@@ -6,11 +6,11 @@
   "title": "Hamming Code",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Hamming Code\n\nMultiple parity checks → Syndrome → error localization；Extended Hamming → double-error detection",
+  "markdown": "## Hamming Code\n\nMultiple parity checks → Syndrome → error localization；Extended Hamming → double-error detection",
   "svgBlocks": [],
   "sourcePath": "content/notes/error-detection-correction.md",
-  "noteContentSha256": "23bf17d44bd7dd32603e4b66559c06fa0417a552a9eab1dfb46c4a6f515ad4b4",
-  "contentSha256": "664026e41ac14b7622ada6f7065aa4da9d1178538ddbae0086df296a80e8d6b7",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "6b0874d7d798e5469937370c9f81a6881880f3f133a13d69c3eee268620f07fb",
+  "contentSha256": "bdd47c3475a42afe661984a0bc6f305560f257253afddb11907277ecd0ddf0cf",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-hamming-code"
 }

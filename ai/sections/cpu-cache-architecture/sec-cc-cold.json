@@ -9,8 +9,8 @@
   "markdown": "#### Compulsory / Cold Miss\n\nSee [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-behavior); the original empty placeholder is listed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+  "noteContentSha256": "534a7049126ce15984e30f9bfac54b487b093c86da7d418e74f4cf1618f49fd3",
   "contentSha256": "2596fa62c5c2bb47c4bf23cb499eded6648f09f77cabdc4b9436286cb19e320c",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-cold"
 }

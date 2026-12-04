@@ -6,11 +6,11 @@
   "title": "Simultaneous Minimum and Maximum",
   "parentId": "sec-selection",
   "hidden": false,
-  "markdown": "For even n, compare the first pair to initialize Min/Max, then compare subsequent pairs internally before checking candidates against Min/Max.\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 成对求 Min/Max 应首先比较第一对设定界值 → [Practice · Quiz 5 Q5](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-minmax-pairs&question=cis223-official-q5-05-original)",
+  "markdown": "### Simultaneous Minimum and Maximum\n\nFor even n, compare the first pair to initialize Min/Max, then compare subsequent pairs internally before checking candidates against Min/Max.\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 成对求 Min/Max 应首先比较第一对设定界值 → [Practice · Quiz 5 Q5](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-minmax-pairs&question=cis223-official-q5-05-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
-  "contentSha256": "19cc31cd2631970fa5ba500e22f5987cb8bf15eab97f44c131a447d9f51c8f2c",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
+  "contentSha256": "14c0f4752489a71193dea5853bdb2b759684e2611ec6650911f65787dc2f013e",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-minmax-pairs"
 }

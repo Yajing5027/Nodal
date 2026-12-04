@@ -9,8 +9,8 @@
   "markdown": "\n## 论证有效性与推理规则 (Inference Rules & Validity)\n\n- **有效论证 (Valid)**：前提全部为真时，结论必然为真（无反例）。\n\n$$\n\\text{Modus Ponens (肯定前件)}: \\quad P \\to Q, \\quad P \\quad \\therefore Q\n$$\n\n$$\n\\text{Modus Tollens (否定后件)}: \\quad P \\to Q, \\quad \\sim Q \\quad \\therefore \\sim P\n$$\n\n$$\n\\text{Disjunctive Syllogism (析取三段论)}: \\quad P \\lor Q, \\quad \\sim P \\quad \\therefore Q\n$$\n\n- **经典逻辑谬误**：\n  - 肯定后件 (Affirming Consequent): $P \\to Q, Q \\therefore P$（无效 ❌）\n  - 否定前件 (Denying Antecedent): $P \\to Q, \\sim P \\therefore \\sim Q$（无效 ❌）\n- **谓词推理四律**：UI (全称特例化), UG (全称概括), EI (存在特例化), EG (存在概括)。",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-discrete-logic-set-theory.md",
-  "noteContentSha256": "ceaf556b085480a3575c5291f1fc37dad8437e3a711cdbe805b4ab0144eb4b09",
+  "noteContentSha256": "69dc8114af9120b755c66b9b7bca9fc9d06661ca3c0178c36ff9a39615bcba0b",
   "contentSha256": "179b4dfebd7a4eb40808b8119b7bc3c7e983706056039525cd9173e6e67cbf2e",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-discrete-logic-set-theory&section=sec-logic-argument-inference-rules"
 }

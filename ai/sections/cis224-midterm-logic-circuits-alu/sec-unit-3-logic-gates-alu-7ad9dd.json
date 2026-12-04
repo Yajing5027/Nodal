@@ -6,11 +6,11 @@
   "title": "Legacy Index",
   "parentId": null,
   "hidden": true,
-  "markdown": "### Legacy Index\n\n归并后的知识入口：\n- [Logic Gates & Truth Tables](nodal://note/cis224-midterm-logic-circuits-alu/sec-logic-gates-recognition-523fbc)\n- [Boolean Algebra](nodal://note/cis224-midterm-logic-circuits-alu/sec-boolean-identities-de-morgan-848887)\n- [Combinational Circuits](nodal://note/cis224-midterm-logic-circuits-alu/sec-solving-master-2026-10-14-unit-3-logic-alu-03b71f)\n- [Sequential Circuits](nodal://note/cis224-midterm-logic-circuits-alu/sec-unit-3-logic-alu-50ac18)\n\n",
+  "markdown": "## Legacy Index\n\n归并后的知识入口：\n- [Logic Gates & Truth Tables](nodal://note/cis224-midterm-logic-circuits-alu/sec-logic-gates-recognition-523fbc)\n- [Boolean Algebra](nodal://note/cis224-midterm-logic-circuits-alu/sec-boolean-identities-de-morgan-848887)\n- [Combinational Circuits](nodal://note/cis224-midterm-logic-circuits-alu/sec-solving-master-2026-10-14-unit-3-logic-alu-03b71f)\n- [Sequential Circuits](nodal://note/cis224-midterm-logic-circuits-alu/sec-unit-3-logic-alu-50ac18)\n\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-logic-circuits-alu.md",
-  "noteContentSha256": "c1972cec70be86da4a743f06ad6bb817cd9c1e9d64cf84d8d48af73bb62e70e1",
-  "contentSha256": "a72edaf17f341ff47b9fdf012b4b6e5d0c5483ec92b031fc8e077fa14906b276",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "a61141ef4cc98208626bb5629908ccdc8847b5e2a0a92f9c23fbe2dfdeda5334",
+  "contentSha256": "10de66deab50833b2976ab3204c7cb34749a65dae2334978bdf3b4bb6ae1477b",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-unit-3-logic-gates-alu-7ad9dd"
 }

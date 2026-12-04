@@ -4,13 +4,13 @@
   "noteTitle": "Architecture, Datapath & Instructions",
   "id": "sec-unit-1-foundations-performance-ae4c90",
   "title": "Unit 1 — Foundations & Performance 基础架构与性能",
-  "parentId": null,
+  "parentId": "sec-computer-architecture-processor-performance-d87306",
   "hidden": false,
-  "markdown": "#### Unit 1 — Foundations & Performance 基础架构与性能\n",
+  "markdown": "### Unit 1 — Foundations & Performance 基础架构与性能\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-architecture-datapath-instructions.md",
-  "noteContentSha256": "2da5f9c61afb0c899fdf3db947ac3c8f36c1fb10337fd2f77861ed8a04412e6c",
-  "contentSha256": "0a3db5d4b4251fcac9f3228b6e3be9601513ed630b5444a5e0df613203f922c9",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ceb7de66d3c514ed3d3706abf9083112a25e43c47ee0b6f85708050efc1a99dc",
+  "contentSha256": "f57101e83eb731943c4379dea15cef583b708465c4ff6591c6dfbdbfd3dec827",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-unit-1-foundations-performance-ae4c90"
 }

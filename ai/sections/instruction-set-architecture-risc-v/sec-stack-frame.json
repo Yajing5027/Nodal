@@ -9,8 +9,8 @@
   "markdown": "\n### Stack Frame\n\n**Stack Memory** = 栈所在的内存区域；**Stack Frame** = 一次函数调用在栈中使用的空间\n\n- **Frame contents** — 按需保存 Return Address (`ra`)、需要恢复的寄存器（如 `s0`）、Local Variables、临时存入栈的值；每个 Frame 不一定包含全部内容\n- **Stack Pointer (`sp`)** — 指向当前已分配栈空间的低地址端；RISC-V Stack 向低地址增长\n- **`call` / `ra` / `ret`** — `call f` 将下一条指令地址写入 `ra` 并跳到 `f`；嵌套调用会覆盖 `ra`，若之后还要返回原调用者，就要先保存 `ra`；`ret` 按 `ra` 返回\n- **Offset** — `8(sp)` = 内存地址 `sp + 8`；`8` 是相对 `sp` 的 Byte Offset，不是函数或自动计算出来的变量\n- **Frame layout** — Frame 大小与 Offset 由函数需要和 ABI 约定决定；Leaf Function 若无需栈空间，通常不必仅为返回而保存 `ra`\n\n**Prologue / Epilogue · non-leaf function**\n\n```asm\nf:\n    addi sp, sp, -16\n    sd ra, 8(sp)\n    call g\n    ld ra, 8(sp)\n    addi sp, sp, 16\n    ret\n```\n\n`addi sp, sp, -16` 分配 16 bytes · `sd` 保存 `ra` · `ld` 恢复 `ra` · `addi sp, sp, 16` 恢复 `sp` 并释放 Frame（不清空内存）· `ret` 返回\n\n**Related** — [Stack · LIFO](nodal://note/quiz6-stack-and-queue/sec-stack) · [Graph DFS · Recursive Call Stack](nodal://note/graph-algorithms/sec-dfs)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/instruction-set-architecture-risc-v.md",
-  "noteContentSha256": "b07c1ad6f0ff5b60d6618deb029b7be0c8e03efa18c5a2911a1e7cfd171cb438",
+  "noteContentSha256": "2a0267083036f36713cb817da71af0a0f8b4cfbc9391cb857b018611c5b6504b",
   "contentSha256": "bcf0bf212c68073c7716db78e6419726e5c43077b08c05b09970ac1059c5e9a3",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-stack-frame"
 }

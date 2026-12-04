@@ -6,11 +6,11 @@
   "title": "Binary Fractions / Normalization",
   "parentId": "sec-ieee-754-half-precision-11515b",
   "hidden": false,
-  "markdown": "#### Binary Fractions / Normalization\n\n\\[\n.b_1b_2\\ldots_2=b_1\\times2^{-1}+b_2\\times2^{-2}+\\cdots\n\\]\n\n- Decimal fraction → Binary：连续乘 \\(2\\)，每次取整数位；余下小数继续，直到余数为 \\(0\\) 或需要舍入\n- Normalize：移动 binary point → \\(1.F_2\\times2^e\\)\n- Point 左移 → \\(e\\) 增大；Point 右移 → \\(e\\) 减小\n",
+  "markdown": "#### Binary Fractions / Normalization\n\n$$\n.b_1b_2\\ldots_2=b_1\\times2^{-1}+b_2\\times2^{-2}+\\cdots\n$$\n\n- Decimal fraction → Binary：连续乘 $2$，每次取整数位；余下小数继续，直到余数为 $0$ 或需要舍入\n- Normalize：移动 binary point → $1.F_2\\times2^e$\n- Point 左移 → $e$ 增大；Point 右移 → $e$ 减小\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-bits-integers-bitwise.md",
-  "noteContentSha256": "c79b34f3d8e07f11c2842570dcea2822df30ac4b5475f2658b8c7b2dda8e0467",
-  "contentSha256": "dbcd33a944c92681a74918834be9a0a29c419e282a764a9435bd56aa8b0ec179",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "49ea2b4fb0cf3769cd74d14635c25c87c3905b218192c71687f6d60756a117fc",
+  "contentSha256": "69b68c272d7d4f7261fa3efb7ff4310079e083b21fb84e6beefe8bbba5bcc9bb",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-binary-fractions-normalization-333a01"
 }

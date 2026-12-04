@@ -6,11 +6,11 @@
   "title": "Latency",
   "parentId": "sec-mh-access",
   "hidden": false,
-  "markdown": "\n##### Latency\n\n- **Memory Latency** is the waiting time from issuing one memory request until its data becomes available\n- A Main Memory access may take many CPU cycles; do not assume every memory access takes one cycle\n- **Class calculation**: at 3 GHz, one clock period is approximately 0.333 ns. A 100 ns memory read therefore takes about `100 / 0.333 ≈ 300 cycles`\n- Other lecture examples: L1 Cache ≈ 1 cycle; L2 ≈ 4 ns (about 4× L1); L3 ≈ 13× L1; Main Memory was illustrated as roughly 100× slower than L1, with another example using a factor of 300\n- SSD and HDD examples were in the microsecond and millisecond ranges, respectively. These are classroom comparisons, not fixed specifications for every device",
+  "markdown": "\n### Latency\n\n- **Memory Latency** is the waiting time from issuing one memory request until its data becomes available\n- A Main Memory access may take many CPU cycles; do not assume every memory access takes one cycle\n- **Class calculation**: at 3 GHz, one clock period is approximately 0.333 ns. A 100 ns memory read therefore takes about `100 / 0.333 ≈ 300 cycles`\n- Other lecture examples: L1 Cache ≈ 1 cycle; L2 ≈ 4 ns (about 4× L1); L3 ≈ 13× L1; Main Memory was illustrated as roughly 100× slower than L1, with another example using a factor of 300\n- SSD and HDD examples were in the microsecond and millisecond ranges, respectively. These are classroom comparisons, not fixed specifications for every device",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
-  "contentSha256": "cfac076b090925f227aebfe10830913fd7d1bbee20cd35d39bc50945c19e78e3",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "b6b96e997f7f0291c03c35260f04ca733f5f0c4c0b7cceec67396cda94757e3c",
+  "contentSha256": "d97415a304637ba0a5c16a0582133e4b51679ea4c921eeaf1938ed7c8656e11c",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-latency"
 }

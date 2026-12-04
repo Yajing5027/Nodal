@@ -6,11 +6,11 @@
   "title": "Topic Intake",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Topic Intake\n\n- **课程**：CIS 223 Algorithms\n- **日期**：2026-11-04（以 2026-10-14 版 Syllabus 为准）\n- **状态**：笔记已建立；Quiz 8 的实际题面、老师确认的考查范围和答案尚待提供\n- **课程日程提示**：同日课表安排 Lecture 19 · Shortest Paths；但当日 Lecture 的主题不自动等于 Quiz 8 的考查范围\n- **整理原则**：后续按 Q6 笔记模式，以独立 Section 按知识点归档；准确区分原题、选项、实际提交、教师答案、推导与易错点\n- **范围边界**：之前讨论的 BST / AVL、Traversal 与插入顺序暂不自动归到 Quiz 8；若实际 Q8 材料涉及，再按来源补入\n\n**待整理**：收到 Q8 原题、截图、教师讲义或课堂记录后，在本 Note 下逐节追加内容；不将未核验内容冒充老师原话或正式答案\n",
+  "markdown": "## Topic Intake\n\n- **课程**：CIS 223 Algorithms\n- **日期**：2026-11-04（以 2026-10-14 版 Syllabus 为准）\n- **状态**：笔记已建立；Quiz 8 的实际题面、老师确认的考查范围和答案尚待提供\n- **课程日程提示**：同日课表安排 Lecture 19 · Shortest Paths；但当日 Lecture 的主题不自动等于 Quiz 8 的考查范围\n- **整理原则**：后续按 Q6 笔记模式，以独立 Section 按知识点归档；准确区分原题、选项、实际提交、教师答案、推导与易错点\n- **范围边界**：之前讨论的 BST / AVL、Traversal 与插入顺序暂不自动归到 Quiz 8；若实际 Q8 材料涉及，再按来源补入\n\n**待整理**：收到 Q8 原题、截图、教师讲义或课堂记录后，在本 Note 下逐节追加内容；不将未核验内容冒充老师原话或正式答案\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz8-study-notes.md",
-  "noteContentSha256": "9b55ca869063c9c712134c6b1450bf17535ac88316205d943930451a689dd2e0",
-  "contentSha256": "d1059d2037e5a96839bc68edacf72ded8ff8aa312efb82a7d114a1a83c20b663",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "9e1a5749e54010dca0e9c1dd00bc27873248e6b8044b3cb92d3edaf499580e8c",
+  "contentSha256": "0ca541617aad84d7bcd7c2630479e5972cbd15d75108a646d6816b1910fd13fc",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz8-study-notes&section=sec-quiz8-overview"
 }

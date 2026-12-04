@@ -9,8 +9,8 @@
   "markdown": "#### x86-64 · $\\scriptscriptstyle\\text{CISC}$\n\nx86 指令集的 64-bit 扩展，常见于 Intel / AMD 的 PC 与 Server\n\n> *指令长度可变（1–15 bytes） · 随 PC 产业发展浪潮普及*",
   "svgBlocks": [],
   "sourcePath": "content/notes/instruction-set-architecture-risc-v.md",
-  "noteContentSha256": "b07c1ad6f0ff5b60d6618deb029b7be0c8e03efa18c5a2911a1e7cfd171cb438",
+  "noteContentSha256": "2a0267083036f36713cb817da71af0a0f8b4cfbc9391cb857b018611c5b6504b",
   "contentSha256": "cc3d4fa502046a3b7d0d51e926f3b5430e1ee0a1aa0799718bd90e1439cac6b9",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-x86-64"
 }

@@ -1,1 +1,0 @@
-import{Ft as e}from"./index-Bw53xapg.js";function t(t,n){return e(t,n,220)}export{t};

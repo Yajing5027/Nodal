@@ -6,11 +6,11 @@
   "title": "Legacy Draft — Unverified Reference",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Legacy Draft — Unverified Reference\n\n此区保存尚未被正式笔记替代的 **AI 旧稿**，供查证和逐项迁移。内容存在于旧稿 **≠ 已学习、已核验或一定正确**；正式区只保留我们已共同整理的部分。\n\n**证据与来源**：[CIS 224 Labs L6/L7](https://docs.google.com/document/d/1dGnNZGDW2FG9jeVo1RlY5XDLTvK04Yfc5CsMkT5AaLo)；[课程 Notes](https://docs.google.com/document/d/17MII0YV6j9WptFWDtQ9gnDnQhZVEsl1UQDCm98OSoyk)；[Quizzes & Exams](https://docs.google.com/document/d/1O5hGNn8vfpkZgKQ6qGDhqpkhIpLt99H_7-nVejEP7H4)。老师原题和 Lab 原文以这些 source materials 为准；旧稿中的例题解释与数值尚需逐项复核。\n\n**历史版本参考**：GitHub Git 历史保留迁移前的完整旧稿；Flynn 分类旧稿已在正式区覆盖并删除，其余子章节尚待逐项清理。",
+  "markdown": "## Legacy Draft — Unverified Reference\n\n此区保存尚未被正式笔记替代的 **AI 旧稿**，供查证和逐项迁移。内容存在于旧稿 **≠ 已学习、已核验或一定正确**；正式区只保留我们已共同整理的部分。\n\n**证据与来源**：[CIS 224 Labs L6/L7](https://docs.google.com/document/d/1dGnNZGDW2FG9jeVo1RlY5XDLTvK04Yfc5CsMkT5AaLo)；[课程 Notes](https://docs.google.com/document/d/17MII0YV6j9WptFWDtQ9gnDnQhZVEsl1UQDCm98OSoyk)；[Quizzes & Exams](https://docs.google.com/document/d/1O5hGNn8vfpkZgKQ6qGDhqpkhIpLt99H_7-nVejEP7H4)。老师原题和 Lab 原文以这些 source materials 为准；旧稿中的例题解释与数值尚需逐项复核。\n\n**历史版本参考**：GitHub Git 历史保留迁移前的完整旧稿；Flynn 分类旧稿已在正式区覆盖并删除，其余子章节尚待逐项清理。",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-quiz2-exam-quick-reference.md",
-  "noteContentSha256": "8d958c768997640c57b95c1c0281ec3a85ff58c3f88153191ab7e0a88fcb8fa7",
-  "contentSha256": "4c4090e6ee30b8adfda85b6548ea4c948d243ec49f9f2e16e9361da74bfafc93",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ffd770d63b6a701b16bdb53c5097950781fd6b209f92436de2af3caf41834a9c",
+  "contentSha256": "c95f7167c8f023e4c0c2cd0ffda269fd43d73c3b5999214402c3b5c64fad6b95",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-quiz2-exam-quick-reference&section=sec-c224-q2-legacy"
 }

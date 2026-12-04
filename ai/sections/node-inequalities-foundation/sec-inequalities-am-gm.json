@@ -6,11 +6,11 @@
   "title": "AM-GM Inequality（算术几何平均不等式）",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### AM-GM Inequality（算术几何平均不等式）\n\n**AM = Arithmetic Mean（算术平均数）**；**GM = Geometric Mean（几何平均数）**\n\n$$\n\\frac{a+b}{2}\\ge\\sqrt{ab}\\qquad(a,b\\ge0)\n$$\n\n等号成立：$a=b$\n",
+  "markdown": "\n## AM-GM Inequality（算术几何平均不等式）\n\n**AM = Arithmetic Mean（算术平均数）**；**GM = Geometric Mean（几何平均数）**\n\n$$\n\\frac{a+b}{2}\\ge\\sqrt{ab}\\qquad(a,b\\ge0)\n$$\n\n等号成立：$a=b$\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-inequalities-foundation.md",
-  "noteContentSha256": "ccbc41398383dcd5893f0b7b111f9141ae8988cf1675bc7e9f645d3c1e88179c",
-  "contentSha256": "d62cab0d9e0017f0d43c4e8ae0facde16fb2cdcce3c56f710cdca5134d1dc276",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ea9943459fca3eb8e35e672049c4031c72ba5924c03c5236f60d1ee0985983fa",
+  "contentSha256": "3ae57a89a9db5c628b72bda27bee05d398592bc1846e06f9f2a7697f716ea030",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-inequalities-foundation&section=sec-inequalities-am-gm"
 }

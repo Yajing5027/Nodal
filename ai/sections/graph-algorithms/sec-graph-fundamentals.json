@@ -6,11 +6,11 @@
   "title": "Graph Fundamentals",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### Graph Fundamentals\n\nGraph = (V, E)，由 Vertices（顶点）和 Edges（边）组成",
+  "markdown": "\n## Graph Fundamentals\n\nGraph = (V, E)，由 Vertices（顶点）和 Edges（边）组成",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
-  "contentSha256": "84c1646bbb3634afee7c6c2717f232afe0193128646a21cd1541cbd47242d4ae",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
+  "contentSha256": "f96bd9daeaad3ae5607bf6138e4c8e29192a75183059dc5891c5f170d1210355",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-fundamentals"
 }

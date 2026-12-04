@@ -9,8 +9,8 @@
   "markdown": "## Integer Representation\n\nN bits → 2^N possible bit patterns\nSame bits + different encoding → different value",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-bits-integers-bitwise.md",
-  "noteContentSha256": "c79b34f3d8e07f11c2842570dcea2822df30ac4b5475f2658b8c7b2dda8e0467",
+  "noteContentSha256": "49ea2b4fb0cf3769cd74d14635c25c87c3905b218192c71687f6d60756a117fc",
   "contentSha256": "3f254aec8bce4aba5275ce04836186003e9c37e5cac2b7015ae44b354f3b038a",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-unit-2-number-representation-conversion-e2bb64"
 }

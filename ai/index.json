@@ -1,13 +1,13 @@
 {
   "schemaVersion": "nodal.ai.index.v1",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "notes": [
     {
       "id": "heuer-2010",
       "title": "Jerry Heuer MAA-NCS Team Contest 2010",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2010",
       "resource": "ai/notes/heuer-2010.json",
-      "contentSha256": "63d21b6751bbd4578a6485e6f41984b56a1132a22238ed30f08a731bb73138c7",
+      "contentSha256": "f5047ab3df77aeec7b57281223be3e4a8c772d070404ce3278eda27ea7ee2cff",
       "sections": [
         {
           "id": "heuer-2010-p01",
@@ -96,7 +96,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2011",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2011",
       "resource": "ai/notes/heuer-2011.json",
-      "contentSha256": "99f15b829dfafa94557743fad1ba0681cbbfbb491543785724e6e620017f6f50",
+      "contentSha256": "873e7ab021724459ea879c6d9709b7eca42db0f16b694c37e0153ae1a2a5cfd7",
       "sections": [
         {
           "id": "heuer-2011-p01",
@@ -185,7 +185,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2012",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2012",
       "resource": "ai/notes/heuer-2012.json",
-      "contentSha256": "30317e55c304f6dd8a521979e96990ae200d26b083dda6a537699675b5e1561c",
+      "contentSha256": "c22d5528ddd0a43d4d4dfcf7740778bb2d23787f1ecfc542e9cc3fd3180e8268",
       "sections": [
         {
           "id": "heuer-2012-p01",
@@ -274,7 +274,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2013",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2013",
       "resource": "ai/notes/heuer-2013.json",
-      "contentSha256": "77ee1018f968fda37883b81288966c5d6c1f1f21abb521716d4a1763892bb000",
+      "contentSha256": "828686f8bcf01f0506828f2967c8e685423e1e657d5633144155c181d263a0b0",
       "sections": [
         {
           "id": "heuer-2013-p01",
@@ -363,7 +363,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2014",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2014",
       "resource": "ai/notes/heuer-2014.json",
-      "contentSha256": "1e85c331d3373a146be5756cd9f6cf3247c011e727f24f6e8f0b3e31ebb5edd7",
+      "contentSha256": "080ce404794eec866cb05a581b24008c82af11a0c688e9e1cf3eaf11ad6f8439",
       "sections": [
         {
           "id": "heuer-2014-p01",
@@ -452,7 +452,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2015",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2015",
       "resource": "ai/notes/heuer-2015.json",
-      "contentSha256": "861ebee08e1ef02bdd48ade45491fe23c358549fc7a6eb6ec90403254345f095",
+      "contentSha256": "edc9097957737f282a3684c169ba8b64d8c1426ab7786fe455f3e4cf647de58a",
       "sections": [
         {
           "id": "heuer-2015-p01",
@@ -541,7 +541,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2016",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2016",
       "resource": "ai/notes/heuer-2016.json",
-      "contentSha256": "fd676a19efac8e1c6bb7a82992869201dabd093cb166db183c631b0001403d55",
+      "contentSha256": "c047799eb48077e94e21d0108057994763d083e94f97c7b694b0e279597f26ec",
       "sections": [
         {
           "id": "heuer-2016-p01",
@@ -630,7 +630,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2017",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2017",
       "resource": "ai/notes/heuer-2017.json",
-      "contentSha256": "05bce07e137c2b560ba13acedf3b438a9c1b31a36097ce606d0464618c40d0ad",
+      "contentSha256": "9d93e843eae4d7dd0d9027c473172591d469e356f8dc498d02ad52798dec4ad0",
       "sections": [
         {
           "id": "heuer-2017-p01",
@@ -719,7 +719,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2018",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2018",
       "resource": "ai/notes/heuer-2018.json",
-      "contentSha256": "3ee425196c8ddf65a13bf3eede250047cebd7e4016f5f7f6a8b4fedbcfab0cc6",
+      "contentSha256": "f2d694edcf82a80172c899b3333bf6d326b690044932b45addcf630587df79ed",
       "sections": [
         {
           "id": "heuer-2018-p01",
@@ -808,7 +808,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2019",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2019",
       "resource": "ai/notes/heuer-2019.json",
-      "contentSha256": "434af81eed049c91dce73370a1cf3241bbe9390a789887289f5183bc6e68b86e",
+      "contentSha256": "4e7f3989447e7f6ae58c9f478d1f14de6e2a460c87f8a841b4060126e949f3d3",
       "sections": [
         {
           "id": "heuer-2019-p01",
@@ -897,7 +897,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2022",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2022",
       "resource": "ai/notes/heuer-2022.json",
-      "contentSha256": "d96949835acd0b2686e1dfd78ba45c426fc8a4247a8a3686d1accc119476e9c5",
+      "contentSha256": "5daf9d3fd66a32058b430c24ebbeaa9ed0c94087e8771f0b9ab8007f4762e723",
       "sections": [
         {
           "id": "heuer-2022-p01",
@@ -986,7 +986,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2023",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2023",
       "resource": "ai/notes/heuer-2023.json",
-      "contentSha256": "4e8689cb5fbecc74d2ddd981501d204498c6e2ad78dd25f66fb8f72cab05c4d6",
+      "contentSha256": "aeabd152af600c1ef731179c66d3b229c63e1f1d200375f191cc66ec52276bf7",
       "sections": [
         {
           "id": "heuer-2023-p01",
@@ -1075,7 +1075,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2024",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2024",
       "resource": "ai/notes/heuer-2024.json",
-      "contentSha256": "739e8d2db480dfc8a589518ca25fced22baa55456b174c95c4c6708e94996167",
+      "contentSha256": "d42e80567c2c378a599fad73a22b7b415835ecb809610b2913ce8be39c03f274",
       "sections": [
         {
           "id": "heuer-2024-p01",
@@ -1164,7 +1164,7 @@
       "title": "Jerry Heuer MAA-NCS Team Contest 2025",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2025",
       "resource": "ai/notes/heuer-2025.json",
-      "contentSha256": "12a9f2b2695e0153c2aef5f2d3014ca43583a284b741999ce060e5c2dc4e4f34",
+      "contentSha256": "adb382213a86431fd06256be12c887a0cd4aff93892f07325f338d975959f86a",
       "sections": [
         {
           "id": "heuer-2025-p01",
@@ -1408,7 +1408,7 @@
       "title": "Exponents & Logs",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-exponents-and-logs",
       "resource": "ai/notes/node-exponents-and-logs.json",
-      "contentSha256": "547bdbd4a651418d35d8e1897b9c587d23234e5944e7822bf551b9f7d8bcba37",
+      "contentSha256": "6deec8e05a3a116b60c765100dfbb8d43c6b16cf0d0d4793c585b83b149049a8",
       "sections": [
         {
           "id": "sec-exponents-and-logs-core",
@@ -1425,7 +1425,7 @@
       "title": "Limits",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-limits-foundation",
       "resource": "ai/notes/node-limits-foundation.json",
-      "contentSha256": "92d29159065bf8ad80eb643a53b042678e2a3d5a89a5cb95ed2ee8ef122f84d8",
+      "contentSha256": "c772ea953ec3a102233ea6f1a24a81c8146bd7f5583d34bde0d31ed20cfa0b6e",
       "sections": [
         {
           "id": "sec-limits-core",
@@ -1450,7 +1450,7 @@
       "title": "Telescoping — factor ↔ split ↔ cancel → boundary",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-telescoping-technique",
       "resource": "ai/notes/node-telescoping-technique.json",
-      "contentSha256": "ddd18062bedd14791fac6be3d8100908c0760142de404b43f4547010eeb131f6",
+      "contentSha256": "8adeeac8924dff92ce5ab196f3cfef2b8e273e9a799e97a1fbcd5a81defe4100",
       "sections": [
         {
           "id": "sec-telescoping-core",
@@ -1467,7 +1467,7 @@
       "title": "Tree & Heap",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3",
       "resource": "ai/notes/node-trees-heaps-q3.json",
-      "contentSha256": "5f0df9d5705fbd04dcc4a6dc55f6f3c7ec336a76535d940f202d86fc3768e707",
+      "contentSha256": "0557b87a43d48feedc5d45252aa06dc86ca4543d17fed46b9aad794fa30c2942",
       "sections": [
         {
           "id": "sec-ds-dimensions",
@@ -1540,7 +1540,7 @@
       "title": "Modular Arithmetic（模运算）",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-modular-arithmetic",
       "resource": "ai/notes/node-modular-arithmetic.json",
-      "contentSha256": "bd55fea53861d50170adb5954d724cd5e13ac191a78f26457969e18f7fd5c64e",
+      "contentSha256": "062e93e1590d8eeee9a73e102ba9171c306fc77ff02de79f9d7b23eb69cd7785",
       "sections": [
         {
           "id": "sec-modular-arithmetic-core",
@@ -1557,7 +1557,7 @@
       "title": "Algebraic Factorization（代数因式分解）",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-algebraic-factorization",
       "resource": "ai/notes/node-algebraic-factorization.json",
-      "contentSha256": "384f799c0dc8388b7c57b361595d4f3df23974cbf933eaa5ab4898f4a292e1c6",
+      "contentSha256": "566912c6afd4aaa9e30410d70e9043cba73653f11b72f07b5015054c2d843e61",
       "sections": [
         {
           "id": "sec-algebraic-factorization-core",
@@ -1582,7 +1582,7 @@
       "title": "Linked List",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list",
       "resource": "ai/notes/quiz6-linked-list.json",
-      "contentSha256": "df511b7c401bae7fb4a30128ff4e6ca6f7d1e0cb29733b06b6bbe289636352b0",
+      "contentSha256": "d20f9b157b6a35c334711fb25a20d37246b5cf3f35bfe6a89fa368898c1cbbe7",
       "sections": [
         {
           "id": "sec-structure",
@@ -1639,7 +1639,7 @@
       "title": "Architecture, Datapath & Instructions",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions",
       "resource": "ai/notes/cis224-midterm-architecture-datapath-instructions.json",
-      "contentSha256": "2da5f9c61afb0c899fdf3db947ac3c8f36c1fb10337fd2f77861ed8a04412e6c",
+      "contentSha256": "ceb7de66d3c514ed3d3706abf9083112a25e43c47ee0b6f85708050efc1a99dc",
       "sections": [
         {
           "id": "sec-04-original-content",
@@ -1660,7 +1660,7 @@
         {
           "id": "sec-unit-1-foundations-performance-ae4c90",
           "title": "Unit 1 — Foundations & Performance 基础架构与性能",
-          "parentId": null,
+          "parentId": "sec-computer-architecture-processor-performance-d87306",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-unit-1-foundations-performance-ae4c90",
           "resource": "ai/sections/cis224-midterm-architecture-datapath-instructions/sec-unit-1-foundations-performance-ae4c90.json"
@@ -1668,7 +1668,7 @@
         {
           "id": "sec-system-architecture-85e7fb",
           "title": "System Architecture",
-          "parentId": null,
+          "parentId": "sec-unit-1-foundations-performance-ae4c90",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-system-architecture-85e7fb",
           "resource": "ai/sections/cis224-midterm-architecture-datapath-instructions/sec-system-architecture-85e7fb.json"
@@ -1676,7 +1676,7 @@
         {
           "id": "sec-unit-4-processor-pipelining-ed0f09",
           "title": "Unit 4 — Processor & Pipelining 处理器与流水线",
-          "parentId": null,
+          "parentId": "sec-computer-architecture-processor-performance-d87306",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-unit-4-processor-pipelining-ed0f09",
           "resource": "ai/sections/cis224-midterm-architecture-datapath-instructions/sec-unit-4-processor-pipelining-ed0f09.json"
@@ -1684,7 +1684,7 @@
         {
           "id": "sec-components-4123ae",
           "title": "Components",
-          "parentId": null,
+          "parentId": "sec-unit-4-processor-pipelining-ed0f09",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-components-4123ae",
           "resource": "ai/sections/cis224-midterm-architecture-datapath-instructions/sec-components-4123ae.json"
@@ -1692,7 +1692,7 @@
         {
           "id": "sec-instruction-types-bf17ec",
           "title": "Instruction — Types",
-          "parentId": null,
+          "parentId": "sec-unit-4-processor-pipelining-ed0f09",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-instruction-types-bf17ec",
           "resource": "ai/sections/cis224-midterm-architecture-datapath-instructions/sec-instruction-types-bf17ec.json"
@@ -1712,7 +1712,7 @@
       "title": "Number Representation",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise",
       "resource": "ai/notes/cis224-midterm-bits-integers-bitwise.json",
-      "contentSha256": "c79b34f3d8e07f11c2842570dcea2822df30ac4b5475f2658b8c7b2dda8e0467",
+      "contentSha256": "49ea2b4fb0cf3769cd74d14635c25c87c3905b218192c71687f6d60756a117fc",
       "sections": [
         {
           "id": "sec-01-original-content",
@@ -1865,7 +1865,7 @@
       "title": "CPU Performance, Pipeline & Prediction",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline",
       "resource": "ai/notes/cis224-midterm-cpu-performance-pipeline.json",
-      "contentSha256": "62f12253e08c9e4bf71a9d0ed3d8bed5e4c880c75ad56dbd59929a28b21f7a21",
+      "contentSha256": "33165d9cdb9c1834c972acc9ca4bcb60314ee6e71e8ca777c785760e1d1dc22f",
       "sections": [
         {
           "id": "sec-05-original-content",
@@ -1886,7 +1886,7 @@
         {
           "id": "sec-solving-master-2026-10-14-unit-1-foundations-performa-26557f",
           "title": "【补充术语速查｜Solving Master 对照｜2026-10-14】 UNIT 1 — Foundations & Performance（附加，不改原笔记）",
-          "parentId": null,
+          "parentId": "sec-performance-8cb522",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline&section=sec-solving-master-2026-10-14-unit-1-foundations-performa-26557f",
           "resource": "ai/sections/cis224-midterm-cpu-performance-pipeline/sec-solving-master-2026-10-14-unit-1-foundations-performa-26557f.json"
@@ -1934,7 +1934,7 @@
         {
           "id": "sec-unit-1-foundations-47140d",
           "title": "UNIT 1 — FOUNDATIONS",
-          "parentId": null,
+          "parentId": "sec-2026-10-14-5f960e",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline&section=sec-unit-1-foundations-47140d",
           "resource": "ai/sections/cis224-midterm-cpu-performance-pipeline/sec-unit-1-foundations-47140d.json"
@@ -1942,7 +1942,7 @@
         {
           "id": "sec-unit-4-processor-pipeline-2e6e4f",
           "title": "UNIT 4 — PROCESSOR / PIPELINE",
-          "parentId": null,
+          "parentId": "sec-2026-10-14-5f960e",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline&section=sec-unit-4-processor-pipeline-2e6e4f",
           "resource": "ai/sections/cis224-midterm-cpu-performance-pipeline/sec-unit-4-processor-pipeline-2e6e4f.json"
@@ -1958,7 +1958,7 @@
         {
           "id": "sec-a2-practice-0b106c",
           "title": "A2 / Practice 逐题检索",
-          "parentId": null,
+          "parentId": "sec-cis-224-exam-solving-master-c2eb15",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline&section=sec-a2-practice-0b106c",
           "resource": "ai/sections/cis224-midterm-cpu-performance-pipeline/sec-a2-practice-0b106c.json"
@@ -1966,7 +1966,7 @@
         {
           "id": "sec-unit-1-foundations-performance-fd771c",
           "title": "UNIT 1 — Foundations · Performance",
-          "parentId": null,
+          "parentId": "sec-cis-224-exam-solving-master-c2eb15",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline&section=sec-unit-1-foundations-performance-fd771c",
           "resource": "ai/sections/cis224-midterm-cpu-performance-pipeline/sec-unit-1-foundations-performance-fd771c.json"
@@ -1974,7 +1974,7 @@
         {
           "id": "sec-unit-4-processor-pipeline-prediction-2d454b",
           "title": "UNIT 4 — Processor · Pipeline · Prediction",
-          "parentId": null,
+          "parentId": "sec-cis-224-exam-solving-master-c2eb15",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline&section=sec-unit-4-processor-pipeline-prediction-2d454b",
           "resource": "ai/sections/cis224-midterm-cpu-performance-pipeline/sec-unit-4-processor-pipeline-prediction-2d454b.json"
@@ -1982,7 +1982,7 @@
         {
           "id": "sec-a2-practice-8ed8f4",
           "title": "A2 / Practice 结果核对",
-          "parentId": null,
+          "parentId": "sec-cis-224-exam-solving-master-c2eb15",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline&section=sec-a2-practice-8ed8f4",
           "resource": "ai/sections/cis224-midterm-cpu-performance-pipeline/sec-a2-practice-8ed8f4.json"
@@ -1990,7 +1990,7 @@
         {
           "id": "sec-topic-4c3f56",
           "title": "考试前检查",
-          "parentId": null,
+          "parentId": "sec-cis-224-exam-solving-master-c2eb15",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-cpu-performance-pipeline&section=sec-topic-4c3f56",
           "resource": "ai/sections/cis224-midterm-cpu-performance-pipeline/sec-topic-4c3f56.json"
@@ -2002,7 +2002,7 @@
       "title": "IEEE 754 — Legacy Redirect",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point",
       "resource": "ai/notes/cis224-midterm-ieee754-floating-point.json",
-      "contentSha256": "0ee9e01463859086d29be0e0d3dda554c78fb1921da68f74831a4a8034b1912e",
+      "contentSha256": "3350637b3c11c058e2a88a366ed238ea4d1091cce44079e4e665cbeb43c31db0",
       "sections": [
         {
           "id": "sec-02-original-content",
@@ -2023,7 +2023,7 @@
         {
           "id": "sec-format-formula-6e61f4",
           "title": "Format / Formula",
-          "parentId": null,
+          "parentId": "sec-ieee-754-half-precision-11515b",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-format-formula-6e61f4",
           "resource": "ai/sections/cis224-midterm-ieee754-floating-point/sec-format-formula-6e61f4.json"
@@ -2031,7 +2031,7 @@
         {
           "id": "sec-binary-fractions-normalization-333a01",
           "title": "Binary Fractions / Normalization",
-          "parentId": null,
+          "parentId": "sec-ieee-754-half-precision-11515b",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-binary-fractions-normalization-333a01",
           "resource": "ai/sections/cis224-midterm-ieee754-floating-point/sec-binary-fractions-normalization-333a01.json"
@@ -2039,7 +2039,7 @@
         {
           "id": "sec-value-16-bit-float-621d0f",
           "title": "Value → 16-bit Float",
-          "parentId": null,
+          "parentId": "sec-ieee-754-half-precision-11515b",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-value-16-bit-float-621d0f",
           "resource": "ai/sections/cis224-midterm-ieee754-floating-point/sec-value-16-bit-float-621d0f.json"
@@ -2047,7 +2047,7 @@
         {
           "id": "sec-16-bit-float-hex-value-3aa4de",
           "title": "16-bit Float / Hex → Value",
-          "parentId": null,
+          "parentId": "sec-ieee-754-half-precision-11515b",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-16-bit-float-hex-value-3aa4de",
           "resource": "ai/sections/cis224-midterm-ieee754-floating-point/sec-16-bit-float-hex-value-3aa4de.json"
@@ -2055,7 +2055,7 @@
         {
           "id": "sec-special-cases-bec141",
           "title": "Special Cases",
-          "parentId": null,
+          "parentId": "sec-ieee-754-half-precision-11515b",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-special-cases-bec141",
           "resource": "ai/sections/cis224-midterm-ieee754-floating-point/sec-special-cases-bec141.json"
@@ -2063,7 +2063,7 @@
         {
           "id": "sec-precision-rounding-ae64f7",
           "title": "Precision / Rounding",
-          "parentId": null,
+          "parentId": "sec-ieee-754-half-precision-11515b",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-precision-rounding-ae64f7",
           "resource": "ai/sections/cis224-midterm-ieee754-floating-point/sec-precision-rounding-ae64f7.json"
@@ -2071,7 +2071,7 @@
         {
           "id": "sec-one-full-conversion-17ab9b",
           "title": "Full Conversion · Original SVG Preserved",
-          "parentId": null,
+          "parentId": "sec-ieee-754-half-precision-11515b",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-one-full-conversion-17ab9b",
           "resource": "ai/sections/cis224-midterm-ieee754-floating-point/sec-one-full-conversion-17ab9b.json"
@@ -2083,7 +2083,7 @@
       "title": "Digital Logic",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu",
       "resource": "ai/notes/cis224-midterm-logic-circuits-alu.json",
-      "contentSha256": "c1972cec70be86da4a743f06ad6bb817cd9c1e9d64cf84d8d48af73bb62e70e1",
+      "contentSha256": "a61141ef4cc98208626bb5629908ccdc8847b5e2a0a92f9c23fbe2dfdeda5334",
       "sections": [
         {
           "id": "sec-03-original-content",
@@ -2140,7 +2140,7 @@
       "title": "Stack & Queue",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue",
       "resource": "ai/notes/quiz6-stack-and-queue.json",
-      "contentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
+      "contentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
       "sections": [
         {
           "id": "sec-lifo",
@@ -2301,7 +2301,7 @@
       "title": "Algorithms · Shared Pitfalls",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=algorithms-shared-pitfalls",
       "resource": "ai/notes/algorithms-shared-pitfalls.json",
-      "contentSha256": "edd4b14c35b51dae7363cd54be8f68723ea0aee37c2957bac265622c275b82d3",
+      "contentSha256": "59351bbe33f54ab95a67f7c1b86fce24a993330d8346c95d3a3b8cd6dfa18ed6",
       "sections": [
         {
           "id": "sec-index-vs-value",
@@ -2334,7 +2334,7 @@
       "title": "CIS 223 · Sorting & Selection",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection",
       "resource": "ai/notes/cis223-sorting-selection.json",
-      "contentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
+      "contentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
       "sections": [
         {
           "id": "sec-overview",
@@ -2623,7 +2623,7 @@
       "title": "Data Structures · ADT vs Implementation",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-adt",
       "resource": "ai/notes/data-structures-adt.json",
-      "contentSha256": "b0d87cb5e068c72ffa9d193c19136b577f31dcb0a32a76babd4b451454c05faa",
+      "contentSha256": "21e07db1e2d6f51e8ff62c61031b159ed4c6cb0b6545de6d436a572bbab60b98",
       "sections": [
         {
           "id": "sec-adt-definition",
@@ -2664,7 +2664,7 @@
       "title": "Java",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=java",
       "resource": "ai/notes/java.json",
-      "contentSha256": "1a308334def78597b3a895731e53bddd6070e0dc99e9fa52f35d0ed5762ad4e6",
+      "contentSha256": "2b57939ea99eb26ad07bbb4947b134cbb4ce9e38cb5922f2481c417a9c842b73",
       "sections": [
         {
           "id": "sec-string-charat",
@@ -2738,7 +2738,7 @@
       "title": "Discrete Mathematics · Mathematical Logic & Set Theory",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-discrete-logic-set-theory",
       "resource": "ai/notes/node-discrete-logic-set-theory.json",
-      "contentSha256": "ceaf556b085480a3575c5291f1fc37dad8437e3a711cdbe805b4ab0144eb4b09",
+      "contentSha256": "69dc8114af9120b755c66b9b7bca9fc9d06661ca3c0178c36ff9a39615bcba0b",
       "sections": [
         {
           "id": "sec-logic-propositions-connectives",
@@ -2828,7 +2828,7 @@
       "title": "Java & Object-Oriented Programming",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-java-oop-fundamentals",
       "resource": "ai/notes/node-java-oop-fundamentals.json",
-      "contentSha256": "e13f5ea3b97754cd0ef172ae3b154e12728609fc1c459f2fc8b4755d1477e1b8",
+      "contentSha256": "ec2f021b586ad07b83d6f5fa0e5128e4313332e1d7607ae3850be28ccfacd752",
       "sections": [
         {
           "id": "sec-java-oop-core-principles",
@@ -2910,7 +2910,7 @@
       "title": "Hash Table",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables",
       "resource": "ai/notes/quiz7-hash-tables.json",
-      "contentSha256": "841b2afcc63b8f07a5e9f63e7b98b5bb9e0627629088e05542a920880184f09d",
+      "contentSha256": "c49d8357ed7fd44c1b31f90b1b33bdde1fc3a25ee2643a9835cdd68a0adc5e81",
       "sections": [
         {
           "id": "sec-hash-model",
@@ -3071,7 +3071,7 @@
       "title": "Algorithm Topics",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz8-study-notes",
       "resource": "ai/notes/quiz8-study-notes.json",
-      "contentSha256": "9b55ca869063c9c712134c6b1450bf17535ac88316205d943930451a689dd2e0",
+      "contentSha256": "9e1a5749e54010dca0e9c1dd00bc27873248e6b8044b3cb92d3edaf499580e8c",
       "sections": [
         {
           "id": "sec-quiz8-overview",
@@ -3168,7 +3168,7 @@
       "title": "Binary Search Tree",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees",
       "resource": "ai/notes/binary-search-trees.json",
-      "contentSha256": "be99f1b3823b5dba5d7d4cd419c061c072cfdd266372ca670f9fed706e201ad6",
+      "contentSha256": "8028ae9e7b4fc4ebb548e44536702f1eb0cd72d24a0ecf06d660d4ef7fcfb3c6",
       "sections": [
         {
           "id": "sec-bst-invariant-bounds",
@@ -3297,7 +3297,7 @@
       "title": "CIS 224 — Quiz 2 Exam Quick Reference",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-quiz2-exam-quick-reference",
       "resource": "ai/notes/cis224-quiz2-exam-quick-reference.json",
-      "contentSha256": "8d958c768997640c57b95c1c0281ec3a85ff58c3f88153191ab7e0a88fcb8fa7",
+      "contentSha256": "ffd770d63b6a701b16bdb53c5097950781fd6b209f92436de2af3caf41834a9c",
       "sections": [
         {
           "id": "sec-c224-q2-router",
@@ -3466,7 +3466,7 @@
       "title": "Cache Architecture — Legacy Index",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture",
       "resource": "ai/notes/cpu-cache-architecture.json",
-      "contentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
+      "contentSha256": "534a7049126ce15984e30f9bfac54b487b093c86da7d418e74f4cf1618f49fd3",
       "sections": [
         {
           "id": "sec-cc-fundamentals",
@@ -3699,7 +3699,7 @@
       "title": "Data Structures · Java Review",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-review",
       "resource": "ai/notes/data-structures-review.json",
-      "contentSha256": "60ff9479415cb1f3240cad67840ce5eb511f96003ba1e10877e87a5d83e88389",
+      "contentSha256": "cb11a8a3175d8ff2b41b3749366beb4f0fc4e7b0a9223c007fe279039894d94f",
       "sections": [
         {
           "id": "sec-ds-review-index",
@@ -3740,7 +3740,7 @@
       "title": "Memory Architecture",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality",
       "resource": "ai/notes/memory-hierarchy-locality.json",
-      "contentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
+      "contentSha256": "b6b96e997f7f0291c03c35260f04ca733f5f0c4c0b7cceec67396cda94757e3c",
       "sections": [
         {
           "id": "sec-mh-design",
@@ -3933,7 +3933,7 @@
       "title": "Parallel Execution Models & GPU",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-execution-models-gpu",
       "resource": "ai/notes/parallel-execution-models-gpu.json",
-      "contentSha256": "90c771fe421a97f4ee6fb79ad4c784e1007d7a362d0f853d111a176f3dc7ffe1",
+      "contentSha256": "e6d2560d3a4f1f969a76c290518d2ee3a1de3d4d2b9efba20b893fd85f5ae0da",
       "sections": [
         {
           "id": "sec-pe-taxonomy",
@@ -4070,7 +4070,7 @@
       "title": "Parallel Performance & Scalability",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability",
       "resource": "ai/notes/parallel-performance-scalability.json",
-      "contentSha256": "ef793e6b64a84d44beb78d712143f9f7b9b4c02d77d40f3987bd285a40a82ab3",
+      "contentSha256": "10aa0ad93cde29a43095a8529b9fdc5f76af89dcda0e572ebfcc5850f403b32b",
       "sections": [
         {
           "id": "sec-pp-work",
@@ -4249,7 +4249,7 @@
       "title": "Data Structure",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=data-structures-concept-map",
       "resource": "ai/notes/data-structures-concept-map.json",
-      "contentSha256": "99d849c0ae3e50071da5bb2f4e0bb4f0db6bb285a27e66d4a7f80c88a306e23e",
+      "contentSha256": "76cedc79e431636c8b0946e1bd3cbb841fda0caaa87f56e8ede925ade84a43ad",
       "sections": [
         {
           "id": "sec-ds-overview",
@@ -4330,7 +4330,7 @@
       "title": "Datapath",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture",
       "resource": "ai/notes/datapath-architecture.json",
-      "contentSha256": "4193b15931e7571a18cd36bb38ce8f23638725055f9bb250cac889efa0c24f05",
+      "contentSha256": "a4e68c89aaefdc83926eb87472dbb41be0c3bcded57ef0fdb8c54a4c2e1b6700",
       "sections": [
         {
           "id": "sec-datapath-five-components",
@@ -4387,7 +4387,7 @@
       "title": "Error Detection & Correction",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction",
       "resource": "ai/notes/error-detection-correction.json",
-      "contentSha256": "23bf17d44bd7dd32603e4b66559c06fa0417a552a9eab1dfb46c4a6f515ad4b4",
+      "contentSha256": "6b0874d7d798e5469937370c9f81a6881880f3f133a13d69c3eee268620f07fb",
       "sections": [
         {
           "id": "sec-foundation",
@@ -4468,7 +4468,7 @@
       "title": "Graph",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms",
       "resource": "ai/notes/graph-algorithms.json",
-      "contentSha256": "9f328f584355192a249c67c0b21aaf8311ad71d8c46ede6d28ed39c15f7ed727",
+      "contentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
       "sections": [
         {
           "id": "sec-graph-fundamentals",
@@ -4600,16 +4600,40 @@
         },
         {
           "id": "sec-shortest-paths",
-          "title": "Shortest Paths",
+          "title": "Single-Source Shortest Paths (SSSP)",
           "parentId": "sec-graph-algorithms",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-shortest-paths",
           "resource": "ai/sections/graph-algorithms/sec-shortest-paths.json"
         },
         {
+          "id": "sec-dag-shortest-paths",
+          "title": "DAG Shortest Paths",
+          "parentId": "sec-shortest-paths",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-dag-shortest-paths",
+          "resource": "ai/sections/graph-algorithms/sec-dag-shortest-paths.json"
+        },
+        {
+          "id": "sec-dijkstra",
+          "title": "Dijkstra",
+          "parentId": "sec-shortest-paths",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-dijkstra",
+          "resource": "ai/sections/graph-algorithms/sec-dijkstra.json"
+        },
+        {
+          "id": "sec-bellman-ford",
+          "title": "Bellman-Ford",
+          "parentId": "sec-shortest-paths",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-bellman-ford",
+          "resource": "ai/sections/graph-algorithms/sec-bellman-ford.json"
+        },
+        {
           "id": "sec-frontier-optimization",
           "title": "2. Frontier Optimization",
-          "parentId": "sec-shortest-paths",
+          "parentId": "sec-bellman-ford",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-frontier-optimization",
           "resource": "ai/sections/graph-algorithms/sec-frontier-optimization.json"
@@ -4625,7 +4649,7 @@
         {
           "id": "sec-quiz-code-cues",
           "title": "Quiz code cues",
-          "parentId": "sec-shortest-paths",
+          "parentId": "sec-bellman-ford",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-quiz-code-cues",
           "resource": "ai/sections/graph-algorithms/sec-quiz-code-cues.json"
@@ -4633,18 +4657,10 @@
         {
           "id": "sec-negative-weight-directed-cycle",
           "title": "Negative-Weight Directed Cycle",
-          "parentId": "sec-shortest-paths",
+          "parentId": "sec-bellman-ford",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-negative-weight-directed-cycle",
           "resource": "ai/sections/graph-algorithms/sec-negative-weight-directed-cycle.json"
-        },
-        {
-          "id": "sec-dag-shortest-paths",
-          "title": "DAG Shortest Paths",
-          "parentId": "sec-shortest-paths",
-          "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-dag-shortest-paths",
-          "resource": "ai/sections/graph-algorithms/sec-dag-shortest-paths.json"
         },
         {
           "id": "sec-topological-sort",
@@ -4669,7 +4685,7 @@
       "title": "ISA / RISC-V",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v",
       "resource": "ai/notes/instruction-set-architecture-risc-v.json",
-      "contentSha256": "b07c1ad6f0ff5b60d6618deb029b7be0c8e03efa18c5a2911a1e7cfd171cb438",
+      "contentSha256": "2a0267083036f36713cb817da71af0a0f8b4cfbc9391cb857b018611c5b6504b",
       "sections": [
         {
           "id": "sec-isa",
@@ -4848,7 +4864,7 @@
       "title": "Inequalities（不等式）",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-inequalities-foundation",
       "resource": "ai/notes/node-inequalities-foundation.json",
-      "contentSha256": "ccbc41398383dcd5893f0b7b111f9141ae8988cf1675bc7e9f645d3c1e88179c",
+      "contentSha256": "ea9943459fca3eb8e35e672049c4031c72ba5924c03c5236f60d1ee0985983fa",
       "sections": [
         {
           "id": "sec-inequalities-difference",
@@ -4949,7 +4965,7 @@
       "title": "Symmetric Matrix",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-symmetric-matrix",
       "resource": "ai/notes/node-symmetric-matrix.json",
-      "contentSha256": "4488d92f5d2ca21ec866049f1281e01aba2f395edbbe709b049959c3ce60bffb",
+      "contentSha256": "8e26fd4cd4f4c0a36f949eeb48ebe314485e5a23c46cca9892eb612dfe1f775c",
       "sections": [
         {
           "id": "sec-definition",
@@ -4982,7 +4998,7 @@
       "title": "Algorithm Design Techniques",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques",
       "resource": "ai/notes/quiz10-algorithm-design-techniques.json",
-      "contentSha256": "475a0d3565206fda30ecc82ed4369791fe23b6daa3c2d1861eacbd062d21ffdd",
+      "contentSha256": "ba456297f39b96c3144b81aebab2b6ddd22a4d2b9598106ca918941091e4bc2f",
       "sections": [
         {
           "id": "sec-q10-divide-conquer",
@@ -5047,7 +5063,7 @@
       "title": "Reliability",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability",
       "resource": "ai/notes/reliability.json",
-      "contentSha256": "93856121934535e4790bae3c397a4161ab4e76d7223e6de03d3506d4e35a9121",
+      "contentSha256": "e4a92abc70f0b1514c643e792d165cd52105564ca70920aadcfc4494056167b3",
       "sections": [
         {
           "id": "sec-reliability-metrics",

@@ -6,11 +6,11 @@
   "title": "Upper Bound & Diminishing Returns",
   "parentId": "sec-pp-amdahl",
   "hidden": false,
-  "markdown": "##### Upper Bound & Diminishing Returns\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
+  "markdown": "#### Upper Bound & Diminishing Returns\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-performance-scalability.md",
-  "noteContentSha256": "ef793e6b64a84d44beb78d712143f9f7b9b4c02d77d40f3987bd285a40a82ab3",
-  "contentSha256": "c7499f61e8b0e6710bd7af2a9c986f6ed235fee7e8538e742212c2eca3b4ed3f",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "10aa0ad93cde29a43095a8529b9fdc5f76af89dcda0e572ebfcc5850f403b32b",
+  "contentSha256": "7b97e4fdc3fb1c2dd50bae821eed383a25087b1914f9d082120efcd49f58def0",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability&section=sec-pp-upper"
 }

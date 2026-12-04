@@ -4,13 +4,13 @@
   "noteTitle": "IEEE 754 — Legacy Redirect",
   "id": "sec-special-cases-bec141",
   "title": "Special Cases",
-  "parentId": null,
+  "parentId": "sec-ieee-754-half-precision-11515b",
   "hidden": false,
   "markdown": "### Special Cases\n\nE=00000：F=0 → ±0；F≠0 → Subnormal\n\n(−1)ˢ × 0.F₂ × 2⁻¹⁴\n\nE=11111：F=0 → ±Infinity；F≠0 → NaN\n\nCurrent content → [Number Representation](nodal://note/cis224-midterm-bits-integers-bitwise/sec-special-cases-bec141)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-ieee754-floating-point.md",
-  "noteContentSha256": "0ee9e01463859086d29be0e0d3dda554c78fb1921da68f74831a4a8034b1912e",
+  "noteContentSha256": "3350637b3c11c058e2a88a366ed238ea4d1091cce44079e4e665cbeb43c31db0",
   "contentSha256": "3564059bbea956a4b56c348eacfc1b58e08985110b562bcffec2eb193d53b675",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-ieee754-floating-point&section=sec-special-cases-bec141"
 }

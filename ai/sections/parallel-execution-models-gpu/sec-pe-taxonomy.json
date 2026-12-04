@@ -6,11 +6,11 @@
   "title": "Architecture Classification",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Architecture Classification\n\nThe original outline is indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
+  "markdown": "## Architecture Classification\n\nThe original outline is indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-execution-models-gpu.md",
-  "noteContentSha256": "90c771fe421a97f4ee6fb79ad4c784e1007d7a362d0f853d111a176f3dc7ffe1",
-  "contentSha256": "07277a718da4c4a8f383099ea641bedce6129ed20b133abda05805153ab78490",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "e6d2560d3a4f1f969a76c290518d2ee3a1de3d4d2b9efba20b893fd85f5ae0da",
+  "contentSha256": "58df524b1554e9cc4e464ee7405ef07da4a522917628b50942eec1c9ddedf0d4",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-execution-models-gpu&section=sec-pe-taxonomy"
 }

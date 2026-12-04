@@ -6,11 +6,11 @@
   "title": "Logical Deletion · Legacy Reference",
   "parentId": null,
   "hidden": true,
-  "markdown": "\n### Logical Deletion · Legacy Reference\n\nThe general distinction between logical deletion and memory reclamation is maintained in [Data Structure · Space Complexity / Memory Overhead](nodal://note/data-structures-concept-map/sec-ds-space-overhead-locality). This historical Section ID remains for older references.\n",
+  "markdown": "\n## Logical Deletion · Legacy Reference\n\nThe general distinction between logical deletion and memory reclamation is maintained in [Data Structure · Space Complexity / Memory Overhead](nodal://note/data-structures-concept-map/sec-ds-space-overhead-locality). This historical Section ID remains for older references.\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
-  "contentSha256": "89c1b077cc9b8e8b1e699872b653648075bc4f4bc8317e8daaa9e171c53f7db9",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "contentSha256": "884a7d368a1f099efaca62d3d0792f835c80ad5fda3cb0d8af89b7fc71fc2458",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-logical-vs-physical"
 }

@@ -6,11 +6,11 @@
   "title": "Average Memory Access Time (AMAT)",
   "parentId": "sec-cc-perf",
   "hidden": false,
-  "markdown": "#### Average Memory Access Time (AMAT)\n\nAMAT is maintained in [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-performance)",
+  "markdown": "### Average Memory Access Time (AMAT)\n\nAMAT is maintained in [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-performance)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
-  "contentSha256": "8772a280cdf3f697e251c6c1c963706e6e83e6ee524f86cf4270decd6a865137",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "534a7049126ce15984e30f9bfac54b487b093c86da7d418e74f4cf1618f49fd3",
+  "contentSha256": "8bb544c6aa8f37ae30170cd01f84857181a7daad03481f34856a1da62ecd1a33",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-amat"
 }

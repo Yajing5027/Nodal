@@ -9,8 +9,8 @@
   "markdown": "## Five Components\n\nThe course's simplified Datapath model contains five components\n\n| Component | Role |\n|---|---|\n| **PC (Program Counter)** | Supplies the address of the instruction to fetch |\n| **Instruction Memory** | Returns the instruction stored at the address in PC |\n| **Register File** | Reads source-register operands and receives register write-back |\n| **ALU (Arithmetic Logic Unit)** | Performs arithmetic, logic, comparison, and effective-address calculations |\n| **Data Memory** | Is read by `lw` and written by `sw` |\n\n[CPU / Processor](nodal://note/cpu-processor/sec-cpu-structure) defines the processor components; this Note follows how the components work together",
   "svgBlocks": [],
   "sourcePath": "content/notes/datapath-architecture.md",
-  "noteContentSha256": "4193b15931e7571a18cd36bb38ce8f23638725055f9bb250cac889efa0c24f05",
+  "noteContentSha256": "a4e68c89aaefdc83926eb87472dbb41be0c3bcded57ef0fdb8c54a4c2e1b6700",
   "contentSha256": "9cdf098eb57e50717844b05e87d409e42035981c5c4bf3f0262a40dce75884b0",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-five-components"
 }

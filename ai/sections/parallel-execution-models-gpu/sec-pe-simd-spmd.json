@@ -6,11 +6,11 @@
   "title": "SIMD vs SPMD",
   "parentId": "sec-pe-models",
   "hidden": false,
-  "markdown": "##### SIMD vs SPMD\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
+  "markdown": "### SIMD vs SPMD\n\nOutline-only section moved to [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-execution-models-gpu.md",
-  "noteContentSha256": "90c771fe421a97f4ee6fb79ad4c784e1007d7a362d0f853d111a176f3dc7ffe1",
-  "contentSha256": "2b66dc839876e984b230a53907519f5cc0a06627e4f8b42aad5d467a431ca75c",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "e6d2560d3a4f1f969a76c290518d2ee3a1de3d4d2b9efba20b893fd85f5ae0da",
+  "contentSha256": "eb84535dca07c63578474dffdb286f7eb5df56bc50634fa29c7a733836234c6b",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-execution-models-gpu&section=sec-pe-simd-spmd"
 }

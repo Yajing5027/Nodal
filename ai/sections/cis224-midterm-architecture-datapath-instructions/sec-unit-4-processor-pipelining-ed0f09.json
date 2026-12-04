@@ -4,13 +4,13 @@
   "noteTitle": "Architecture, Datapath & Instructions",
   "id": "sec-unit-4-processor-pipelining-ed0f09",
   "title": "Unit 4 — Processor & Pipelining 处理器与流水线",
-  "parentId": null,
+  "parentId": "sec-computer-architecture-processor-performance-d87306",
   "hidden": false,
-  "markdown": "#### Unit 4 — Processor & Pipelining 处理器与流水线\n",
+  "markdown": "### Unit 4 — Processor & Pipelining 处理器与流水线\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-architecture-datapath-instructions.md",
-  "noteContentSha256": "2da5f9c61afb0c899fdf3db947ac3c8f36c1fb10337fd2f77861ed8a04412e6c",
-  "contentSha256": "e28c448f1237f0a7b461d0c317f910ed562b9aaab69abfd1f86ba4ff131ef220",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ceb7de66d3c514ed3d3706abf9083112a25e43c47ee0b6f85708050efc1a99dc",
+  "contentSha256": "d6c1e814dfe63cd283df8989573cdb561862f48db2a698eaa394c4af8a9ccd47",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-unit-4-processor-pipelining-ed0f09"
 }

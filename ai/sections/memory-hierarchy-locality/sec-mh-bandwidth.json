@@ -6,11 +6,11 @@
   "title": "Bandwidth",
   "parentId": "sec-mh-access",
   "hidden": false,
-  "markdown": "\n##### Bandwidth\n\n- **Bandwidth** is the amount of data a memory path can transfer per unit time\n- The lecture's RAM example uses a **64-bit channel = 8 bytes**; Dual-channel RAM provides two data paths and increases available transfer bandwidth\n- More channels can increase bandwidth, but they do not eliminate the latency of an individual access\n- The lecture compares high-bandwidth L1 Cache, Dual-channel RAM, NVMe SSD, and HDD; its example rates are illustrative, not universal device specifications",
+  "markdown": "\n### Bandwidth\n\n- **Bandwidth** is the amount of data a memory path can transfer per unit time\n- The lecture's RAM example uses a **64-bit channel = 8 bytes**; Dual-channel RAM provides two data paths and increases available transfer bandwidth\n- More channels can increase bandwidth, but they do not eliminate the latency of an individual access\n- The lecture compares high-bandwidth L1 Cache, Dual-channel RAM, NVMe SSD, and HDD; its example rates are illustrative, not universal device specifications",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
-  "contentSha256": "7a163f7ce4000c818f1581efa1eeae499deaa209309ae86683b354cb292bcdcd",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "b6b96e997f7f0291c03c35260f04ca733f5f0c4c0b7cceec67396cda94757e3c",
+  "contentSha256": "6479093541ee1806ec699586e86c76453cdf67f75baa0255f3718a77517af3a8",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-bandwidth"
 }

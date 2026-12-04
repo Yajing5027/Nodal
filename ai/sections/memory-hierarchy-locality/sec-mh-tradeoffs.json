@@ -6,11 +6,11 @@
   "title": "Capacity, Speed & Cost Trade-offs",
   "parentId": "sec-mh-design",
   "hidden": false,
-  "markdown": "\n##### Capacity, Speed & Cost Trade-offs\n\n- **Toward the CPU**: access is faster, capacity is smaller, and cost per bit is higher\n- **Away from the CPU**: capacity is larger, access is slower, and cost per bit is lower\n- No single technology provides the fastest access, largest capacity, and lowest cost at once; the hierarchy combines levels to balance these trade-offs",
+  "markdown": "\n### Capacity, Speed & Cost Trade-offs\n\n- **Toward the CPU**: access is faster, capacity is smaller, and cost per bit is higher\n- **Away from the CPU**: capacity is larger, access is slower, and cost per bit is lower\n- No single technology provides the fastest access, largest capacity, and lowest cost at once; the hierarchy combines levels to balance these trade-offs",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
-  "contentSha256": "a253fb42b439cb10db96930206b38b2dc822aaf7db823ace8f2e52dc457076aa",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "b6b96e997f7f0291c03c35260f04ca733f5f0c4c0b7cceec67396cda94757e3c",
+  "contentSha256": "4d89b517daf37375d531bef429ba7c96991c959c167ff9483da2a52124cc08b9",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-tradeoffs"
 }

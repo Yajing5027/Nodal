@@ -2,7 +2,7 @@
   "schemaVersion": "nodal.ai.note.v1",
   "id": "quiz10-algorithm-design-techniques",
   "title": "Algorithm Design Techniques",
-  "markdown": "\n<!-- nodal-panel:sec-q10-divide-conquer:visible -->\n### Divide-and-Conquer\n\n已讲：1201 · 2026-11-09 · Lecture 20（CLRS Ch. 4 §4.1–4.2）\n\n<!-- nodal-panel:sec-q10-core-pattern-recurrence:visible:parent=sec-q10-divide-conquer -->\n### Core Pattern & Recurrence\n\n<!-- nodal-panel:sec-q10-binary-search:visible:parent=sec-q10-divide-conquer -->\n### Binary Search\n\n<!-- nodal-panel:sec-q10-fast-exponentiation:visible:parent=sec-q10-divide-conquer -->\n### Fast Exponentiation\n\n<!-- nodal-panel:sec-q10-maximum-subarray:visible:parent=sec-q10-divide-conquer -->\n### Maximum Subarray\n\n<!-- nodal-panel:sec-q10-dynamic-programming:visible -->\n### Dynamic Programming\n\n课程表计划：11/16 · Lecture 21（CLRS Ch. 14 §14.1–14.3）。待真实课堂材料补充后再决定是否拆分子 Section。\n\n<!-- nodal-panel:sec-q10-greedy-algorithms:visible -->\n### Greedy Algorithms\n\n课程表计划：11/18 · Lecture 22（CLRS Ch. 15 §15.1–15.3）。待真实课堂材料补充后再决定是否拆分子 Section。\n\n",
+  "markdown": "\n<!-- nodal-panel:sec-q10-divide-conquer:visible -->\n## Divide-and-Conquer\n\n已讲：1201 · 2026-11-09 · Lecture 20（CLRS Ch. 4 §4.1–4.2）\n\n<!-- nodal-panel:sec-q10-core-pattern-recurrence:visible:parent=sec-q10-divide-conquer -->\n### Core Pattern & Recurrence\n\n<!-- nodal-panel:sec-q10-binary-search:visible:parent=sec-q10-divide-conquer -->\n### Binary Search\n\n<!-- nodal-panel:sec-q10-fast-exponentiation:visible:parent=sec-q10-divide-conquer -->\n### Fast Exponentiation\n\n<!-- nodal-panel:sec-q10-maximum-subarray:visible:parent=sec-q10-divide-conquer -->\n### Maximum Subarray\n\n<!-- nodal-panel:sec-q10-dynamic-programming:visible -->\n## Dynamic Programming\n\n课程表计划：11/16 · Lecture 21（CLRS Ch. 14 §14.1–14.3）。待真实课堂材料补充后再决定是否拆分子 Section。\n\n<!-- nodal-panel:sec-q10-greedy-algorithms:visible -->\n## Greedy Algorithms\n\n课程表计划：11/18 · Lecture 22（CLRS Ch. 15 §15.1–15.3）。待真实课堂材料补充后再决定是否拆分子 Section。\n\n",
   "svgBlocks": [],
   "sections": [
     {
@@ -63,7 +63,7 @@
     }
   ],
   "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
-  "contentSha256": "475a0d3565206fda30ecc82ed4369791fe23b6daa3c2d1861eacbd062d21ffdd",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "contentSha256": "ba456297f39b96c3144b81aebab2b6ddd22a4d2b9598106ca918941091e4bc2f",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques"
 }

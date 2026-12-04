@@ -6,11 +6,11 @@
   "title": "Disk Failure Tolerance",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Disk Failure Tolerance\n\n**RAID → Guaranteed Failure Tolerance**\n\nRAID 0: 0 · RAID 1: Depends on mirror copies · RAID 5: 1 · RAID 6: 2 · RAID 10: Depends on mirror layout",
+  "markdown": "## Disk Failure Tolerance\n\n**RAID → Guaranteed Failure Tolerance**\n\nRAID 0: 0 · RAID 1: Depends on mirror copies · RAID 5: 1 · RAID 6: 2 · RAID 10: Depends on mirror layout",
   "svgBlocks": [],
   "sourcePath": "content/notes/reliability.md",
-  "noteContentSha256": "93856121934535e4790bae3c397a4161ab4e76d7223e6de03d3506d4e35a9121",
-  "contentSha256": "c312cacdb7fb7c5a2883d209c4c1748d5f01c5a57947aeb0953c8d995cead29f",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "e4a92abc70f0b1514c643e792d165cd52105564ca70920aadcfc4494056167b3",
+  "contentSha256": "ae2a0ac60c669df752b6f58eaeeb6b03826baaaa6c6cdcf8557a11b053cfdd65",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=reliability&section=sec-disk-failure-tolerance"
 }

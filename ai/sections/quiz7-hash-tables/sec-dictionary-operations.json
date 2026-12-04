@@ -6,11 +6,11 @@
   "title": "Operations & Time Complexity",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Operations & Time Complexity\n\n| Operation | Key-only | Dictionary / Map |\n|---|---|---|\n| Insert / Update | Insert Key（重复 Key 处理依具体实现） | put(k,v)：**新 Key** → 新增 Entry；**Duplicate Key** → 更新已有 Value，不新增 Entry，size 不变 |\n| Search | Find Key | get(k) / containsKey(k) |\n| Delete | Remove Key | remove(k) |\n| Size | Key Count | size()（Entry Count） |\n\n```java\nMap<Integer, String> students = new HashMap<>();\nstudents.put(13, \"Alice\");\nstudents.get(13);          // \"Alice\"\nstudents.put(13, \"David\"); // Update Value\nstudents.remove(13);       // Delete\n```\n\n\n*Java API 补充：Map = Interface；HashMap = Class；以上只是一种 Dictionary 实现，不是所有 Hash Tables 的统一接口*",
+  "markdown": "## Operations & Time Complexity\n\n| Operation | Key-only | Dictionary / Map |\n|---|---|---|\n| Insert / Update | Insert Key（重复 Key 处理依具体实现） | put(k,v)：**新 Key** → 新增 Entry；**Duplicate Key** → 更新已有 Value，不新增 Entry，size 不变 |\n| Search | Find Key | get(k) / containsKey(k) |\n| Delete | Remove Key | remove(k) |\n| Size | Key Count | size()（Entry Count） |\n\n```java\nMap<Integer, String> students = new HashMap<>();\nstudents.put(13, \"Alice\");\nstudents.get(13);          // \"Alice\"\nstudents.put(13, \"David\"); // Update Value\nstudents.remove(13);       // Delete\n```\n\n\n*Java API 补充：Map = Interface；HashMap = Class；以上只是一种 Dictionary 实现，不是所有 Hash Tables 的统一接口*",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz7-hash-tables.md",
-  "noteContentSha256": "841b2afcc63b8f07a5e9f63e7b98b5bb9e0627629088e05542a920880184f09d",
-  "contentSha256": "3d049ccb9b5a3d6f91d01fb750a023ce52654080fc6a60906386108e2760faee",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "c49d8357ed7fd44c1b31f90b1b33bdde1fc3a25ee2643a9835cdd68a0adc5e81",
+  "contentSha256": "44651311040d9baee9da376c7074daf486763c3fdc46bf517829811207af3afc",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&section=sec-dictionary-operations"
 }

@@ -6,11 +6,11 @@
   "title": "Binary & Hexadecimal",
   "parentId": "sec-unit-2-number-representation-conversion-e2bb64",
   "hidden": false,
-  "markdown": "### Binary & Hexadecimal\n\n- \\(1\\) Hex digit \\(=4\\) bits；\\(2\\) Hex digits \\(=8\\) bits\n- Binary → Hex：从右向左每 \\(4\\) bits 分组；最左组不足 \\(4\\) bits 时补 \\(0\\)\n- Hex → Binary：每个 Hex digit 展开为 \\(4\\) bits\n- Binary → Decimal：\\(\\sum b_i2^i\\)\n- Decimal → Binary：优先用 \\(2\\) 的次幂组合；或反复除以 \\(2\\) 取余，余数自下而上读取\n- Prefix：\\(0b\\) = Binary；\\(0x\\) = Hex；Decimal 无前缀\n- Parity：\\(LSB=0\\rightarrow even\\)；\\(LSB=1\\rightarrow odd\\)\n- Leading \\(0\\) 不改变数值；字段仍保留题目规定的位宽\n\n同一分组方法也用于 [Quiz 2 · Cache Address Mapping](nodal://note/cis224-quiz2-exam-quick-reference/sec-c224-q2-cache-address) 的地址字段\n",
+  "markdown": "### Binary & Hexadecimal\n\n- $1$ Hex digit $=4$ bits；$2$ Hex digits $=8$ bits\n- Binary → Hex：从右向左每 $4$ bits 分组；最左组不足 $4$ bits 时补 $0$\n- Hex → Binary：每个 Hex digit 展开为 $4$ bits\n- Binary → Decimal：$\\sum b_i2^i$\n- Decimal → Binary：优先用 $2$ 的次幂组合；或反复除以 $2$ 取余，余数自下而上读取\n- Prefix：$0b$ = Binary；$0x$ = Hex；Decimal 无前缀\n- Parity：$LSB=0\\rightarrow even$；$LSB=1\\rightarrow odd$\n- Leading $0$ 不改变数值；字段仍保留题目规定的位宽\n\n同一分组方法也用于 [Quiz 2 · Cache Address Mapping](nodal://note/cis224-quiz2-exam-quick-reference/sec-c224-q2-cache-address) 的地址字段\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-bits-integers-bitwise.md",
-  "noteContentSha256": "c79b34f3d8e07f11c2842570dcea2822df30ac4b5475f2658b8c7b2dda8e0467",
-  "contentSha256": "ecdf6682b57d686f76fd1ac0c2499d7f910d44cff7ae3bb9ba207794e28d16b8",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "49ea2b4fb0cf3769cd74d14635c25c87c3905b218192c71687f6d60756a117fc",
+  "contentSha256": "3dc6725eef5ab8900a4bc40925b3f32dd4129b1af0e5046e5d7f79ce7762505f",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-binary-hex-5c22cc"
 }

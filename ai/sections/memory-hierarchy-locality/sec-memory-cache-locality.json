@@ -9,8 +9,8 @@
   "markdown": "\n### Locality\n\nCache performance relies on Temporal and Spatial Locality. See [Locality of Reference](nodal://note/memory-hierarchy-locality/sec-mh-locality) for the definitions and the Row-wise / Column-wise traversal example.",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
+  "noteContentSha256": "b6b96e997f7f0291c03c35260f04ca733f5f0c4c0b7cceec67396cda94757e3c",
   "contentSha256": "8bed62ae35a1dac441241343278b85302a5949d69cd065f22ebdc3095e9c8f50",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-memory-cache-locality"
 }

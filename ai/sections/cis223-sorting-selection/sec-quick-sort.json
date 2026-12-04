@@ -6,11 +6,11 @@
   "title": "Quick Sort",
   "parentId": "sec-comparison-sort",
   "hidden": false,
-  "markdown": "Partition around a pivot, place the pivot in its final sorted position, then recursively sort both sides.\n\n![Quick Sort: Partition around pivot and recursively sort both sides](study/assets/asset-quick-sort-%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95%E4%BF%A1%E6%81%AF%E5%9B%BE.png)\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 只处理 size=1 的 Base Case 会漏掉空分区 → [Practice · Quiz 4 Q2](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-quick-sort&question=cis223-official-q4-02-original)\n- **易错点** — 分区次数与递归树层数不完全相同 → [Practice · Quiz 4 Q4](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-quick-sort&question=cis223-official-q4-04-original)",
+  "markdown": "### Quick Sort\n\nPartition around a pivot, place the pivot in its final sorted position, then recursively sort both sides.\n\n![Quick Sort: Partition around pivot and recursively sort both sides](study/assets/asset-quick-sort-%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95%E4%BF%A1%E6%81%AF%E5%9B%BE.png)\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 只处理 size=1 的 Base Case 会漏掉空分区 → [Practice · Quiz 4 Q2](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-quick-sort&question=cis223-official-q4-02-original)\n- **易错点** — 分区次数与递归树层数不完全相同 → [Practice · Quiz 4 Q4](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-quick-sort&question=cis223-official-q4-04-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
-  "contentSha256": "50fe390b5064ccb06374f9c1e40c3ab0907e013dabb3741eea565218bb6d594e",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
+  "contentSha256": "02cd335121732c0f963b34b3c45b6fb840378de6549d635000341b5af6c17498",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-quick-sort"
 }

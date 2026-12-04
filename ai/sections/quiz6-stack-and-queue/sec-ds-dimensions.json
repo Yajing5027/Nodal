@@ -6,11 +6,11 @@
   "title": "Framework Reference · Retired",
   "parentId": null,
   "hidden": true,
-  "markdown": "\n### Framework Reference · Retired\n\nStack and Queue are already classified centrally as ADTs and Linear Structures:\n[ADT](nodal://note/data-structures-concept-map/sec-ds-adt) · [Logical Structure](nodal://note/data-structures-concept-map/sec-ds-logical-structure)\n\nTheir implementation details remain separate:\n[Stack](nodal://note/quiz6-stack-and-queue/sec-stack) · [Queue](nodal://note/quiz6-stack-and-queue/sec-queue)\n\nThis historical Section ID remains only for older references.\n",
+  "markdown": "\n## Framework Reference · Retired\n\nStack and Queue are already classified centrally as ADTs and Linear Structures:\n[ADT](nodal://note/data-structures-concept-map/sec-ds-adt) · [Logical Structure](nodal://note/data-structures-concept-map/sec-ds-logical-structure)\n\nTheir implementation details remain separate:\n[Stack](nodal://note/quiz6-stack-and-queue/sec-stack) · [Queue](nodal://note/quiz6-stack-and-queue/sec-queue)\n\nThis historical Section ID remains only for older references.\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
-  "contentSha256": "e1336ba07d80a8d78a9ed1f393aed6ea325d603c0b55585285aaad2622d6c654",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "contentSha256": "6a0c40acb2d657808a8bbc441f4f1b998061f4c8d61358530fc4a658d2e9fbe8",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-ds-dimensions"
 }

@@ -6,11 +6,11 @@
   "title": "Homework 7 · Course-Specific Implementation",
   "parentId": "sec-tombstone",
   "hidden": false,
-  "markdown": "#### Homework 7 · Course-Specific Implementation\n\n老师的 Homework 7 使用 **Sentinel（哨兵值）** 表示 Slot 状态：`NIL = -1`（从未使用）与 `DELETED = -2`（**Tombstone，墓碑标记**，已删除）；有效 Key 限定为非负整数，所以两种标记不会与 Key 冲突。这是该 `int[]` 实现的设计，并非所有 Hash Table 都必须使用 -1、-2\n\n对应作业源码：`initialIndex` → `auxHash`；`probeIndex` → `hash`；额外的 `checkKey(k)` 是作业的输入限制辅助方法，不属于通用 Hash Table 算法\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — DELETED 是 Tombstone，不能用 NIL 替代，否则截断 Probe 查找 → [Practice · Quiz 7 Q6](https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&mode=practice&section=sec-homework7-hash&question=cis223-official-q7-06-original)",
+  "markdown": "##### Homework 7 · Course-Specific Implementation\n\n老师的 Homework 7 使用 **Sentinel（哨兵值）** 表示 Slot 状态：`NIL = -1`（从未使用）与 `DELETED = -2`（**Tombstone，墓碑标记**，已删除）；有效 Key 限定为非负整数，所以两种标记不会与 Key 冲突。这是该 `int[]` 实现的设计，并非所有 Hash Table 都必须使用 -1、-2\n\n对应作业源码：`initialIndex` → `auxHash`；`probeIndex` → `hash`；额外的 `checkKey(k)` 是作业的输入限制辅助方法，不属于通用 Hash Table 算法\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — DELETED 是 Tombstone，不能用 NIL 替代，否则截断 Probe 查找 → [Practice · Quiz 7 Q6](https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&mode=practice&section=sec-homework7-hash&question=cis223-official-q7-06-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz7-hash-tables.md",
-  "noteContentSha256": "841b2afcc63b8f07a5e9f63e7b98b5bb9e0627629088e05542a920880184f09d",
-  "contentSha256": "96cc0e09a4cd42b734abeae740cf9c3abbbfc00479a4ba817ab3d381586eca57",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "c49d8357ed7fd44c1b31f90b1b33bdde1fc3a25ee2643a9835cdd68a0adc5e81",
+  "contentSha256": "4a5bfda7f492a83288bd5f3ae4766f7b1c912fbd4f4b87b863b3a627a2682b63",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&section=sec-homework7-hash"
 }

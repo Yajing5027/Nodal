@@ -6,11 +6,11 @@
   "title": "Legacy Overview · Retired",
   "parentId": null,
   "hidden": true,
-  "markdown": "\n### Legacy Overview · Retired\n\nThe ADT definition and Linear Structure classification now have one authoritative home in the central [Data Structure · ADT](nodal://note/data-structures-concept-map/sec-ds-adt) and [Logical Structure](nodal://note/data-structures-concept-map/sec-ds-logical-structure) Sections.\n\nThe Stack-specific and Queue-specific concepts are maintained independently below:\n- [Stack](nodal://note/quiz6-stack-and-queue/sec-stack)\n- [Queue](nodal://note/quiz6-stack-and-queue/sec-queue)\n\nThis historical Section ID remains for compatibility with older references; it is no longer a shared Stack & Queue knowledge module.\n",
+  "markdown": "\n## Legacy Overview · Retired\n\nThe ADT definition and Linear Structure classification now have one authoritative home in the central [Data Structure · ADT](nodal://note/data-structures-concept-map/sec-ds-adt) and [Logical Structure](nodal://note/data-structures-concept-map/sec-ds-logical-structure) Sections.\n\nThe Stack-specific and Queue-specific concepts are maintained independently below:\n- [Stack](nodal://note/quiz6-stack-and-queue/sec-stack)\n- [Queue](nodal://note/quiz6-stack-and-queue/sec-queue)\n\nThis historical Section ID remains for compatibility with older references; it is no longer a shared Stack & Queue knowledge module.\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
-  "contentSha256": "dcd47851d1e8a7fceb515ac4c6afb3a35ef1203c6faa2a2d40dc8aa0aea6144c",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "contentSha256": "65a5f74d62b73204d5e98d487a6bc004499d32d344f1e237a04f4c5fcd9f1c81",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-lifo"
 }

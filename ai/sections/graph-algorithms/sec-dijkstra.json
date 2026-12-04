@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-dijkstra",
+  "title": "Dijkstra",
+  "parentId": "sec-shortest-paths",
+  "hidden": false,
+  "markdown": "\n#### Dijkstra\n\n**Parameters**\n\n- `d[v]` — Cumulative Distance（当前路径 Weight 估计）\n- `π[v]` — Predecessor\n- `Q` — Unfinalized Vertices（Min-Priority Queue）\n- `S` — Finalized Vertices\n\n**Core Strategy**：Greedy — 每次从 `Q` 中选择 `d[v]` 最小的 Vertex 并 Finalize",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
+  "contentSha256": "9c8886f00e91a6b8a75b5d4cdc931967cbcb5a788a0c5b4126d0fda6d5c6236c",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-dijkstra"
+}

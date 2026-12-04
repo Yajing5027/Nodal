@@ -9,8 +9,8 @@
   "markdown": "### Extended Hamming Code — SECDED\n\n- Hamming(12,8) 12-bit codeword + 1 overall parity bit → 13-bit codeword\n- Overall parity：13 bits 中 `Σ1` 为偶数\n- `d_min：3 → 4`\n\n| Syndrome (S₈ S₄ S₂ S₁) | Overall Parity (all 13 bits) | Diagnosis + Action |\n|---|---|---|\n| `0000` | Even (Pass) | No error detected → 不修改 |\n| `≠ 0000` | Odd (Fail) | Single-bit error at syndrome position → Flip that bit |\n| `0000` | Odd (Fail) | Overall parity bit (bit 13) error → 修正第 13 位 |\n| `≠ 0000` | Even (Pass) | Double-bit error → Detect only；不纠正 |\n\n**核心边界**：nonzero Syndrome 本身不代表任何情况下都能纠正；必须同时检查 overall parity，才能区分 single-bit error 与 double-bit error",
   "svgBlocks": [],
   "sourcePath": "content/notes/error-detection-correction.md",
-  "noteContentSha256": "23bf17d44bd7dd32603e4b66559c06fa0417a552a9eab1dfb46c4a6f515ad4b4",
+  "noteContentSha256": "6b0874d7d798e5469937370c9f81a6881880f3f133a13d69c3eee268620f07fb",
   "contentSha256": "444ad245672e0bbc44f13a4c994b89982c3e7538eef451ddd494c3fd17f2f973",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=error-detection-correction&section=sec-secded"
 }

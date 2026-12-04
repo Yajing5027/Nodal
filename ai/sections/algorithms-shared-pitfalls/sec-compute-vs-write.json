@@ -6,11 +6,11 @@
   "title": "Hash Table · Initial Index ≠ Stored Entry",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### Hash Table · Initial Index ≠ Stored Entry\n\n- `h(k)` 只计算 Initial Index；它本身不代表 Insert / Update 已完成。\n- 若目标 Slot 已占用，仍须按 Collision Resolution 找到合法位置，并将 Key / Value 写入实际 Bucket / Slot。\n- 通用的 **Calculation ≠ State Update** 原则见 [Data Structure · Operations / Performance](nodal://note/data-structures-concept-map/sec-ds-operations-performance)；Hash Table 的具体流程见 [Lookup / Insert](nodal://note/quiz7-hash-tables/sec-lookup-flow)。\n",
+  "markdown": "\n## Hash Table · Initial Index ≠ Stored Entry\n\n- `h(k)` 只计算 Initial Index；它本身不代表 Insert / Update 已完成。\n- 若目标 Slot 已占用，仍须按 Collision Resolution 找到合法位置，并将 Key / Value 写入实际 Bucket / Slot。\n- 通用的 **Calculation ≠ State Update** 原则见 [Data Structure · Operations / Performance](nodal://note/data-structures-concept-map/sec-ds-operations-performance)；Hash Table 的具体流程见 [Lookup / Insert](nodal://note/quiz7-hash-tables/sec-lookup-flow)。\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/algorithms-shared-pitfalls.md",
-  "noteContentSha256": "edd4b14c35b51dae7363cd54be8f68723ea0aee37c2957bac265622c275b82d3",
-  "contentSha256": "2dcc923dfa236ea5678c53009576e74f0fb9c4e5e7bbc3749fcf60d1d3f4c13a",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "59351bbe33f54ab95a67f7c1b86fce24a993330d8346c95d3a3b8cd6dfa18ed6",
+  "contentSha256": "c1340cdb436de5327adbfe847433cda1f6201472962be4bcb01ebaa1708b971a",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=algorithms-shared-pitfalls&section=sec-compute-vs-write"
 }

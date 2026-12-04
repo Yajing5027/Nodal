@@ -6,11 +6,11 @@
   "title": "Heap Property",
   "parentId": "sec-heap-foundations",
   "hidden": false,
-  "markdown": "A complete ordered binary tree storing keys with a strict parent-child invariant.\n\n- **Min-Heap**: $\\text{parent} \\le \\text{children}$ (root is the minimum).\n- **Max-Heap**: $\\text{parent} \\ge \\text{children}$ (root is the maximum).\n- **No sibling order**: Heap property enforces parent-child order only; sibling or adjacent array elements have no relative ordering constraint.",
+  "markdown": "##### Heap Property\n\nA complete ordered binary tree storing keys with a strict parent-child invariant.\n\n- **Min-Heap**: $\\text{parent} \\le \\text{children}$ (root is the minimum).\n- **Max-Heap**: $\\text{parent} \\ge \\text{children}$ (root is the maximum).\n- **No sibling order**: Heap property enforces parent-child order only; sibling or adjacent array elements have no relative ordering constraint.",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
-  "contentSha256": "b571ee70a62ad9a1f6f53afaa44fbe3b685241884fd5c86b5139e52f1ba43651",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
+  "contentSha256": "be750dabab19bd74f9d4ef8d6262a51fe3e62d0010a6e97e68474d3389e1567f",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-heap-property"
 }

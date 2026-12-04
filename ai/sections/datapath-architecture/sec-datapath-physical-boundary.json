@@ -9,8 +9,8 @@
   "markdown": "## Logical Datapath vs. Physical CPU\n\n- **Logical Datapath Model** — Instruction Memory and Data Memory can appear as functional blocks in the instruction-execution path\n- **Physical CPU Boundary** — Control Unit and the Core's internal Datapath belong to the CPU Core; Main Memory (DRAM) is normally outside the CPU Chip; Cache integration depends on the implementation\n- **Instruction Memory / Data Memory** are logical memory functions; their appearance in a Datapath diagram does not mean DRAM is physically inside the CPU\n- **System Level** — CPU, Main Memory, and I/O Devices communicate through a System Interconnect (Bus / Fabric)\n\n> A logical Datapath diagram explains functional relationships; a physical structure diagram explains chip boundaries\n\n[Computer System & Computer Architecture](nodal://note/computer-system-and-architecture) · [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-physical-hardware-memory-hierarchy) · [ISA / RISC-V](nodal://note/instruction-set-architecture-risc-v)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/datapath-architecture.md",
-  "noteContentSha256": "4193b15931e7571a18cd36bb38ce8f23638725055f9bb250cac889efa0c24f05",
+  "noteContentSha256": "a4e68c89aaefdc83926eb87472dbb41be0c3bcded57ef0fdb8c54a4c2e1b6700",
   "contentSha256": "ec871a3e247525b3b03b368c58ef79d89dd99979ff24533fe1fc82f6e3ba97cb",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-physical-boundary"
 }

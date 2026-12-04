@@ -6,11 +6,11 @@
   "title": "Problem 01",
   "parentId": null,
   "hidden": false,
-  "markdown": "Find all real numbers $x$ such that the numbers $4^{3x-1}, 8^{2x}, 16$ are consecutive terms in a geometric progression.\n\n### Solution (adapted from the official solution)\nThe unique solution is $x = 1/3$.\n\nIn a geometric progression with consecutive terms $a, b, c$, we have $b/a = c/b$, so $b^2 = ac$:\n\n$$(8^{2x})^2 = (4^{3x-1})(16).$$\n\nExpress each term as a power of 2:\n- $8^{2x} = (2^3)^{2x} = 2^{6x}$, so $(8^{2x})^2 = 2^{12x}$.\n- $4^{3x-1} = (2^2)^{3x-1} = 2^{6x-2}$.\n- $16 = 2^4$.\n\nEquating exponents:\n\n$$2^{12x} = 2^{6x-2} \\cdot 2^4 = 2^{6x + 2} \\implies 12x = 6x + 2.$$\n\nSolving for $x$:\n\n$$6x = 2 \\implies x = \\frac{1}{3}.$$\n\n### Conceptual Explanation\nEquating the square of the middle term $(8^{2x})^2$ to the product of the outer terms $4^{3x-1} \\times 16$ in base 2 gives $2^{12x} = 2^{6x+2}$, yielding $12x = 6x + 2 \\implies x = 1/3$.\n\n### Key Technique\nGeometric progression ratio equality $b^2 = ac$ with base 2 exponential simplification.\n\n### Sources & Official Reference\n- Problems: [Jerry Heuer 2016 Problems PDF](https://www.northcentral.maa.org/s/probs16.pdf)\n- Solutions: [Jerry Heuer 2016 Solutions PDF](https://www.northcentral.maa.org/s/solns16.pdf)",
+  "markdown": "## Problem 01\n\nFind all real numbers $x$ such that the numbers $4^{3x-1}, 8^{2x}, 16$ are consecutive terms in a geometric progression.\n\n### Solution (adapted from the official solution)\nThe unique solution is $x = 1/3$.\n\nIn a geometric progression with consecutive terms $a, b, c$, we have $b/a = c/b$, so $b^2 = ac$:\n\n$$(8^{2x})^2 = (4^{3x-1})(16).$$\n\nExpress each term as a power of 2:\n- $8^{2x} = (2^3)^{2x} = 2^{6x}$, so $(8^{2x})^2 = 2^{12x}$.\n- $4^{3x-1} = (2^2)^{3x-1} = 2^{6x-2}$.\n- $16 = 2^4$.\n\nEquating exponents:\n\n$$2^{12x} = 2^{6x-2} \\cdot 2^4 = 2^{6x + 2} \\implies 12x = 6x + 2.$$\n\nSolving for $x$:\n\n$$6x = 2 \\implies x = \\frac{1}{3}.$$\n\n### Conceptual Explanation\nEquating the square of the middle term $(8^{2x})^2$ to the product of the outer terms $4^{3x-1} \\times 16$ in base 2 gives $2^{12x} = 2^{6x+2}$, yielding $12x = 6x + 2 \\implies x = 1/3$.\n\n### Key Technique\nGeometric progression ratio equality $b^2 = ac$ with base 2 exponential simplification.\n\n### Sources & Official Reference\n- Problems: [Jerry Heuer 2016 Problems PDF](https://www.northcentral.maa.org/s/probs16.pdf)\n- Solutions: [Jerry Heuer 2016 Solutions PDF](https://www.northcentral.maa.org/s/solns16.pdf)",
   "svgBlocks": [],
   "sourcePath": "content/notes/heuer-2016.md",
-  "noteContentSha256": "fd676a19efac8e1c6bb7a82992869201dabd093cb166db183c631b0001403d55",
-  "contentSha256": "b2d38ceb0312c43933dc12cdbcfc70473f52cc8887fb64add90169ee2cc75201",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "c047799eb48077e94e21d0108057994763d083e94f97c7b694b0e279597f26ec",
+  "contentSha256": "2e0b141666adb0a1cbf5b0ec96d8dfd2e72fd264a305c8cef9fa15097f9065c9",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=heuer-2016&section=heuer-2016-p01"
 }

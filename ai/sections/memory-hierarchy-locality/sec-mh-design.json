@@ -6,11 +6,11 @@
   "title": "Hierarchy Design",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Hierarchy Design",
+  "markdown": "## Hierarchy Design",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
-  "contentSha256": "cb23e452fe4dfd09c67d3c6956fe0cf59c8d14fa3864c894986ad4a4b346f881",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "b6b96e997f7f0291c03c35260f04ca733f5f0c4c0b7cceec67396cda94757e3c",
+  "contentSha256": "fe85e14f2637425cd899d4eda95aa012fb81748450c5f6096799e4dd47dbd14d",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-design"
 }

@@ -6,11 +6,11 @@
   "title": "Fundamentals",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Fundamentals\n\nCache fundamentals are maintained in [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-structure)",
+  "markdown": "## Fundamentals\n\nCache fundamentals are maintained in [Memory Architecture](nodal://note/memory-hierarchy-locality/sec-memory-cache-structure)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cpu-cache-architecture.md",
-  "noteContentSha256": "c3c0434a660db9e19864c3ff4ffca86cb7eea46d7418efe7a69a3767040e00dd",
-  "contentSha256": "c325a351c860a7176e6abc0f8f3cf34babe570777dea9f95fe934fb1d03e9709",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "534a7049126ce15984e30f9bfac54b487b093c86da7d418e74f4cf1618f49fd3",
+  "contentSha256": "d17815d622d8d8cdbd09735a6156eda6cf4948c3d682b3974047ee06c59f1e08",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cpu-cache-architecture&section=sec-cc-fundamentals"
 }

@@ -6,11 +6,11 @@
   "title": "关系函数与图论组合 (Functions, Graphs & Counting)",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n## 关系函数与图论组合 (Functions, Graphs & Counting)\n\n- **函数映射类型**：\n  - 单射 (One-to-one / Injective): $f(a) = f(b) \\implies a = b$\n  - 满射 (Onto / Surjective): $\\forall y \\in B, \\exists x \\in A, f(x) = y$\n  - 双射 (Bijective): 既单且满（可逆）\n- **图论欧拉回路定理 (Euler Circuit)**：连通图（忽略孤立点）存在欧拉回路 $\\iff$ 每一个顶点的度数均为偶数（$\\forall v, \\deg(v) \\text{ even}$）。\n- **二项式定理与概率乘法**：\n\n$$\n(a + b)^n = \\sum_{k=0}^n \\binom{n}{k} a^{n-k} b^k, \\qquad P(A \\cap B) = P(A)P(B) \\ (\\text{独立时})\n$\n\n**Combinations（组合数）：**\n\n$\n\\binom nk=\\frac{n!}{k!(n-k)!}\\qquad(0\\le k\\le n)\n$\n\n**Complementary Probability（对立事件）：**\n\n$\nP(A^c)=1-P(A)\n$\n\n",
+  "markdown": "\n## 关系函数与图论组合 (Functions, Graphs & Counting)\n\n- **函数映射类型**：\n  - 单射 (One-to-one / Injective): $f(a) = f(b) \\implies a = b$\n  - 满射 (Onto / Surjective): $\\forall y \\in B, \\exists x \\in A, f(x) = y$\n  - 双射 (Bijective): 既单且满（可逆）\n- **图论欧拉回路定理 (Euler Circuit)**：连通图（忽略孤立点）存在欧拉回路 $\\iff$ 每一个顶点的度数均为偶数（$\\forall v, \\deg(v) \\text{ even}$）。\n- **二项式定理与概率乘法**：\n\n$$\n(a + b)^n = \\sum_{k=0}^n \\binom{n}{k} a^{n-k} b^k, \\qquad P(A \\cap B) = P(A)P(B) \\ (\\text{独立时})\n$$\n\n**Combinations（组合数）：**\n\n$$\n\\binom nk=\\frac{n!}{k!(n-k)!}\\qquad(0\\le k\\le n)\n$$\n\n**Complementary Probability（对立事件）：**\n\n$$\nP(A^c)=1-P(A)\n$$\n\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-discrete-logic-set-theory.md",
-  "noteContentSha256": "ceaf556b085480a3575c5291f1fc37dad8437e3a711cdbe805b4ab0144eb4b09",
-  "contentSha256": "908ed60525de40960cdeb88ab1a890aba4c847d37fc866623d28fca8548b3b8d",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "69dc8114af9120b755c66b9b7bca9fc9d06661ca3c0178c36ff9a39615bcba0b",
+  "contentSha256": "47ee1a57c68bda91024bec40f8095aec50f629566a55c0864f2d779cf2820dce",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-discrete-logic-set-theory&section=sec-discrete-functions-combinatorics"
 }

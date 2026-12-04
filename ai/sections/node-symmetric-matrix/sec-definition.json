@@ -6,11 +6,11 @@
   "title": "Definition",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### Definition\n\nA **Symmetric Matrix** is a square matrix equal to its transpose:\n\n\\[\nA=A^T\n\\]\n\nThe transpose \\(A^T\\) is formed by exchanging rows and columns.\n\nEquivalent entry-wise condition:\n\n\\[\na_{ij}=a_{ji}\\quad\\text{for all }i,j\n\\]\n\n- A Symmetric Matrix must be square\n- Entries mirrored across the **main diagonal** must be equal\n- Each main-diagonal entry maps to itself; diagonal values can be any allowed scalar",
+  "markdown": "\n## Definition\n\nA **Symmetric Matrix** is a square matrix equal to its transpose:\n\n$$\nA=A^T\n$$\n\nThe transpose $A^T$ is formed by exchanging rows and columns.\n\nEquivalent entry-wise condition:\n\n$$\na_{ij}=a_{ji}\\quad\\text{for all }i,j\n$$\n\n- A Symmetric Matrix must be square\n- Entries mirrored across the **main diagonal** must be equal\n- Each main-diagonal entry maps to itself; diagonal values can be any allowed scalar",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-symmetric-matrix.md",
-  "noteContentSha256": "4488d92f5d2ca21ec866049f1281e01aba2f395edbbe709b049959c3ce60bffb",
-  "contentSha256": "4a8b0570af388cf38010c09b242706cbc811cada8db0bd80d1394346bd9c3a9a",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "8e26fd4cd4f4c0a36f949eeb48ebe314485e5a23c46cca9892eb612dfe1f775c",
+  "contentSha256": "dfaf754f9a71f1defd49935f2b29a92898fb87ad2de3f755cc38cf80fea139b2",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-symmetric-matrix&section=sec-definition"
 }

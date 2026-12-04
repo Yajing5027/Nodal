@@ -9,8 +9,8 @@
   "markdown": "#### Double Hashing\n\n$$\\boxed{h(k,i)=(h_1(k)+i\\,h_2(k))\\bmod m}$$\n\n*h₁(k) = Initial Index；h₂(k) = Step Size；i = Probe Number。*\n\n- Step = h₂(k)（非固定 +1）\n- 为确保探测能访问全部 m 个 Slot，通常要求 $\\gcd(h_2(k),m)=1$",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz7-hash-tables.md",
-  "noteContentSha256": "841b2afcc63b8f07a5e9f63e7b98b5bb9e0627629088e05542a920880184f09d",
+  "noteContentSha256": "c49d8357ed7fd44c1b31f90b1b33bdde1fc3a25ee2643a9835cdd68a0adc5e81",
   "contentSha256": "0f9796b3834c95f9597b59d58c4fe8a7dad9da41811e35e64935a786ef5b480d",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz7-hash-tables&section=sec-double-hashing"
 }

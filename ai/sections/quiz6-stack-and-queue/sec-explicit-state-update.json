@@ -6,11 +6,11 @@
   "title": "State Update · Legacy Reference",
   "parentId": null,
   "hidden": true,
-  "markdown": "\n### State Update · Legacy Reference\n\nThe general principle is maintained in [Data Structure · Operations / Performance](nodal://note/data-structures-concept-map/sec-ds-operations-performance). Stack-specific Top updates remain in [Stack · Top](nodal://note/quiz6-stack-and-queue/sec-stack-boundary); Queue-specific Head / Tail updates remain in [Queue · Head / Tail State Updates](nodal://note/quiz6-stack-and-queue/sec-queue-trap) and [Linked List Queue](nodal://note/quiz6-stack-and-queue/sec-queue-linked). This historical Section ID remains for older references.\n",
+  "markdown": "\n## State Update · Legacy Reference\n\nThe general principle is maintained in [Data Structure · Operations / Performance](nodal://note/data-structures-concept-map/sec-ds-operations-performance). Stack-specific Top updates remain in [Stack · Top](nodal://note/quiz6-stack-and-queue/sec-stack-boundary); Queue-specific Head / Tail updates remain in [Queue · Head / Tail State Updates](nodal://note/quiz6-stack-and-queue/sec-queue-trap) and [Linked List Queue](nodal://note/quiz6-stack-and-queue/sec-queue-linked). This historical Section ID remains for older references.\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
-  "contentSha256": "d1ce2ad039625701bf21ab28a2373da8bc810bfa8e7054d6a61ed26812c5d59f",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "contentSha256": "fd13a718147948a4393bd1dd2c7e8a382f96fd65e37668e157f7800c3dbcd484",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-explicit-state-update"
 }

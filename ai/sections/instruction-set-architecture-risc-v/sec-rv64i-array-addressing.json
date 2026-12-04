@@ -6,11 +6,11 @@
   "title": "Array Addressing",
   "parentId": "sec-rv64i-assembly",
   "hidden": false,
-  "markdown": "\n###### Array Addressing\n\n<small style=\"display:block;color:var(--nodal-svg-muted);font-size:0.78em;line-height:1.5\">word = 4B</small>\n\n<div class=\"nodal-cols nodal-cols-2\" data-widths=\"1,1\">\n\n<div class=\"nodal-col\">\n\n**Index-based**\n\nIndex → Byte Offset → Address → Value\n\n```asm\nla   t0, array   # Base\nli   t1, 2       # Index = 2\nslli t2, t1, 2   # Offset = 2 × 2² = 8B\nadd  t3, t0, t2  # Address = Base + 8B\nlw   t4, 0(t3)   # Value\n```\n\nAddress = Base + Index × ElementSize\n\n<small style=\"display:block;color:var(--nodal-svg-muted);font-size:0.78em;line-height:1.5\">Registers: `t0` Base · `t1` Index · `t2` Byte Offset · `t3` Memory Address · `t4` Element Value</small>\n\n</div>\n\n<div class=\"nodal-col\">\n\n**Pointer-based**\n\nCurrent Pointer → Access Element → Next Element\n\n```asm\nmv   s0, a0        # Current Pointer\nloop:              # Loop\n    lw a0, 0(s0)   # Access Element\n    call f         # Process\n    addi s0, s0, 4 # Next Element\n```\n\n<small style=\"display:block;color:var(--nodal-svg-muted);font-size:0.78em;line-height:1.5\">Registers: `s0` Current Pointer · `a0` Element Value</small>\n\n</div>\n\n</div>",
+  "markdown": "\n###### Array Addressing\n\n> *word = 4B*\n\n<!-- nodal-cols:2 widths=1,1 -->\n\n<!-- nodal-col -->\n\n**Index-based**\n\nIndex → Byte Offset → Address → Value\n\n```asm\nla   t0, array   # Base\nli   t1, 2       # Index = 2\nslli t2, t1, 2   # Offset = 2 × 2² = 8B\nadd  t3, t0, t2  # Address = Base + 8B\nlw   t4, 0(t3)   # Value\n```\n\nAddress = Base + Index × ElementSize\n\n> Registers: `t0` Base · `t1` Index · `t2` Byte Offset · `t3` Memory Address · `t4` Element Value\n\n\n<!-- nodal-col -->\n\n**Pointer-based**\n\nCurrent Pointer → Access Element → Next Element\n\n```asm\nmv   s0, a0        # Current Pointer\nloop:              # Loop\n    lw a0, 0(s0)   # Access Element\n    call f         # Process\n    addi s0, s0, 4 # Next Element\n```\n\n> Registers: `s0` Current Pointer · `a0` Element Value\n\n\n<!-- /nodal-cols -->",
   "svgBlocks": [],
   "sourcePath": "content/notes/instruction-set-architecture-risc-v.md",
-  "noteContentSha256": "b07c1ad6f0ff5b60d6618deb029b7be0c8e03efa18c5a2911a1e7cfd171cb438",
-  "contentSha256": "c978fe863762d3a46c1571196f6103957b30523f4dc4c2acdbc689f214a0eb58",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "2a0267083036f36713cb817da71af0a0f8b4cfbc9391cb857b018611c5b6504b",
+  "contentSha256": "88129e253ce64a0ae689973958b2399c7cdf517cf2f7d8d33ead8623eb28fe5f",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=instruction-set-architecture-risc-v&section=sec-rv64i-array-addressing"
 }

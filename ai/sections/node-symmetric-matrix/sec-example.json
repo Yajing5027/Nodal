@@ -6,11 +6,11 @@
   "title": "Example",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n### Example\n\n\\[\nA=\n\\begin{bmatrix}\n4&2&0&1\\\\\n2&5&3&6\\\\\n0&3&7&8\\\\\n1&6&8&9\n\\end{bmatrix}\n\\]\n\nThis matrix is symmetric because every off-diagonal pair matches.\n\nA non-example:\n\n\\[\nB=\n\\begin{bmatrix}\n1&2\\\\\n3&4\n\\end{bmatrix},\n\\qquad B\\ne B^T\n\\]\n\nbecause \\(b_{12}=2\\) but \\(b_{21}=3\\).",
+  "markdown": "\n## Example\n\n$$\nA=\n\\begin{bmatrix}\n4&2&0&1\\\\\n2&5&3&6\\\\\n0&3&7&8\\\\\n1&6&8&9\n\\end{bmatrix}\n$$\n\nThis matrix is symmetric because every off-diagonal pair matches.\n\nA non-example:\n\n$$\nB=\n\\begin{bmatrix}\n1&2\\\\\n3&4\n\\end{bmatrix},\n\\qquad B\\ne B^T\n$$\n\nbecause $b_{12}=2$ but $b_{21}=3$.",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-symmetric-matrix.md",
-  "noteContentSha256": "4488d92f5d2ca21ec866049f1281e01aba2f395edbbe709b049959c3ce60bffb",
-  "contentSha256": "4b33dfbdadaf13fc66debdb1910738024249a99fc190bed269aae67b839f57e9",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "8e26fd4cd4f4c0a36f949eeb48ebe314485e5a23c46cca9892eb612dfe1f775c",
+  "contentSha256": "06381953a221362e90129e14443877b81cc0556635677d0ccba5201dc0352ca6",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-symmetric-matrix&section=sec-example"
 }

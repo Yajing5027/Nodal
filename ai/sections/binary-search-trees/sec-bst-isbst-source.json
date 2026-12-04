@@ -6,11 +6,11 @@
   "title": "Prompt / Code",
   "parentId": "sec-bst-isbst-interactive",
   "hidden": false,
-  "markdown": "\n### Prompt / Code\n\n[JavaScript + SVG 完整源码](https://github.com/Yajing5027/Nodal-source/blob/main/content/interactive/bst-isbst-recursion.html)\n\n`steps → currentStep → render(SVG)`　｜　`Previous / Next / Reset / Slider`\n\n**复用要求**：三层 BST `20, 10, 30, 5, 15, 25, 35` · 当前 Node 高亮 · Call / Return 弯箭头一次只显示一条 · `low/high` 竖虚线 · Java 代码单独显示 · 22 步可回放 · 不把 Return 当 Output\n\n交互源码保存在本节，可在阅读模式点击运行；也可下载独立 HTML 文件\n",
+  "markdown": "\n#### Prompt / Code\n\n[JavaScript + SVG 完整源码](https://github.com/Yajing5027/Nodal-source/blob/main/content/interactive/bst-isbst-recursion.html)\n\n`steps → currentStep → render(SVG)`　｜　`Previous / Next / Reset / Slider`\n\n**复用要求**：三层 BST `20, 10, 30, 5, 15, 25, 35` · 当前 Node 高亮 · Call / Return 弯箭头一次只显示一条 · `low/high` 竖虚线 · Java 代码单独显示 · 22 步可回放 · 不把 Return 当 Output\n\n交互源码保存在本节，可在阅读模式点击运行；也可下载独立 HTML 文件\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/binary-search-trees.md",
-  "noteContentSha256": "be99f1b3823b5dba5d7d4cd419c061c072cfdd266372ca670f9fed706e201ad6",
-  "contentSha256": "9c50d1a83356ac9679feb1a59f89ac7de9b1cc0467618b6c84343edbf5c66d49",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "8028ae9e7b4fc4ebb548e44536702f1eb0cd72d24a0ecf06d660d4ef7fcfb3c6",
+  "contentSha256": "f620e1894a73d0311a20617022e3fae2be0d46ee52f0bde204b31adf8bb0701a",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees&section=sec-bst-isbst-source"
 }

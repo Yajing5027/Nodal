@@ -6,11 +6,11 @@
   "title": "02 · Cache",
   "parentId": null,
   "hidden": false,
-  "markdown": "### 02 · Cache",
+  "markdown": "## 02 · Cache",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-quiz2-exam-quick-reference.md",
-  "noteContentSha256": "8d958c768997640c57b95c1c0281ec3a85ff58c3f88153191ab7e0a88fcb8fa7",
-  "contentSha256": "96683a55cb575ed894162b4ec9e407c89dacf80222148e95e67f1af0fbc7c17b",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ffd770d63b6a701b16bdb53c5097950781fd6b209f92436de2af3caf41834a9c",
+  "contentSha256": "c81734d053ecea88f7583a2200bd66df2f8826a33b3ec156a92b1b7c2190bd58",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-quiz2-exam-quick-reference&section=sec-c224-q2-cache"
 }

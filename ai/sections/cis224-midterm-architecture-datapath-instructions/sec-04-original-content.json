@@ -6,11 +6,11 @@
   "title": "Original Content Placeholder",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Original Content Placeholder\n\nThis empty imported placeholder is recorded in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
+  "markdown": "## Original Content Placeholder\n\nThis empty imported placeholder is recorded in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-architecture-datapath-instructions.md",
-  "noteContentSha256": "2da5f9c61afb0c899fdf3db947ac3c8f36c1fb10337fd2f77861ed8a04412e6c",
-  "contentSha256": "54fa5545ac01fb13557a422ef84d4dd64173d3b4310e1610156cf4e5aeb1d8f3",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ceb7de66d3c514ed3d3706abf9083112a25e43c47ee0b6f85708050efc1a99dc",
+  "contentSha256": "c5487ce041721a5aeaa26c37ca545b3411fea1e0836c119e059ce6e61f892564",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-architecture-datapath-instructions&section=sec-04-original-content"
 }

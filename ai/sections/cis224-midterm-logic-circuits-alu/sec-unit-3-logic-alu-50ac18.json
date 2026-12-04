@@ -6,11 +6,11 @@
   "title": "Sequential Circuits",
   "parentId": null,
   "hidden": false,
-  "markdown": "## Sequential Circuits\n\n### SR Latch — NAND, Active-Low Inputs\n\nCross-coupled NAND gates → outputs feed back into the opposite gate；inactive inputs preserve the stored state\n\n| \\(\\overline S\\) | \\(\\overline R\\) | Operation |\n|---:|---:|---|\n| 0 | 1 | Set：\\(Q=1\\) |\n| 1 | 0 | Reset：\\(Q=0\\) |\n| 1 | 1 | Hold |\n| 0 | 0 | Invalid |\n\n### Gated D Latch\n\n- \\(E=1\\)：Transparent → \\(Q\\) follows \\(D\\)\n- \\(E=0\\)：Hold → \\(Q\\) retains its state\n\n### Edge-Triggered Flip-Flop\n\n- Sample \\(D\\) only at the active clock edge\n- Latch：level-sensitive；Flip-flop：edge-triggered\n\n**Example**：\\(Q=0,D=1,E=1\\Rightarrow Q=1\\)；then \\(E=0,D=0\\Rightarrow Q\\) remains 1\n",
+  "markdown": "## Sequential Circuits\n\n### SR Latch — NAND, Active-Low Inputs\n\nCross-coupled NAND gates → outputs feed back into the opposite gate；inactive inputs preserve the stored state\n\n| $\\overline S$ | $\\overline R$ | Operation |\n|---:|---:|---|\n| 0 | 1 | Set：$Q=1$ |\n| 1 | 0 | Reset：$Q=0$ |\n| 1 | 1 | Hold |\n| 0 | 0 | Invalid |\n\n### Gated D Latch\n\n- $E=1$：Transparent → $Q$ follows $D$\n- $E=0$：Hold → $Q$ retains its state\n\n### Edge-Triggered Flip-Flop\n\n- Sample $D$ only at the active clock edge\n- Latch：level-sensitive；Flip-flop：edge-triggered\n\n**Example**：$Q=0,D=1,E=1\\Rightarrow Q=1$；then $E=0,D=0\\Rightarrow Q$ remains 1\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-logic-circuits-alu.md",
-  "noteContentSha256": "c1972cec70be86da4a743f06ad6bb817cd9c1e9d64cf84d8d48af73bb62e70e1",
-  "contentSha256": "f386abdc6966926354ed2b8feecb71512a3cff203fedc49cbb2c9f1cc30d1155",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "a61141ef4cc98208626bb5629908ccdc8847b5e2a0a92f9c23fbe2dfdeda5334",
+  "contentSha256": "9fa8a840b82916a4227ba51307ef1ee0ba118ce6c182f9db54404b4e65305909",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-logic-circuits-alu&section=sec-unit-3-logic-alu-50ac18"
 }

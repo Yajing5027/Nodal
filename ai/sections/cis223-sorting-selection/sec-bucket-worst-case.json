@@ -6,11 +6,11 @@
   "title": "Worst Case",
   "parentId": "sec-bucket-sort",
   "hidden": false,
-  "markdown": "- Standard implementation sorts inside buckets using **Insertion Sort**.\n- **Expected / Average time**: $\\Theta(n)$ when elements distribute uniformly.\n- **Worst-case time**: $\\Theta(n^2)$ when all $n$ elements collapse into a single bucket and degrade to Insertion Sort on $n$ items.",
+  "markdown": "#### Worst Case\n\n- Standard implementation sorts inside buckets using **Insertion Sort**.\n- **Expected / Average time**: $\\Theta(n)$ when elements distribute uniformly.\n- **Worst-case time**: $\\Theta(n^2)$ when all $n$ elements collapse into a single bucket and degrade to Insertion Sort on $n$ items.",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
-  "contentSha256": "c3ef87320aaff99a9d1604353e84d24bcd91b84a73d3437c77cd29c20b064dbe",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
+  "contentSha256": "6f4b81686de74ab5c0f6e284abbe100a744c7d755fdc774e41797d65443feefa",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-bucket-worst-case"
 }

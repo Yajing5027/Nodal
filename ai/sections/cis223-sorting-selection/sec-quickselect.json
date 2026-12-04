@@ -6,11 +6,11 @@
   "title": "Quickselect",
   "parentId": "sec-selection",
   "hidden": false,
-  "markdown": "Partition array around a pivot like Quick Sort, but recurse only into the side containing the target rank.\n\n![Quickselect: Partition around pivot and prune unneeded side to find k-th order statistic](study/assets/asset-quickselect-Quickselect%20%E7%AE%97%E6%B3%95%E6%B5%81%E7%A8%8B%E4%BF%A1%E6%81%AF%E5%9B%BE.png)\n\n- Selection algorithm, not a sorting algorithm.",
+  "markdown": "### Quickselect\n\nPartition array around a pivot like Quick Sort, but recurse only into the side containing the target rank.\n\n![Quickselect: Partition around pivot and prune unneeded side to find k-th order statistic](study/assets/asset-quickselect-Quickselect%20%E7%AE%97%E6%B3%95%E6%B5%81%E7%A8%8B%E4%BF%A1%E6%81%AF%E5%9B%BE.png)\n\n- Selection algorithm, not a sorting algorithm.",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
-  "contentSha256": "fb3708f00cdad29412194b75723418dc36c24d7d2315e1a771beaeafc24df54c",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
+  "contentSha256": "0208408f201515f16964c95604fcefe17e6ad97ad740559e7a4741a7f2485cb8",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-quickselect"
 }

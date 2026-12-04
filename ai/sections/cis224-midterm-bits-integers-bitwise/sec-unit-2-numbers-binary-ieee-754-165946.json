@@ -9,8 +9,8 @@
   "markdown": "### Legacy Index\n\n归并后的知识入口：\n- [Binary & Hex](nodal://note/cis224-midterm-bits-integers-bitwise/sec-binary-hex-5c22cc)\n- [Integer Arithmetic](nodal://note/cis224-midterm-bits-integers-bitwise/sec-arithmetic-6b0785)\n- [Bitwise Operations](nodal://note/cis224-midterm-bits-integers-bitwise/sec-bitwise-operations-extension-shifts-masks-e3a242)\n- [IEEE 754 Half Precision](nodal://note/cis224-midterm-bits-integers-bitwise/sec-ieee-754-half-precision-11515b)\n\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-midterm-bits-integers-bitwise.md",
-  "noteContentSha256": "c79b34f3d8e07f11c2842570dcea2822df30ac4b5475f2658b8c7b2dda8e0467",
+  "noteContentSha256": "49ea2b4fb0cf3769cd74d14635c25c87c3905b218192c71687f6d60756a117fc",
   "contentSha256": "3eafbc803bf479775c0b81e4c401f3173340584ce1b79d1c1ebe7ad766d0489e",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-midterm-bits-integers-bitwise&section=sec-unit-2-numbers-binary-ieee-754-165946"
 }

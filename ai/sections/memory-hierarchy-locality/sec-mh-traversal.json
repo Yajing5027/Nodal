@@ -6,11 +6,11 @@
   "title": "Array Traversal & Access Patterns",
   "parentId": "sec-mh-locality",
   "hidden": false,
-  "markdown": "\n##### Array Traversal & Access Patterns\n\n- A **64-byte Cache Line** can hold **16 × 4-byte integers**; reading one element may bring nearby elements into Cache\n- **Row-wise traversal** of a 1024 × 1024 array reads contiguous elements and uses Spatial Locality\n- **Column-wise traversal** jumps between rows and may touch many Cache Lines; earlier lines can be evicted before reuse, causing more Cache Misses and longer execution time\n- Two programs can both be `O(n)` yet have different real runtimes because their Memory Locality differs\n- The lecture also mentions **Columnar Databases** as a layout suited to column-oriented analytical scans",
+  "markdown": "\n### Array Traversal & Access Patterns\n\n- A **64-byte Cache Line** can hold **16 × 4-byte integers**; reading one element may bring nearby elements into Cache\n- **Row-wise traversal** of a 1024 × 1024 array reads contiguous elements and uses Spatial Locality\n- **Column-wise traversal** jumps between rows and may touch many Cache Lines; earlier lines can be evicted before reuse, causing more Cache Misses and longer execution time\n- Two programs can both be `O(n)` yet have different real runtimes because their Memory Locality differs\n- The lecture also mentions **Columnar Databases** as a layout suited to column-oriented analytical scans",
   "svgBlocks": [],
   "sourcePath": "content/notes/memory-hierarchy-locality.md",
-  "noteContentSha256": "ffa40eaa48ae4caefcfd39ee63626cff845c71846cf3ea329491225df0898ce4",
-  "contentSha256": "b96e601e7140b0b0e28ee34527f353e236f7857144598e51cf9e6cf7a94f5e1d",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "b6b96e997f7f0291c03c35260f04ca733f5f0c4c0b7cceec67396cda94757e3c",
+  "contentSha256": "c8957d025ffad9eea3a8822733f470bc251045f268dfaafc76ad8ef64f3aecf2",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=memory-hierarchy-locality&section=sec-mh-traversal"
 }

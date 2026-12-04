@@ -6,11 +6,11 @@
   "title": "Speedup Models",
   "parentId": null,
   "hidden": false,
-  "markdown": "### Speedup Models\n\nThe original outline is indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
+  "markdown": "## Speedup Models\n\nThe original outline is indexed in [废品箱](nodal://note/computer-architecture-waste-bin/sec-empty-section-backlog)",
   "svgBlocks": [],
   "sourcePath": "content/notes/parallel-performance-scalability.md",
-  "noteContentSha256": "ef793e6b64a84d44beb78d712143f9f7b9b4c02d77d40f3987bd285a40a82ab3",
-  "contentSha256": "399bd266ae12a0ee43941a5cefda9898b18c4b44ada618eeba3f6d11e013300f",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "10aa0ad93cde29a43095a8529b9fdc5f76af89dcda0e572ebfcc5850f403b32b",
+  "contentSha256": "a67dc33ac6f6975f3526673a82cf9499b9c0851ea77a90d48a962470f954bfe1",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=parallel-performance-scalability&section=sec-pp-models"
 }

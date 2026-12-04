@@ -6,11 +6,11 @@
   "title": "Partition",
   "parentId": "sec-quick-sort",
   "hidden": false,
-  "markdown": "Rearranges subarray $a[lo \\dots hi]$ around a pivot.\n\n- **Outcome**: places pivot into its **final sorted index** $p$.\n- **Return value**: returns index $p$, not the pivot value.\n- **Subarray invariant**:\n  - Left side ($a[lo \\dots p-1]$): all values $\\le$ pivot.\n  - Right side ($a[p+1 \\dots hi]$): all values $\\ge$ pivot.\n- Partition performs a single reorganization pass; it does not sort the subarrays.\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — Partition 不等于固定从正中拆成两半 → [Practice · Quiz 4 Q1](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-qs-partition&question=cis223-official-q4-01-original)",
+  "markdown": "#### Partition\n\nRearranges subarray $a[lo \\dots hi]$ around a pivot.\n\n- **Outcome**: places pivot into its **final sorted index** $p$.\n- **Return value**: returns index $p$, not the pivot value.\n- **Subarray invariant**:\n  - Left side ($a[lo \\dots p-1]$): all values $\\le$ pivot.\n  - Right side ($a[p+1 \\dots hi]$): all values $\\ge$ pivot.\n- Partition performs a single reorganization pass; it does not sort the subarrays.\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — Partition 不等于固定从正中拆成两半 → [Practice · Quiz 4 Q1](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-qs-partition&question=cis223-official-q4-01-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "d850d7ee3be8063fd5ca969f6b19ffcc70f1ff11e7bb9628852c48321453a4e1",
-  "contentSha256": "98152490faf306f37a71998458362b2f0e031e310d2abc228cc2f7881a1a0d05",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
+  "contentSha256": "74fca66fb414cfaa6bb50d90c1d185ee61013c646f400af38506147f8036e7ad",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-qs-partition"
 }

@@ -9,8 +9,8 @@
   "markdown": "## Instruction Behavior\n\n| Instruction | ALU operation | Data Memory | Register write | Next PC |\n|---|---|---|---|---|\n| `add` / `sub` | Add / subtract | Not accessed | Write `rd` | PC + 4 |\n| `lw` | Base address + offset | Read | Write `rd` | PC + 4 |\n| `sw` | Base address + offset | Write | None | PC + 4 |\n| `beq` | Subtract to compare | Not accessed | None | PC + 4 if not taken; branch target if taken |",
   "svgBlocks": [],
   "sourcePath": "content/notes/datapath-architecture.md",
-  "noteContentSha256": "4193b15931e7571a18cd36bb38ce8f23638725055f9bb250cac889efa0c24f05",
+  "noteContentSha256": "a4e68c89aaefdc83926eb87472dbb41be0c3bcded57ef0fdb8c54a4c2e1b6700",
   "contentSha256": "558cdeb88fb3eba6167f283c0e07d11c206328adcdf7874ea40d3fd4d1276db5",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=datapath-architecture&section=sec-datapath-instruction-behavior"
 }

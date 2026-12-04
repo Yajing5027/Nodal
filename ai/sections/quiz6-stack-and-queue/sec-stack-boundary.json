@@ -6,11 +6,11 @@
   "title": "Top",
   "parentId": "sec-stack-operations",
   "hidden": false,
-  "markdown": "\n### Top\n\n**Top Index**：`top` = Index，`S[top]` = Value；本 Note 沿用 1-based Slot convention，`top` 指向当前栈顶\n\n**Empty / Full**\n\n| State | Fixed Array Stack | Dynamic Array Stack |\n|---|---|---|\n| **Empty** | `top = 0` | `Size = 0` |\n| **Full / Capacity Limit** | `top = Capacity` | `Size = Capacity` → 下一次 Push 前触发 Resize |\n\n**Underflow**：对 Empty Stack 执行 `Pop()` 会失败\n\n**Overflow**：Fixed Array 在 `top = Capacity` 时无法再 Push；Dynamic Array 通常会先 Grow，不会仅因 `Size = Capacity` 就立即 Overflow。若扩容所需资源不可用，操作仍可能失败\n\n**Pop State Update**：先读取 / 返回当前 `S[top]`，再执行 `top = top - 1`；若先递减再读取 `S[top]`，会读到原栈顶下方的元素\n\n**易错点**：`top` 指当前栈顶 Index；Pop 返回原 `S[top]`，不能把 `top--` 后的位置当成原栈顶 → [练习 · Top Index](https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&mode=practice&section=sec-stack-boundary&question=cis223-q6-stack-top-index-v1)\n",
+  "markdown": "\n#### Top\n\n**Top Index**：`top` = Index，`S[top]` = Value；本 Note 沿用 1-based Slot convention，`top` 指向当前栈顶\n\n**Empty / Full**\n\n| State | Fixed Array Stack | Dynamic Array Stack |\n|---|---|---|\n| **Empty** | `top = 0` | `Size = 0` |\n| **Full / Capacity Limit** | `top = Capacity` | `Size = Capacity` → 下一次 Push 前触发 Resize |\n\n**Underflow**：对 Empty Stack 执行 `Pop()` 会失败\n\n**Overflow**：Fixed Array 在 `top = Capacity` 时无法再 Push；Dynamic Array 通常会先 Grow，不会仅因 `Size = Capacity` 就立即 Overflow。若扩容所需资源不可用，操作仍可能失败\n\n**Pop State Update**：先读取 / 返回当前 `S[top]`，再执行 `top = top - 1`；若先递减再读取 `S[top]`，会读到原栈顶下方的元素\n\n**易错点**：`top` 指当前栈顶 Index；Pop 返回原 `S[top]`，不能把 `top--` 后的位置当成原栈顶 → [练习 · Top Index](https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&mode=practice&section=sec-stack-boundary&question=cis223-q6-stack-top-index-v1)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "41288c0a77e72f41bfb8cadb1e69e1f8f3ec8c58b1e2f329f272a2217d828886",
-  "contentSha256": "21e52166f3bb4e267950b3e249a7b5b070a4c5fe10f6f8b039542c27530a40c8",
-  "publishedAt": "2026-12-02T19:53:56.730Z",
+  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "contentSha256": "138d4dbeab790bcf34d2814d2d18472f31bc0df6d59f6ac5f075d5e7fea0261c",
+  "publishedAt": "2026-12-04T15:42:15.578Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-stack-boundary"
 }
