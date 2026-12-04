@@ -6,11 +6,11 @@
   "title": "2. Frontier Optimization",
   "parentId": "sec-bellman-ford",
   "hidden": false,
-  "markdown": "##### 2. Frontier Optimization\n\n下一轮仅从上一轮被 Relax 的 Vertex 出发，检查它们的 `adj`，不必每轮遍历全部 `vertices()`。\n\n> 在有向图中，`u.adj` 表示 `u` 的 outgoing neighbors（由 `u` 指向的邻接顶点）。",
+  "markdown": "###### 2. Frontier Optimization\n\n下一轮仅从上一轮被 Relax 的 Vertex 出发，检查它们的 `adj`，不必每轮遍历全部 `vertices()`。\n\n> 在有向图中，`u.adj` 表示 `u` 的 outgoing neighbors（由 `u` 指向的邻接顶点）。",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
-  "contentSha256": "a2926ef243df62118cc84855aa888efb31a3bb0d9f2407913ac3058f20cef472",
-  "publishedAt": "2026-12-04T15:42:15.578Z",
+  "noteContentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
+  "contentSha256": "993d3b26fa579be8ea10c8584fdc8f2b859437382aca9bc4d996323cd4676cff",
+  "publishedAt": "2026-12-04T19:39:01.232Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-frontier-optimization"
 }

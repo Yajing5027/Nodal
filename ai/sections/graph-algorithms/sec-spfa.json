@@ -9,8 +9,8 @@
   "markdown": "###### Queue-based Bellman-Ford (SPFA)\n\nSPFA = Shortest Path Faster Algorithm。\n\nSPFA 是一种 Queue-based Bellman-Ford 实现：用 FIFO Queue 管理 Frontier，并跟踪每个 Vertex 当前是否在 Queue 中的状态，以便入队前去重。\n\n`Queue<Vertex> queue` → 保存待处理的 Vertex\n\n`HashSet<Vertex> inQueue` → 记录当前在 Queue 中的 Vertex，用于快速判断是否已入队；[HashSet.add(x) returns boolean](nodal://note/data-structures-concept-map/sec-ds-hashset)\n\n> 入队状态跟踪也可用 Boolean Array（按 Vertex Index 记录）\n\n\n~~~java\n// Initialization\nQueue<Vertex> queue = new ArrayDeque<>();\nHashSet<Vertex> inQueue = new HashSet<>();\n\n// EnQueue\nif (inQueue.add(X)) { // HashSet.add(x) returns boolean\n    queue.add(X);\n}\n\n// DeQueue\nVertex u = queue.remove(); // FIFO\ninQueue.remove(u);     // allow later re-EnQueue\n~~~",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
+  "noteContentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
   "contentSha256": "a971a4503e18a5e7c56c9b88b4aabcfa7b1449f46c6c99d3fbeafe27c6da6b9f",
-  "publishedAt": "2026-12-04T15:42:15.578Z",
+  "publishedAt": "2026-12-04T19:39:01.232Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-spfa"
 }

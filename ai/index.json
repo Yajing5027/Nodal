@@ -1,6 +1,6 @@
 {
   "schemaVersion": "nodal.ai.index.v1",
-  "publishedAt": "2026-12-04T15:42:15.578Z",
+  "publishedAt": "2026-12-04T19:39:01.232Z",
   "notes": [
     {
       "id": "heuer-2010",
@@ -4468,7 +4468,7 @@
       "title": "Graph",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms",
       "resource": "ai/notes/graph-algorithms.json",
-      "contentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
+      "contentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
       "sections": [
         {
           "id": "sec-graph-fundamentals",
@@ -4559,49 +4559,49 @@
           "resource": "ai/sections/graph-algorithms/sec-graph-java-implementation.json"
         },
         {
-          "id": "sec-minimum-spanning-trees",
-          "title": "Minimum Spanning Trees",
+          "id": "sec-graph-structure-ordering",
+          "title": "Graph Structure & Ordering",
           "parentId": "sec-graph-algorithms",
           "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-minimum-spanning-trees",
-          "resource": "ai/sections/graph-algorithms/sec-minimum-spanning-trees.json"
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-structure-ordering",
+          "resource": "ai/sections/graph-algorithms/sec-graph-structure-ordering.json"
         },
         {
-          "id": "sec-mst-fundamentals",
-          "title": "MST Fundamentals",
-          "parentId": "sec-minimum-spanning-trees",
+          "id": "sec-topological-sort",
+          "title": "Topological Sort",
+          "parentId": "sec-graph-structure-ordering",
           "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-mst-fundamentals",
-          "resource": "ai/sections/graph-algorithms/sec-mst-fundamentals.json"
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-topological-sort",
+          "resource": "ai/sections/graph-algorithms/sec-topological-sort.json"
         },
         {
-          "id": "sec-kruskal",
-          "title": "Kruskal",
-          "parentId": "sec-minimum-spanning-trees",
+          "id": "sec-scc",
+          "title": "Strongly Connected Components (SCC)",
+          "parentId": "sec-graph-structure-ordering",
           "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-kruskal",
-          "resource": "ai/sections/graph-algorithms/sec-kruskal.json"
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-scc",
+          "resource": "ai/sections/graph-algorithms/sec-scc.json"
         },
         {
-          "id": "sec-union-find",
-          "title": "Disjoint Set / Union-Find 并查集",
-          "parentId": "sec-kruskal",
+          "id": "sec-graph-optimization",
+          "title": "Graph Optimization",
+          "parentId": "sec-graph-algorithms",
           "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-union-find",
-          "resource": "ai/sections/graph-algorithms/sec-union-find.json"
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-optimization",
+          "resource": "ai/sections/graph-algorithms/sec-graph-optimization.json"
         },
         {
-          "id": "sec-prim",
-          "title": "Prim",
-          "parentId": "sec-minimum-spanning-trees",
+          "id": "sec-shortest-path-problems",
+          "title": "Shortest-Path Problems",
+          "parentId": "sec-graph-optimization",
           "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-prim",
-          "resource": "ai/sections/graph-algorithms/sec-prim.json"
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-shortest-path-problems",
+          "resource": "ai/sections/graph-algorithms/sec-shortest-path-problems.json"
         },
         {
           "id": "sec-shortest-paths",
           "title": "Single-Source Shortest Paths (SSSP)",
-          "parentId": "sec-graph-algorithms",
+          "parentId": "sec-shortest-path-problems",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-shortest-paths",
           "resource": "ai/sections/graph-algorithms/sec-shortest-paths.json"
@@ -4663,20 +4663,52 @@
           "resource": "ai/sections/graph-algorithms/sec-negative-weight-directed-cycle.json"
         },
         {
-          "id": "sec-topological-sort",
-          "title": "Topological Sort",
-          "parentId": "sec-graph-algorithms",
+          "id": "sec-minimum-cost-connectivity",
+          "title": "Minimum-Cost Connectivity",
+          "parentId": "sec-graph-optimization",
           "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-topological-sort",
-          "resource": "ai/sections/graph-algorithms/sec-topological-sort.json"
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-minimum-cost-connectivity",
+          "resource": "ai/sections/graph-algorithms/sec-minimum-cost-connectivity.json"
         },
         {
-          "id": "sec-scc",
-          "title": "Strongly Connected Components (SCC)",
-          "parentId": "sec-graph-algorithms",
+          "id": "sec-minimum-spanning-trees",
+          "title": "MST",
+          "parentId": "sec-minimum-cost-connectivity",
           "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-scc",
-          "resource": "ai/sections/graph-algorithms/sec-scc.json"
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-minimum-spanning-trees",
+          "resource": "ai/sections/graph-algorithms/sec-minimum-spanning-trees.json"
+        },
+        {
+          "id": "sec-mst-fundamentals",
+          "title": "MST Fundamentals",
+          "parentId": "sec-minimum-spanning-trees",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-mst-fundamentals",
+          "resource": "ai/sections/graph-algorithms/sec-mst-fundamentals.json"
+        },
+        {
+          "id": "sec-kruskal",
+          "title": "Kruskal",
+          "parentId": "sec-minimum-spanning-trees",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-kruskal",
+          "resource": "ai/sections/graph-algorithms/sec-kruskal.json"
+        },
+        {
+          "id": "sec-union-find",
+          "title": "Disjoint Set / Union-Find 并查集",
+          "parentId": "sec-kruskal",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-union-find",
+          "resource": "ai/sections/graph-algorithms/sec-union-find.json"
+        },
+        {
+          "id": "sec-prim",
+          "title": "Prim",
+          "parentId": "sec-minimum-spanning-trees",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-prim",
+          "resource": "ai/sections/graph-algorithms/sec-prim.json"
         }
       ]
     },

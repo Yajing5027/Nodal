@@ -6,11 +6,11 @@
   "title": "Vertex Attributes",
   "parentId": "sec-graph-fundamentals",
   "hidden": false,
-  "markdown": "\n### Vertex Attributes\n\n| Attribute | Description |\n|---|---|\n| `d` | BFS: distance from the source in number of edges / DFS: discovery time / Shortest Paths: distance estimate |\n| `π` (Java field: `pi`) | Textbook predecessor notation; stored in `Vertex.pi`. BFS: predecessor / DFS: parent in the DFS forest / Prim (CLRS): parent in the MST / Shortest Paths: predecessor |\n| `f` | DFS: finish time → Topological Sort / SCC |\n| `color` | BFS / DFS: WHITE → GRAY → BLACK; also used by DFS-based Topological Sort and SCC |\n| `key` | Prim: minimum weight of an edge connecting `v` to the current MST; Priority Queue priority. Lecture 18 denotes this value as `d(v)`; CLRS uses `key[v]`. |\n| `adj` | Adjacency List; stores the adjacent vertices of the current vertex. |\n\n> 大部分 Graph 算法不会直接创建并返回独立的路径集合，而用 Vertex Attributes 记录状态\n\n$$\\downarrow$$\n\n> 需要具体路径时，可根据 `π` 回溯出一条最短路径（但路径并非唯一，可能存在多条等长最短路径）\n\n`time` is DFS's global clock, not a per-vertex attribute. `name` is a structural field. Kruskal's Priority Queue uses edge weights as keys, while Union-Find maintains set membership; neither is a shared Vertex Attribute.",
+  "markdown": "\n### Vertex Attributes\n\n| Attribute | Description |\n|---|---|\n| `d` | BFS: distance from the source in number of edges / DFS: discovery time / Shortest Paths: distance estimate |\n| `π` (Java field: `pi`) | Textbook predecessor notation; stored in `Vertex.pi`. BFS: predecessor / DFS: parent in the DFS forest / Prim (CLRS): parent in the MST / Shortest Paths: predecessor |\n| `f` | DFS: finish time → Topological Sort / SCC |\n| `color` | BFS / DFS: WHITE → GRAY → BLACK; also used by DFS-based Topological Sort and SCC |\n| `key` | Prim: minimum weight of an edge connecting `v` to the current MST; Priority Queue priority. Lecture 18 denotes this value as `d(v)`; CLRS uses `key[v]`. |\n| `adj` | Adjacency List; stores the adjacent vertices of the current vertex. |\n\n> 大部分 Graph 算法不会直接创建并返回独立的路径集合，而用 Vertex Attributes 记录状态\n\n$$\n\\downarrow\n$$\n\n> 需要具体路径时，可根据 `π` 回溯出一条最短路径（但路径并非唯一，可能存在多条等长最短路径）\n\n`time` is DFS's global clock, not a per-vertex attribute. `name` is a structural field. Kruskal's Priority Queue uses edge weights as keys, while Union-Find maintains set membership; neither is a shared Vertex Attribute.",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
-  "contentSha256": "8bf7f1373993fde43acc2120eb6be31ddc0f569e7e074bc47bb6e8d936afbb1c",
-  "publishedAt": "2026-12-04T15:42:15.578Z",
+  "noteContentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
+  "contentSha256": "bcb1ea8bae4ccd9a82b15755b8afec4a5de19cdb643c2802da44a8fabd116cb6",
+  "publishedAt": "2026-12-04T19:39:01.232Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-vertex-attributes"
 }

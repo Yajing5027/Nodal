@@ -6,11 +6,11 @@
   "title": "Negative-Weight Directed Cycle",
   "parentId": "sec-bellman-ford",
   "hidden": false,
-  "markdown": "\n##### Negative-Weight Directed Cycle\n\n<!-- nodal-cols:5 widths=3,1,2,1,3 -->\n\n<!-- nodal-col -->\n\n`u ──(w < 0)──→ v`\n\n*① Find an Anchor Edge*\n\n\n<!-- nodal-col -->\n\n$$\\rightarrow$$\n\n\n<!-- nodal-col -->\n\n`v → ··· → u`\n\n*② Find a Directed Return Path*\n\n\n<!-- nodal-col -->\n\n$$\\rightarrow$$\n\n\n<!-- nodal-col -->\n\n`u → v → ··· → u`\n\n*③ Close the Cycle*\n\n\n<!-- /nodal-cols -->\n\n> 终点 `v` 必须能沿有向边返回起点 `u`；不能闭环则尝试另一条 Negative-Weight Edge\n\n> Cycle Length: A → ··· (n) ··· → A\n\n**Total Weight**\n\n$$\nW(C)=\\sum_{e\\in C}w(e)\n$$\n\n$$\nW(C)<0\\Rightarrow\\text{Negative-Weight Cycle}\n$$\n\n> W(C) = 0 → Zero-Weight Cycle · W(C) > 0 → Positive-Weight Cycle\n\n> 一条 Negative-Weight Edge ≠ Negative-Weight Cycle；必须计算整个闭合路径的总 Weight",
+  "markdown": "\n###### Negative-Weight Directed Cycle\n\n<!-- nodal-cols:5 widths=3,1,2,1,3 -->\n\n<!-- nodal-col -->\n\n`u ──(w < 0)──→ v`\n\n*① Find an Anchor Edge*\n\n\n<!-- nodal-col -->\n\n$$\n\\rightarrow\n$$\n\n\n<!-- nodal-col -->\n\n`v → ··· → u`\n\n*② Find a Directed Return Path*\n\n\n<!-- nodal-col -->\n\n$$\n\\rightarrow\n$$\n\n\n<!-- nodal-col -->\n\n`u → v → ··· → u`\n\n*③ Close the Cycle*\n\n\n<!-- /nodal-cols -->\n\n> 终点 `v` 必须能沿有向边返回起点 `u`；不能闭环则尝试另一条 Negative-Weight Edge\n\n> Cycle Length: A → ··· (n) ··· → A\n\n**Total Weight**\n\n$$\nW(C)=\\sum_{e\\in C}w(e)\n$$\n\n$$\nW(C)<0\\Rightarrow\\text{Negative-Weight Cycle}\n$$\n\n> W(C) = 0 → Zero-Weight Cycle · W(C) > 0 → Positive-Weight Cycle\n\n> 一条 Negative-Weight Edge ≠ Negative-Weight Cycle；必须计算整个闭合路径的总 Weight",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
-  "contentSha256": "e7f1e465f821dc3e7ae394731774202da22eeaf1e63cbab3a8eb60738e3cbef2",
-  "publishedAt": "2026-12-04T15:42:15.578Z",
+  "noteContentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
+  "contentSha256": "d721749bc034a9f248b22492171b85fb7f4a159142bbff0a2f50e0d34a766385",
+  "publishedAt": "2026-12-04T19:39:01.232Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-negative-weight-directed-cycle"
 }

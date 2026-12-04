@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "nodal.ai.section.v1",
+  "noteId": "graph-algorithms",
+  "noteTitle": "Graph",
+  "id": "sec-graph-structure-ordering",
+  "title": "Graph Structure & Ordering",
+  "parentId": "sec-graph-algorithms",
+  "hidden": false,
+  "markdown": "\n### Graph Structure & Ordering",
+  "svgBlocks": [],
+  "sourcePath": "content/notes/graph-algorithms.md",
+  "noteContentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
+  "contentSha256": "cefa368945611bf31a70a762c7777311ad34afab14852c23b3b7f1245e64afa2",
+  "publishedAt": "2026-12-04T19:39:01.232Z",
+  "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-structure-ordering"
+}

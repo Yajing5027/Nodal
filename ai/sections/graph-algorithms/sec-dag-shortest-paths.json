@@ -6,11 +6,11 @@
   "title": "DAG Shortest Paths",
   "parentId": "sec-shortest-paths",
   "hidden": false,
-  "markdown": "\n#### DAG Shortest Paths\n\n- **DAG (Directed Acyclic Graph)**：有向无环图\n- 按 Topological Sort 的顺序进行 Relaxation",
+  "markdown": "\n###### DAG Shortest Paths\n\n- **DAG (Directed Acyclic Graph)**：有向无环图\n- 按 Topological Sort 的顺序进行 Relaxation",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
-  "contentSha256": "f2cc005834015d448fb1dee1c4f3a2f0f049a5b8f596ab31d1ec524bc928a3b4",
-  "publishedAt": "2026-12-04T15:42:15.578Z",
+  "noteContentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
+  "contentSha256": "d0aff69aea43dd3a6505142c04c530a1ac79dc70d639ed1df69fed71df5fa5ac",
+  "publishedAt": "2026-12-04T19:39:01.232Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-dag-shortest-paths"
 }

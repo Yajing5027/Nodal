@@ -4,13 +4,13 @@
   "noteTitle": "Graph",
   "id": "sec-shortest-paths",
   "title": "Single-Source Shortest Paths (SSSP)",
-  "parentId": "sec-graph-algorithms",
+  "parentId": "sec-shortest-path-problems",
   "hidden": false,
-  "markdown": "\n### Single-Source Shortest Paths (SSSP)\n\n**Single-Source Shortest Paths (SSSP)**：固定 Source Vertex `s`，求从 `s` 到每个 Vertex `v` 的最小路径权重。`v.d` 是当前 shortest-path estimate；`v.pi` 是 predecessor。不可达时 `v.d = INFINITY`。\n\n**易错点** — Single-Source ≠ Single-Destination；固定一个 Source，求到所有 Vertices 的最短路径距离 → [练习 · SSSP Scope](https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&mode=practice&section=sec-shortest-paths&question=cis223-sssp-single-source-all-vertices-v1)\n\n**Minimum Weight ≠ Minimum Number of Edges**：加权图中，Shortest Path 最小化两点间路径的 Edge Weight 总和，而非经过的 Vertex / Edge 数量；经过更少 Vertex / Edge 的路径不一定有更小的总权重。无权图（或统一正边权）可用 BFS 按最少 Edge 数求最短路径\n\n**Optimal Substructure**：在可加的路径 Weight 下，最短路径的任意连续子路径也是其端点间的最短路径\n\n**Relax(u, v)**：检查通过`u ━━Edge━━ v`能否找到更短的 `S → v` 路径\n\n$$\nd[v]>d[u]+w(u,v)\\Rightarrow\n\\begin{cases}\nd[v]=d[u]+w(u,v)\\\\\n\\pi[v]=u\n\\end{cases}\n$$",
+  "markdown": "\n##### Single-Source Shortest Paths (SSSP)\n\n**Single-Source Shortest Paths (SSSP)**：固定 Source Vertex `s`，求从 `s` 到每个 Vertex `v` 的最小路径权重。`v.d` 是当前 shortest-path estimate；`v.pi` 是 predecessor。不可达时 `v.d = INFINITY`。\n\n**易错点** — Single-Source ≠ Single-Destination；固定一个 Source，求到所有 Vertices 的最短路径距离 → [练习 · SSSP Scope](https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&mode=practice&section=sec-shortest-paths&question=cis223-sssp-single-source-all-vertices-v1)\n\n**Minimum Weight ≠ Minimum Number of Edges**：加权图中，Shortest Path 最小化两点间路径的 Edge Weight 总和，而非经过的 Vertex / Edge 数量；经过更少 Vertex / Edge 的路径不一定有更小的总权重。无权图（或统一正边权）可用 BFS 按最少 Edge 数求最短路径\n\n**Optimal Substructure**：在可加的路径 Weight 下，最短路径的任意连续子路径也是其端点间的最短路径\n\n**Relax(u, v)**：检查通过`u ━━Edge━━ v`能否找到更短的 `S → v` 路径\n\n$$\nd[v]>d[u]+w(u,v)\\Rightarrow\n\\begin{cases}\nd[v]=d[u]+w(u,v)\\\\\n\\pi[v]=u\n\\end{cases}\n$$",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "9ef0b7fda9b2e7163313c0aea86a27ad77b67e515546a08fbc5014dbba09c1f0",
-  "contentSha256": "f62a52b2c6bf4a40187ee3f2e2d76a30c5baccca6448623bad8449760615fa5e",
-  "publishedAt": "2026-12-04T15:42:15.578Z",
+  "noteContentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
+  "contentSha256": "b9722c6df2e00e00dda98c2212857b81868a270747fb8eb059c350e2bef860e6",
+  "publishedAt": "2026-12-04T19:39:01.232Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-shortest-paths"
 }
