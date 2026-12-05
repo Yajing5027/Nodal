@@ -9,8 +9,8 @@
   "markdown": "\n#### Linear Array Queue\n\n**Index convention**：使用 1-based `Q[1..n]`；Head 指向下一次 Dequeue 的槽位，Tail 指向下一次 Enqueue 的槽位；Linear Queue 不回绕\n\n**优点**：Head / Tail Index 单向后移、不回绕，规则直观\n\n**局限**：Tail 到数组末端后，不能直接复用 Head 前方的空槽；未 Empty 时需移动 / Compact 元素或采用其他策略。最后一个元素出队后，可以把 Head / Tail Reset 到 1，重新使用整个 Array\n\n| State | Condition |\n|---|---|\n| **Empty** | `head = tail` |\n| **Tail Exhausted** | `tail = n + 1` 且 `head < tail`（不回绕、也不先 Compact） |\n\n**Underflow**：Empty 时执行 `Dequeue()` 失败\n\n**Overflow / Enqueue Rejected**：Tail 已到 `n + 1` 且没有执行 Compact / Resize 时，不能继续 Enqueue。Head 前方可能有空槽，但必须先移动元素才能复用\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "noteContentSha256": "ba3929134fa6bce685ffe1b3a8d970cd0fbee53aa567db2ad99dac0853b715f3",
   "contentSha256": "4d9da3180f7cb2c7155e090b91a9bdf619f6c946c73625335f5ec671d40c6e5b",
-  "publishedAt": "2026-12-04T19:39:01.232Z",
+  "publishedAt": "2026-12-05T19:06:34.736Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-operations"
 }

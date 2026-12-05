@@ -9,8 +9,8 @@
   "markdown": "\n### Queue Head / Tail Answer · Legacy Section\n\nQueue Array state transitions are maintained in [Head / Tail State Updates](nodal://note/quiz6-stack-and-queue/sec-queue-trap); Linked Queue endpoint transitions are maintained in [Linked List Queue](nodal://note/quiz6-stack-and-queue/sec-queue-linked). This historical Section ID remains for older references.\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "noteContentSha256": "ba3929134fa6bce685ffe1b3a8d970cd0fbee53aa567db2ad99dac0853b715f3",
   "contentSha256": "971902527d7e815f224865ea75d723dcce27a2325e76d0e6cb4fe43333e1e6d7",
-  "publishedAt": "2026-12-04T19:39:01.232Z",
+  "publishedAt": "2026-12-05T19:06:34.736Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-trap-answer"
 }

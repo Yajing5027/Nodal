@@ -1,1 +1,0 @@
-import{Ft as e}from"./index-BI6BNEU-.js";function t(t,n){return e(t,n,220)}export{t};

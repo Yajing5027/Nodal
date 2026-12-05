@@ -1,6 +1,6 @@
 {
   "schemaVersion": "nodal.ai.index.v1",
-  "publishedAt": "2026-12-04T19:39:01.232Z",
+  "publishedAt": "2026-12-05T19:06:34.736Z",
   "notes": [
     {
       "id": "heuer-2010",
@@ -1582,7 +1582,7 @@
       "title": "Linked List",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list",
       "resource": "ai/notes/quiz6-linked-list.json",
-      "contentSha256": "d20f9b157b6a35c334711fb25a20d37246b5cf3f35bfe6a89fa368898c1cbbe7",
+      "contentSha256": "4cedd45562f2bb6e1dcf605fa4cfe395433a139d883017fa3962767cc460a8c1",
       "sections": [
         {
           "id": "sec-structure",
@@ -2140,7 +2140,7 @@
       "title": "Stack & Queue",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue",
       "resource": "ai/notes/quiz6-stack-and-queue.json",
-      "contentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+      "contentSha256": "ba3929134fa6bce685ffe1b3a8d970cd0fbee53aa567db2ad99dac0853b715f3",
       "sections": [
         {
           "id": "sec-lifo",
@@ -2167,9 +2167,17 @@
           "resource": "ai/sections/quiz6-stack-and-queue/sec-stack.json"
         },
         {
-          "id": "sec-stack-operations",
-          "title": "Array Implementation",
+          "id": "sec-stack-implementation",
+          "title": "Implementation",
           "parentId": "sec-stack",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-stack-implementation",
+          "resource": "ai/sections/quiz6-stack-and-queue/sec-stack-implementation.json"
+        },
+        {
+          "id": "sec-stack-operations",
+          "title": "Array",
+          "parentId": "sec-stack-implementation",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-stack-operations",
           "resource": "ai/sections/quiz6-stack-and-queue/sec-stack-operations.json"
@@ -2181,6 +2189,14 @@
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-stack-boundary",
           "resource": "ai/sections/quiz6-stack-and-queue/sec-stack-boundary.json"
+        },
+        {
+          "id": "sec-stack-linked-list",
+          "title": "Linked List",
+          "parentId": "sec-stack-implementation",
+          "hidden": false,
+          "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-stack-linked-list",
+          "resource": "ai/sections/quiz6-stack-and-queue/sec-stack-linked-list.json"
         },
         {
           "id": "sec-stack-quiz",
@@ -4468,7 +4484,7 @@
       "title": "Graph",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms",
       "resource": "ai/notes/graph-algorithms.json",
-      "contentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
+      "contentSha256": "131a1c9df3cc56d5344324c291f125fe8477679bb073d638c086c2b8ff9ddc0b",
       "sections": [
         {
           "id": "sec-graph-fundamentals",
@@ -4631,38 +4647,6 @@
           "resource": "ai/sections/graph-algorithms/sec-bellman-ford.json"
         },
         {
-          "id": "sec-frontier-optimization",
-          "title": "2. Frontier Optimization",
-          "parentId": "sec-bellman-ford",
-          "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-frontier-optimization",
-          "resource": "ai/sections/graph-algorithms/sec-frontier-optimization.json"
-        },
-        {
-          "id": "sec-spfa",
-          "title": "Queue-based Bellman-Ford (SPFA)",
-          "parentId": "sec-frontier-optimization",
-          "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-spfa",
-          "resource": "ai/sections/graph-algorithms/sec-spfa.json"
-        },
-        {
-          "id": "sec-quiz-code-cues",
-          "title": "Quiz code cues",
-          "parentId": "sec-bellman-ford",
-          "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-quiz-code-cues",
-          "resource": "ai/sections/graph-algorithms/sec-quiz-code-cues.json"
-        },
-        {
-          "id": "sec-negative-weight-directed-cycle",
-          "title": "Negative-Weight Directed Cycle",
-          "parentId": "sec-bellman-ford",
-          "hidden": false,
-          "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-negative-weight-directed-cycle",
-          "resource": "ai/sections/graph-algorithms/sec-negative-weight-directed-cycle.json"
-        },
-        {
           "id": "sec-minimum-cost-connectivity",
           "title": "Minimum-Cost Connectivity",
           "parentId": "sec-graph-optimization",
@@ -4688,7 +4672,7 @@
         },
         {
           "id": "sec-kruskal",
-          "title": "Kruskal",
+          "title": "Kruskal (Edge-based)",
           "parentId": "sec-minimum-spanning-trees",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-kruskal",
@@ -4696,7 +4680,7 @@
         },
         {
           "id": "sec-union-find",
-          "title": "Disjoint Set / Union-Find 并查集",
+          "title": "Weighted Union · Complexity",
           "parentId": "sec-kruskal",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-union-find",
@@ -4704,7 +4688,7 @@
         },
         {
           "id": "sec-prim",
-          "title": "Prim",
+          "title": "Prim (Vertex-based)",
           "parentId": "sec-minimum-spanning-trees",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-prim",

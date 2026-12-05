@@ -9,8 +9,8 @@
   "markdown": "## Storage Representation — Memory Layout\n\n\n**Space Complexity**\n\n- n Nodes × O(1) fields / References per Node + O(1) Head / Tail References → **O(n) total storage**\n- Iterative Traversal uses **O(1) auxiliary space**",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-linked-list.md",
-  "noteContentSha256": "d20f9b157b6a35c334711fb25a20d37246b5cf3f35bfe6a89fa368898c1cbbe7",
+  "noteContentSha256": "4cedd45562f2bb6e1dcf605fa4cfe395433a139d883017fa3962767cc460a8c1",
   "contentSha256": "0aaa154cf98ab414abecfca7fbf2d039a7aaf17de6dfad6e56e402b6b52f9983",
-  "publishedAt": "2026-12-04T19:39:01.232Z",
+  "publishedAt": "2026-12-05T19:06:34.736Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list&section=sec-memory-layout"
 }

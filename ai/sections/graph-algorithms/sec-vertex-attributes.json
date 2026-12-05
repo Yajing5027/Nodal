@@ -6,11 +6,11 @@
   "title": "Vertex Attributes",
   "parentId": "sec-graph-fundamentals",
   "hidden": false,
-  "markdown": "\n### Vertex Attributes\n\n| Attribute | Description |\n|---|---|\n| `d` | BFS: distance from the source in number of edges / DFS: discovery time / Shortest Paths: distance estimate |\n| `π` (Java field: `pi`) | Textbook predecessor notation; stored in `Vertex.pi`. BFS: predecessor / DFS: parent in the DFS forest / Prim (CLRS): parent in the MST / Shortest Paths: predecessor |\n| `f` | DFS: finish time → Topological Sort / SCC |\n| `color` | BFS / DFS: WHITE → GRAY → BLACK; also used by DFS-based Topological Sort and SCC |\n| `key` | Prim: minimum weight of an edge connecting `v` to the current MST; Priority Queue priority. Lecture 18 denotes this value as `d(v)`; CLRS uses `key[v]`. |\n| `adj` | Adjacency List; stores the adjacent vertices of the current vertex. |\n\n> 大部分 Graph 算法不会直接创建并返回独立的路径集合，而用 Vertex Attributes 记录状态\n\n$$\n\\downarrow\n$$\n\n> 需要具体路径时，可根据 `π` 回溯出一条最短路径（但路径并非唯一，可能存在多条等长最短路径）\n\n`time` is DFS's global clock, not a per-vertex attribute. `name` is a structural field. Kruskal's Priority Queue uses edge weights as keys, while Union-Find maintains set membership; neither is a shared Vertex Attribute.",
+  "markdown": "\n### Vertex Attributes\n\n| Attribute | Used by |\n|---|---|\n| `d` | BFS \\| DFS \\| Dijkstra \\| Bellman-Ford \\| DAG Shortest Paths |\n| `π (pi)` | BFS \\| DFS \\| Prim \\| Dijkstra \\| Bellman-Ford \\| DAG Shortest Paths |\n| `f` | DFS → Topological Sort / SCC |\n| `color` | BFS \\| DFS → Topological Sort / SCC |\n| `key` | Prim (weight) |\n| `adj` | Adjacent Vertices |\n\n> 大部分 Graph 算法不会直接创建并返回独立的路径集合，而用 Vertex Attributes 记录状态\n\n$$\n\\downarrow\n$$\n\n> 需要具体路径时，可根据 `π` 回溯出一条最短路径（但路径并非唯一，可能存在多条等长最短路径）\n\n`time` is DFS's global clock, not a per-vertex attribute. `name` is a structural field. Kruskal's Priority Queue uses edge weights as keys, while Union-Find maintains set membership; neither is a shared Vertex Attribute.",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "35b1c84fcf6e75824d80d0efd31475b2a0279f920479c031d34962f804ef74fa",
-  "contentSha256": "bcb1ea8bae4ccd9a82b15755b8afec4a5de19cdb643c2802da44a8fabd116cb6",
-  "publishedAt": "2026-12-04T19:39:01.232Z",
+  "noteContentSha256": "131a1c9df3cc56d5344324c291f125fe8477679bb073d638c086c2b8ff9ddc0b",
+  "contentSha256": "2906a994f1e37fbfa2d85daddbe9e15d98dd42380353a6276b0818f803223cdf",
+  "publishedAt": "2026-12-05T19:06:34.736Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-vertex-attributes"
 }

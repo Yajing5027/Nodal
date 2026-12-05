@@ -9,8 +9,8 @@
   "markdown": "\n##### Head / Tail State Updates\n\n- **Head** 指向下一次 Dequeue 的位置；**Tail** 指向下一次 Enqueue 的位置\n- **Enqueue**：先写入旧 `Q[tail]`，再更新 Tail；Circular Queue 需要按 `n → 1` Wraparound\n- **Dequeue**：先读取旧 `Q[head]`，再更新 Head；Circular Queue 同样需要 Wraparound\n- `next(tail)` 只计算候选位置；必须执行 `tail = next(tail)` 才会更新保存的 Tail。通用原则见 [Data Structure · Calculation ≠ State Update](nodal://note/data-structures-concept-map/sec-ds-operations-performance)\n- CLRS 的直接 `if / else` 更新写法见 [Circular Queue Pseudocode](nodal://note/quiz6-stack-and-queue/sec-queue-pseudocode)\n\n**易错点** — Enqueue 必须先写旧 `Q[tail]`，再把 Tail 赋值到下一个槽位；只调用 `next(tail)` 不会改变保存的 Tail → [练习 · Tail Update](https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&mode=practice&section=sec-queue-trap&question=cis223-q6-queue-tail-update-v1)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-stack-and-queue.md",
-  "noteContentSha256": "706e5f3da8822586f6ca801283ddfbf5769e13b72520df812b24917d184d9628",
+  "noteContentSha256": "ba3929134fa6bce685ffe1b3a8d970cd0fbee53aa567db2ad99dac0853b715f3",
   "contentSha256": "dbc58743f956e28a519b9dedc4f9c0bb50a8b97da4b91ff128c9b2ecf19ede16",
-  "publishedAt": "2026-12-04T19:39:01.232Z",
+  "publishedAt": "2026-12-05T19:06:34.736Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-stack-and-queue&section=sec-queue-trap"
 }

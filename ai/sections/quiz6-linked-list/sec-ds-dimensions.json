@@ -9,8 +9,8 @@
   "markdown": "## Position in the Data Structure Framework\n\nA **Linked List** is a concrete linear storage representation made of Nodes connected by References. It can implement the List ADT and can also be used to implement Stack or Queue; Linked List is not itself the definition of those ADTs.\n\n[Open the central Data Structure framework](nodal://note/data-structures-concept-map/sec-ds-overview) · [Linked List structure](nodal://note/quiz6-linked-list/sec-structure)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz6-linked-list.md",
-  "noteContentSha256": "d20f9b157b6a35c334711fb25a20d37246b5cf3f35bfe6a89fa368898c1cbbe7",
+  "noteContentSha256": "4cedd45562f2bb6e1dcf605fa4cfe395433a139d883017fa3962767cc460a8c1",
   "contentSha256": "5736c78066a7f7798481e883cf60316ce89f27d41e1e110ba2253d4334d1f9bd",
-  "publishedAt": "2026-12-04T19:39:01.232Z",
+  "publishedAt": "2026-12-05T19:06:34.736Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list&section=sec-ds-dimensions"
 }
