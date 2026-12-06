@@ -6,11 +6,11 @@
   "title": "Pivot Selection",
   "parentId": "sec-quick-sort",
   "hidden": false,
-  "markdown": "#### Pivot Selection\n\n- **First**: $lo$\n- **Last**: $hi$\n- **Halfway**: $lo + (hi - lo) / 2$\n\n**Median-of-three**\n- Inspect values at $a[lo]$, $a[mid]$, and $a[hi]$, where $mid = lo + (hi - lo) / 2$.\n- Select the value that is neither the strict minimum nor the strict maximum of the three.\n- With duplicates, implementation allows a non-unique median index.\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 已排序数据不一定让 Quick Sort 更快 → [Practice · Quiz 4 Q3](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-qs-pivot-selection&question=cis223-official-q4-03-original)\n- **易错点** — Median-of-three 只看三处候选，不是整个数组的中位数 → [Practice · Quiz 4 Q5](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-qs-pivot-selection&question=cis223-official-q4-05-original)",
+  "markdown": "#### Pivot Selection\n\n`pivot = a[0]` → First element of the current array\n\nEach recursive call selects the first element of its own input array\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 已排序数据不一定让 Quick Sort 更快 → [Practice · Quiz 4 Q3](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-qs-pivot-selection&question=cis223-official-q4-03-original)\n- **易错点** — Median-of-three 只看三处候选，不是整个数组的中位数 → [Practice · Quiz 4 Q5](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-qs-pivot-selection&question=cis223-official-q4-05-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "16a807e60b42f4e6f36253597f50c78fa496ad8c09f3c2d71883b43171bb423f",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "af306fe0e29263a38d82127064457d945d67e9b0f0ab2dcc1f3253bebee014e6",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-qs-pivot-selection"
 }

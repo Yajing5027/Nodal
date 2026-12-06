@@ -4,13 +4,13 @@
   "noteTitle": "CIS 223 · Sorting & Selection",
   "id": "sec-heap-java-impl",
   "title": "Java Implementation",
-  "parentId": "sec-heap-foundations",
+  "parentId": "sec-heap-sort",
   "hidden": false,
-  "markdown": "##### Java Implementation\n\n```java\n// Upheap: restore invariant after adding at count\nprivate void upheap(int i) {\n    while (i > 0 && keys[(i - 1) / 2] > keys[i]) {\n        swap((i - 1) / 2, i);\n        i = (i - 1) / 2;\n    }\n}\n\n// Downheap: restore invariant after removing root\nprivate void downheap(int i, int n) {\n    while (2 * i + 1 < n) {\n        int left = 2 * i + 1;\n        int right = 2 * i + 2;\n        int child = left;\n        if (right < n && keys[right] < keys[left]) {\n            child = right;\n        }\n        if (keys[i] <= keys[child]) break;\n        swap(i, child);\n        i = child;\n    }\n}\n```\n\n- When swapping upward, update index $i$ to parent: `i = (i - 1) / 2`.\n- Child candidates must be verified with `child < n` before array access.",
+  "markdown": "#### Java Implementation\n\n```java\n// Part 1 — Add\npublic void add(int k) {\n\n    a[n] = k;       // n 是当前元素数量，也是下一个空位置的 Index\n    n++;            // Heap Size + 1，现在新元素的 Index 是 n - 1\n    upheap();       // 调用 Upheap，检查新元素是否需要向上移动\n}\n\n// Part 2 — Upheap\nprivate void upheap() {\n\n    int i = n - 1;                  // 新元素位于最后一个已使用的 Index\n\n    while (i > 0) {                 // i > 0：只要不是 Root，就还有 Parent\n\n        int p = parent(i);          // 找到当前节点的 Parent Index\n\n        if (a[i] >= a[p]) {         // Min Heap：Child >= Parent，满足 Heap Property\n            break;                  // 已经满足条件，不需要继续向上移动\n        }\n\n        swapAt(i, p);               // Child < Parent，交换两者的位置\n\n        i = p;                      // 新元素已经移动到 Parent 位置，继续向上检查\n    }\n}\n```\n\n- When swapping upward, update index $i$ to parent: `i = (i - 1) / 2`.\n- Child candidates must be verified with `child < n` before array access.",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "fe1f10dc8454284eacf5fc6092d4cd3dbd78beb8e15237b23b80f603f0aa453f",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "1b99d096cce5188f53eb5bca8fe389889c77c2b2bba52b7bfb5a3b79a4f589ae",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-heap-java-impl"
 }

@@ -6,11 +6,11 @@
   "title": "Bucket Sort",
   "parentId": "sec-non-comparison-sort",
   "hidden": false,
-  "markdown": "### Bucket Sort\n\nDistribute elements across equal-width value intervals (buckets), sort within each bucket, and concatenate.\n\n![Bucket Sort: Distribute into equal-width buckets, sort, and concatenate](study/assets/asset-bucket-sort-%E6%A1%B6%E6%8E%92%E5%BA%8F%E6%B5%81%E7%A8%8B%E4%BF%A1%E6%81%AF%E5%9B%BE.png)",
+  "markdown": "### Bucket Sort\n\n**Core Idea**：根据 Value Range 将元素分配到不同 Bucket，再分别排序并按 Bucket 顺序合并\n\n**Operation**：\n\n`Input → Distribute → Sort Each Bucket → Concatenate → Sorted Output`\n\n**Internal Sorting**：每个 Bucket 内部使用 Insertion Sort\n\n![Bucket Sort: Distribute into equal-width buckets, sort, and concatenate](study/assets/asset-bucket-sort-%E6%A1%B6%E6%8E%92%E5%BA%8F%E6%B5%81%E7%A8%8B%E4%BF%A1%E6%81%AF%E5%9B%BE.png)\n\n**Data-sensitive**：High（Input Distribution）— Uniform Distribution 效率较好，集中分布可能退化至 $\\Theta(n^2)$",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "7028efa30c1fc382520fbb49530bd30444e460420aff2068f49488442942d446",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "2e73e5ae69d6d25442a98e68bd58095c0790b503e6a9511a232d522de27168e3",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-bucket-sort"
 }

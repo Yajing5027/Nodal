@@ -6,11 +6,11 @@
   "title": "Distribution",
   "parentId": "sec-bucket-sort",
   "hidden": false,
-  "markdown": "#### Distribution\n\n- Value domain is partitioned into equal-width buckets (e.g., $B_0: [0, 9], B_1: [10, 19], B_2: [20, 29]$).\n- **Equal-width $\\neq$ equal count**: equal interval size does not guarantee equal element counts.\n- Boundaries are designed from the known input range, not chosen randomly.\n- **Uniform distribution requirement**: near-linear performance relies on roughly uniform input distribution.\n- **Floating-point index formula**: for values in $[0, 1)$ with 10 buckets: $\\text{index} = \\lfloor 10 \\times \\text{value} \\rfloor$ (e.g., $0.46 \\implies \\lfloor 4.6 \\rfloor = \\text{bucket } 4$).\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — Bucket Sort 的平均线性性能依赖分布假设 → [Practice · Quiz 5 Q3](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-bucket-distribution&question=cis223-official-q5-03-original)",
+  "markdown": "#### Distribution\n\n- **Value Range**：确定输入数据的取值范围\n- **Bucket Count**：由算法设计选择\n- **Bucket Width**：由 Value Range 和 Bucket Count 决定\n- **Distribution**：根据元素 Value 将其映射到对应 Bucket\n\n对于 $[0,1)$，划分成 $b$ 个等宽 Bucket：\n\n$$index=\\lfloor b\\times value\\rfloor$$\n\n一般区间：\n\n$$width=\\frac{max-min}{b}$$\n\n**Uniform Distribution**\n\n- **Uniform**：元素近似均匀分布在各个 Bucket\n- **Uneven**：元素集中在少数 Bucket\n- Equal Width ≠ Equal Number of Elements\n- Bucket 数量相同，不代表每个 Bucket 中的元素数量相同",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "70642de35bbe89d3ca5add85026d50617923c73d22b2fa7b55fc1bab891e0bdc",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "b4c7307199d78f5c88c56435940fd9c7ceddd18a7244ddb78f062143ed10e3bf",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-bucket-distribution"
 }

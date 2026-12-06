@@ -6,11 +6,11 @@
   "title": "Radix Sort",
   "parentId": "sec-non-comparison-sort",
   "hidden": false,
-  "markdown": "### Radix Sort\n\nSort multi-digit keys digit by digit, from least significant digit (LSD) to most significant digit (MSD).\n\n![Radix Sort: LSD to MSD digit passes with stable sub-sorts](study/assets/asset-radix-sort-%E5%9F%BA%E6%95%B0%E6%8E%92%E5%BA%8F%EF%BC%9A%E9%80%90%E4%BD%8D%E7%A8%B3%E5%AE%9A%E6%8E%92%E5%BA%8F%E6%B5%81%E7%A8%8B.png)",
+  "markdown": "### Radix Sort\n\n**Core Idea**：按照 Key 的数位逐位排序，从 Least Significant Digit 到 Most Significant Digit\n\n**Operation**：\n\n`LSD → Stable Counting Sort → Next Digit → Repeat → MSD`\n\n**Digit Extraction**\n\n$$digit=\\left\\lfloor\\frac{number}{exp}\\right\\rfloor\\bmod 10$$\n\n- $exp=1,10,100,1000,\\ldots$\n- Ones → Tens → Hundreds → Thousands\n- `number % 10` → 个位\n- `(number / 10) % 10` → 十位\n- `number % 100` → 最后两位，不是十位\n\n**Sorting Direction**\n\n- **LSD**：Least Significant Digit → 最低有效位\n- **MSD**：Most Significant Digit → 最高有效位\n- 排序顺序：LSD → MSD\n\n![Radix Sort: LSD to MSD digit passes with stable sub-sorts](study/assets/asset-radix-sort-%E5%9F%BA%E6%95%B0%E6%8E%92%E5%BA%8F%EF%BC%9A%E9%80%90%E4%BD%8D%E7%A8%B3%E5%AE%9A%E6%8E%92%E5%BA%8F%E6%B5%81%E7%A8%8B.png)\n\n**Data-sensitive**：High（Digit Count $d$）— 排序成本取决于数位数量",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "3f6eb8313a44cbe9e355c6e7b0eed05848dbc6795bff3f89257e745516ab7691",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "21ac3b960b153eeaf4e0fbf30302e3eaa91160d493d9d6557435888ad1564039",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-radix-sort"
 }

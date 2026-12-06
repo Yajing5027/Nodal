@@ -6,11 +6,11 @@
   "title": "Range & Complexity",
   "parentId": "sec-counting-sort",
   "hidden": false,
-  "markdown": "#### Range & Complexity\n\n- **Dense integer range**: highly efficient when range $k$ is small relative to $n$.\n- **Sparse / extreme range**: e.g., $\\{1, 1000000, 1\\}$ wastes memory and requires scanning empty slots.\n- **Offset handling**: if values range over $[\\min \\dots \\max]$, allocate size $\\max - \\min + 1$ with index `val - min`.\n- **Complexity**: $\\Theta(n + k)$\n  - $k$ = key range size\n  - only if $k = O(n) \\to \\Theta(n)$\n  - if $k \\gg n$, $k$ dominates\n  - Example: $n = 100, k = 1{,}000{,}000 \\to \\text{not } \\Theta(n)$\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — Ω(n log n) 只约束比较排序算法 → [Practice · Quiz 5 Q2](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-counting-range-complexity&question=cis223-official-q5-02-original)",
+  "markdown": "#### Range & Complexity\n\n- $n$ = Input Element Count\n- $k$ = Key Range Size\n\n**Key Range**\n\n$$k=\\max-\\min+1$$\n\n**Index Mapping**\n\n$$index=key-\\min$$\n\n- Count Array 必须覆盖所有可能的 Key\n- 当前 Java 实现直接使用 `count[key]`，因此要求 $0\\le key<k$\n- 非零起点需要通过 `key - min` 转换 Index\n\n**Time Complexity**\n\n| Operation | Complexity |\n|---|---|\n| Frequency Count | $O(n)$ |\n| Cumulative Count | $O(k)$ |\n| Stable Placement | $O(n)$ |\n| Copy Back | $O(n)$ |\n\n$$T(n)=\\Theta(n+k)$$\n\n- $k=O(n)$ → $\\Theta(n)$\n- $k\\gg n$ → $k$ 主导运行时间\n\n**Space Complexity**\n\n- Count Array → $O(k)$\n- Output Array → $O(n)$\n\n$$S(n)=\\Theta(n+k)$$\n\n**In-place**：No · Requires Count Array + Output Array",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "a85e246e0356b18e7d718798089ca51e387962f33ba47ed1d8ea6266b24c6563",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "772e2e9fbbf8947e313c3678dbb587eaa18c7be499dbf9c0279c4606dc0a11ae",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-counting-range-complexity"
 }

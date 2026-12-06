@@ -6,11 +6,11 @@
   "title": "Merge Sort",
   "parentId": "sec-comparison-sort",
   "hidden": false,
-  "markdown": "### Merge Sort\n\nDivide into halves, recursively sort, then merge the sorted halves.\n\n![Merge Sort: Divide into halves, recursively sort, then merge](study/assets/asset-merge-sort-%E5%BD%92%E5%B9%B6%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95%E5%9B%BE%E8%A7%A3.png)\n\n- **Base case**: stop when subarray size $\\le 1$.\n- **Split point**: `mid` is an index / split position ($lo + (hi - lo) / 2$), never the element value stored at $S[n/2]$.\n- **Merge contract**: takes two already-sorted subarrays and produces one combined sorted array.",
+  "markdown": "### Merge Sort\n\n**Operation**：\n\n`Divide (split into halves) → Conquer (recursively sort both halves) → Merge (compare + copy remaining → one sorted array)`\n\n> *Divide 负责分割和复制两半，不进行元素比较；Conquer 递归排序两半；Merge 才是真正进行元素比较和合并的阶段*\n\n**Base Case**：Subarray size ≤ 1 → Stop\n\n**Split Point**：`mid = lo + ⌊(hi − lo)/2⌋`；`mid` 是 Index / Split Position，不是 `S[n/2]` 的 Value\n\n**Merge**：两个已排序 Subarrays → 一个有序 Array；Ascending → Smaller First · Descending → Larger First\n\n**Time Complexity**：$\\Theta(n\\log n)$（每层处理 $n$ 个元素 × $\\log_2 n$ 层）\n\n**Space Complexity**：Not In-place · $O(n)$（Merge 需要额外 Auxiliary Array）\n\n**Stable**：Equal elements → Choose Left First\n\n**Data-sensitive**：稳定不受初始排列顺序影响\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "fdfef370f5ae170efa786381ec18989611646bee60c3362c2c354a66ee0fe258",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "b2da18ceea1932a0dfac679ed8666cf15e936f806d740542cc83162d8341aaba",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-merge-sort"
 }

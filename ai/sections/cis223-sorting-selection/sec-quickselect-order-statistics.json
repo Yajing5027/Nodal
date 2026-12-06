@@ -6,11 +6,11 @@
   "title": "Order Statistics",
   "parentId": "sec-quickselect",
   "hidden": false,
-  "markdown": "#### Order Statistics\n\nThe $i$-th order statistic is the $i$-th smallest element in sorted order.\n\n- Minimum = 1st smallest.\n- Maximum = $n$-th smallest.\n- Median = middle rank ($\\lfloor (n + 1) / 2 \\rfloor$).\n\n**Single Minimum or Maximum (单独找)**\n- $n - 1$ comparisons (track current min/max, compare against each remaining element).\n- $\\Theta(n)$ time.\n\n**Simultaneous Minimum + Maximum (同时找 · Pairing)**\n- naive $\\to 2n - 2$ comparisons\n- better: process pairs\n  - $a$ vs $b$\n  - smaller $\\to$ compare with min\n  - larger $\\to$ compare with max\n- **odd $n$**:\n  - first element $\\to$ both min and max\n  - rest $\\to$ process in pairs\n  - comparisons: $3\\lfloor n/2 \\rfloor$\n- **even $n$**:\n  - compare first two once: smaller $\\to$ min, larger $\\to$ max\n  - rest $\\to$ process in pairs\n  - comparisons: $3n/2 - 2$\n- $\\approx 3n/2$ comparisons, still $\\Theta(n)$\n- Recognize the process: pair first $\\to$ smaller to min, larger to max\n\n**Quiz Trap**\n- $i$-th smallest $\\ne$ value $i$.\n- Example: in $\\{1, 11, 12, 6, 13, 18\\}$, sorted is $\\{1, 6, 11, 12, 13, 18\\}$. The 6th smallest element is 18, not 6.",
+  "markdown": "#### Order Statistics\n\n**Definition**：The $i$-th Order Statistic = 排序后第 $i$ 小的元素\n\n- $i$ = Rank，不是 Key Value\n- Minimum = 1st Smallest\n- Maximum = $n$-th Smallest\n- Median = $\\left\\lfloor\\frac{n+1}{2}\\right\\rfloor$-th Smallest\n\n**Rank Convention**：1-based Rank\n\n$$Index=Rank-1$$\n\n**Even $n$**：取两个中间元素中靠左的一个",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "bd32d956bd5cdbe67a71f00507f5008ab79f366d9bea290c763039616f8787de",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "571e6e625512ee2d4841481b8c496f9534ecf9f27f7b7ef44f82f7a4974ae2c3",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-quickselect-order-statistics"
 }

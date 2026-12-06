@@ -6,11 +6,11 @@
   "title": "Counting Sort",
   "parentId": "sec-non-comparison-sort",
   "hidden": false,
-  "markdown": "### Counting Sort\n\nCount occurrences of each key directly by index, then rebuild output in order.\n\n![Counting Sort: Direct indexing and frequency counts to rebuild in order](study/assets/asset-counting-sort-%E8%AE%A1%E6%95%B0%E6%8E%92%E5%BA%8F%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%88%B0%E6%9C%89%E5%BA%8F%E8%BE%93%E5%87%BA.png)\n\n**Counting Sort $\\neq$ Hash Table**\n- **Counting Sort**: direct indexing `key -> count[key]`. The array index itself represents the value. No hash function, no collision resolution.\n- **Hash Table**: `key -> h(key) -> table[index]`. Uses a hash function and handles collisions.",
+  "markdown": "### Counting Sort\n\n**Core Idea**：直接将 Key 映射到 Count Array 的 Index，统计 Frequency，再根据累计位置生成有序输出\n\n**Operation**：\n\n`Key → Count Index → Frequency → Prefix Count → Stable Placement → Output`\n\n- **Direct Indexing**：Key 直接作为 Count Array 的 Index\n- **Frequency Count**：记录每个 Key 的出现次数\n- **Prefix Count**：将出现次数转换成累计位置\n- **Stable Placement**：根据累计位置将元素放入 Output Array\n\n![Counting Sort: Direct indexing and frequency counts to rebuild in order](study/assets/asset-counting-sort-%E8%AE%A1%E6%95%B0%E6%8E%92%E5%BA%8F%EF%BC%9A%E7%BB%9F%E8%AE%A1%E5%88%B0%E6%9C%89%E5%BA%8F%E8%BE%93%E5%87%BA.png)\n\n**Data-sensitive**：High（Key Range $k$）— Compact Range（$k=O(n)$ → Linear Time）· Sparse / Extreme Range（$k\\gg n$ → Range 主导成本）\n\n**Counting Sort ≠ Hash Table**\n\nCounting Sort 直接使用 Key 作为 Array Index，通过 `count[key]` 统计出现次数，不需要 Hash Function 或 Collision Resolution；Hash Table 则通过 Hash Function 将 Key 映射到位置，不同 Key 可能映射到同一位置，产生 Collision，因此需要 Collision Resolution。相同 Key 对应同一个 Count Index 属于正常的 Frequency 累计，不是 Collision",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "de6fa6a5ca15d4e3f028366d1322383eedc140e41f3e23a91579d42d4f4a1178",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "cbb8d34d016dce15462fa0a21075da4419a20959278c512e2457126d6f6466d4",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-counting-sort"
 }

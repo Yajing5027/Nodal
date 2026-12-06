@@ -1,6 +1,6 @@
 {
   "schemaVersion": "nodal.ai.index.v1",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "notes": [
     {
       "id": "heuer-2010",
@@ -1582,7 +1582,7 @@
       "title": "Linked List",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz6-linked-list",
       "resource": "ai/notes/quiz6-linked-list.json",
-      "contentSha256": "4cedd45562f2bb6e1dcf605fa4cfe395433a139d883017fa3962767cc460a8c1",
+      "contentSha256": "91989a128ea4c15b5f753da1d695e69150dc00abf96718852056a47bdb7da650",
       "sections": [
         {
           "id": "sec-structure",
@@ -2350,7 +2350,7 @@
       "title": "CIS 223 · Sorting & Selection",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection",
       "resource": "ai/notes/cis223-sorting-selection.json",
-      "contentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
+      "contentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
       "sections": [
         {
           "id": "sec-overview",
@@ -2418,7 +2418,7 @@
         },
         {
           "id": "sec-heap-foundations",
-          "title": "Heap Foundations",
+          "title": "Heap Properties",
           "parentId": "sec-heap-sort",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-heap-foundations",
@@ -2426,7 +2426,7 @@
         },
         {
           "id": "sec-heap-property",
-          "title": "Heap Property",
+          "title": "Max / Min Heap",
           "parentId": "sec-heap-foundations",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-heap-property",
@@ -2434,7 +2434,7 @@
         },
         {
           "id": "sec-heap-array-indexing",
-          "title": "Array Representation & Indexing",
+          "title": "Array Representation",
           "parentId": "sec-heap-foundations",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-heap-array-indexing",
@@ -2442,8 +2442,8 @@
         },
         {
           "id": "sec-heap-upheap-downheap",
-          "title": "Upheap & Downheap",
-          "parentId": "sec-heap-foundations",
+          "title": "Build Heap",
+          "parentId": "sec-heap-sort",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-heap-upheap-downheap",
           "resource": "ai/sections/cis223-sorting-selection/sec-heap-upheap-downheap.json"
@@ -2451,14 +2451,14 @@
         {
           "id": "sec-heap-java-impl",
           "title": "Java Implementation",
-          "parentId": "sec-heap-foundations",
+          "parentId": "sec-heap-sort",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-heap-java-impl",
           "resource": "ai/sections/cis223-sorting-selection/sec-heap-java-impl.json"
         },
         {
           "id": "sec-heap-sort-process",
-          "title": "Heap Sort Process",
+          "title": "Sorting Operation",
           "parentId": "sec-heap-sort",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-heap-sort-process",
@@ -2490,7 +2490,7 @@
         },
         {
           "id": "sec-qs-pointer-rules",
-          "title": "Pointer Rules",
+          "title": "Write Indices",
           "parentId": "sec-qs-partition",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-qs-pointer-rules",
@@ -2538,7 +2538,7 @@
         },
         {
           "id": "sec-counting-stable-object",
-          "title": "Stable + object",
+          "title": "Stable + Object",
           "parentId": "sec-counting-sort",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-counting-stable-object",
@@ -2554,7 +2554,7 @@
         },
         {
           "id": "sec-radix-stability",
-          "title": "Stability",
+          "title": "Stable Passes & Complexity",
           "parentId": "sec-radix-sort",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-radix-stability",
@@ -2586,7 +2586,7 @@
         },
         {
           "id": "sec-bucket-worst-case",
-          "title": "Worst Case",
+          "title": "Complexity & Stability",
           "parentId": "sec-bucket-sort",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-bucket-worst-case",
@@ -2626,7 +2626,7 @@
         },
         {
           "id": "sec-quickselect-relation-qs",
-          "title": "Relation to Quick Sort",
+          "title": "Partition & Rank",
           "parentId": "sec-quickselect",
           "hidden": false,
           "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-quickselect-relation-qs",

@@ -6,11 +6,11 @@
   "title": "Selection",
   "parentId": null,
   "hidden": false,
-  "markdown": "## Selection\n\nFinds a specific order statistic or rank without sorting the entire collection.\n\n- Distinct category from sorting algorithms.\n- Primary method: Quickselect.",
+  "markdown": "## Selection\n\n**Core Idea**：根据指定 Rank 找到对应的 Order Statistic，不需要对整个 Array 进行完整排序\n\n- **Output**：指定 Rank 对应的 Element\n- **Rank**：元素在升序排列中的位置\n- **Sorting**：对全部元素排序\n- **Selection**：只确定目标 Rank 对应的元素\n\n**Methods**：Quickselect · Simultaneous Minimum + Maximum",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "2457b2175e6b241ae2bba896f27f6285cd8d70b1fd81c5fad26927ea99899270",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "17bf08f5ec451aadcc58c24747094b0b1dc333b9d6e57b4bb8425ef37f3c54c9",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-selection"
 }

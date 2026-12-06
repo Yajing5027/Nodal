@@ -6,11 +6,11 @@
   "title": "Quick Sort",
   "parentId": "sec-comparison-sort",
   "hidden": false,
-  "markdown": "### Quick Sort\n\nPartition around a pivot, place the pivot in its final sorted position, then recursively sort both sides.\n\n![Quick Sort: Partition around pivot and recursively sort both sides](study/assets/asset-quick-sort-%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95%E4%BF%A1%E6%81%AF%E5%9B%BE.png)\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 只处理 size=1 的 Base Case 会漏掉空分区 → [Practice · Quiz 4 Q2](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-quick-sort&question=cis223-official-q4-02-original)\n- **易错点** — 分区次数与递归树层数不完全相同 → [Practice · Quiz 4 Q4](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-quick-sort&question=cis223-official-q4-04-original)",
+  "markdown": "### Quick Sort\n\nPartition around the first-element Pivot into Less / Equal / Greater, recursively sort Less and Greater, then copy back in order\n\n**Operation**：\n`Choose Pivot → Count → Create Arrays → Partition → Recursively Sort → Copy Back`\n\n> *Equal is already in its final sorted region and does not recurse*\n\n**Base Case**：`a.length ≤ 1` → Stop\n\n**Time Complexity**\n- **Best**：Θ(n) — All values equal\n- **Balanced**：Θ(n log n) — Balanced partitions\n- **Average**：Θ(n log n) — Random input\n- **Worst**：Θ(n²) — First-element Pivot repeatedly creates highly unbalanced partitions\n\n**Space Complexity**：Not In-place\n- Auxiliary Arrays：Balanced O(n) · Worst O(n²)\n- Recursion Stack：Balanced O(log n) · Worst O(n)\n\n**Stable**：Yes — each region preserves the input order of equal keys\n\n**Data-sensitive**：High（first-element Pivot / duplicates）— Random input → Expected Θ(n log n) · Sorted / Reverse Sorted → Θ(n²) · All Equal → Θ(n)\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 只处理 size=1 的 Base Case 会漏掉空分区 → [Practice · Quiz 4 Q2](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-quick-sort&question=cis223-official-q4-02-original)\n- **易错点** — 分区次数与递归树层数不完全相同 → [Practice · Quiz 4 Q4](https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&mode=practice&section=sec-quick-sort&question=cis223-official-q4-04-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "02cd335121732c0f963b34b3c45b6fb840378de6549d635000341b5af6c17498",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "ae48b420bf0b21eb8fd3fb335092fccaccb46ea6b826a4de65a3422dafa538de",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-quick-sort"
 }

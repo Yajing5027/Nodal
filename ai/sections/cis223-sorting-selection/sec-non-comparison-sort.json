@@ -6,11 +6,11 @@
   "title": "Non-comparison Sort",
   "parentId": null,
   "hidden": false,
-  "markdown": "## Non-comparison Sort\n\nSorts elements without relying solely on pairwise comparisons.\n\n- Uses structural properties: key values, digit positions, or range intervals.\n- Can surpass the $\\Omega(n \\log n)$ comparison lower bound under domain assumptions.\n- Covered: Counting Sort, Radix Sort, Bucket Sort.",
+  "markdown": "## Non-comparison Sort\n\n**Core Idea**：利用 Key 的值域、数位结构或数据分布特征确定元素位置，而不是依赖元素之间的逐对比较来决定完整顺序\n\n**Lower Bound**：Comparison-based Sorting 的下界为 $\\Omega(n\\log n)$\n\n**Key Property**：在输入域满足特定条件时，可以突破比较排序的下界，实现 Linear Time\n\n**注意**：Non-comparison Sort 不代表无条件 $O(n)$，运行时间取决于具体算法和输入条件\n\n**Algorithms**：Counting Sort · Radix Sort · Bucket Sort",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "f59fbdad2fff287b6b157b7c8a9e7232970ff3965d81b53bd0f17f565d2dfb13",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "3b88da273b9cd9b0961c9d97e9343a5cd198166157c8f6ebf0907e400b2affbf",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-non-comparison-sort"
 }

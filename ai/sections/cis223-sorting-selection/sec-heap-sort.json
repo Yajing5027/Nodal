@@ -6,11 +6,11 @@
   "title": "Heap Sort",
   "parentId": "sec-comparison-sort",
   "hidden": false,
-  "markdown": "### Heap Sort\n\nRelies on a heap priority structure to repeatedly place the extreme element into its final sorted position.\n\n- Operates as a comparison sort with $\\Theta(n \\log n)$ running time.",
+  "markdown": "### Heap Sort\n\n利用 Heap 的 Root 存储全局极值，反复提取极值并放入最终位置，完成排序\n\n**Implementation**\n\n**Priority Queue + Separate Heap**\n\n`Original Array → Separate Heap → Add n Elements → Remove n Elements → Sorted Output`\n\nNot In-place · 创建额外 Heap Array · `O(n)` Auxiliary Space\n\n**In-place Heap Sort**\n\n`Original Array → Build Max Heap → Swap → Shrink → Downheap → Repeat`\n\n直接使用原数组 · `O(1)` Auxiliary Space",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis223-sorting-selection.md",
-  "noteContentSha256": "ce66962d18eace391579b31c7ba9b1ef55a6b322ec12cc946b36642d61201581",
-  "contentSha256": "0177ffdf83264933cadf286e95f7f77d8517ccad3c8c5f6a22962194db0e3a8a",
-  "publishedAt": "2026-12-05T19:06:34.736Z",
+  "noteContentSha256": "c51db4b442c243df06cf69cc08d062f20f922b6da358516177c0999961c8726a",
+  "contentSha256": "1f6c8d676336daf1b579c678e0cf984cb08a7c87c6e1abc6529e57990aa1fcee",
+  "publishedAt": "2026-12-06T09:17:38.866Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis223-sorting-selection&section=sec-heap-sort"
 }
