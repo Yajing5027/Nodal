@@ -1,6 +1,6 @@
 {
   "schemaVersion": "nodal.ai.index.v1",
-  "publishedAt": "2026-12-07T02:34:06.606Z",
+  "publishedAt": "2026-12-07T12:49:20.811Z",
   "notes": [
     {
       "id": "heuer-2010",
@@ -4484,7 +4484,7 @@
       "title": "Graph",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms",
       "resource": "ai/notes/graph-algorithms.json",
-      "contentSha256": "875ddfb102bf8dac8baf200b8ce8f2a1bd501c82660812c038a25616d6265352",
+      "contentSha256": "7d4571dd472317d19b0d30793f49a9e49cbd2041733fd898aaa2759ef503a397",
       "sections": [
         {
           "id": "sec-graph-fundamentals",

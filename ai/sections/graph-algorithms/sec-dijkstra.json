@@ -9,8 +9,8 @@
   "markdown": "\n###### Dijkstra\n\n**Parameters**\n\n- `d[v]` — Cumulative Distance（当前路径 Weight 估计）\n- `π[v]` — Predecessor\n- `Q` — Unfinalized Vertices（Min-Priority Queue）\n- `S` — Finalized Vertices\n\n**Core Strategy**：Greedy — 每次从 `Q` 中选择 `d[v]` 最小的 Vertex 并 Finalize",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "875ddfb102bf8dac8baf200b8ce8f2a1bd501c82660812c038a25616d6265352",
+  "noteContentSha256": "7d4571dd472317d19b0d30793f49a9e49cbd2041733fd898aaa2759ef503a397",
   "contentSha256": "b9b0dfcfbbfda254410b3ac2fb1b8ce5337d6a7505745fa806f2ab776dd906fa",
-  "publishedAt": "2026-12-07T02:34:06.606Z",
+  "publishedAt": "2026-12-07T12:49:20.811Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-dijkstra"
 }

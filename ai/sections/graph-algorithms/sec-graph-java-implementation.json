@@ -9,8 +9,8 @@
   "markdown": "\n#### Implementation · BFS & DFS in Java\n\nThe `Graph` class stores vertices in insertion order. Each `Vertex` contains its name, adjacency list, color, `d`, `f`, and predecessor `pi`. The same `d` field represents BFS distance or DFS discovery time; `f` records DFS finish time. The interactive lab keeps the complete Java class visible while the current statement, Graph colors, Queue or recursion stack, and vertex attributes advance together.\n\n> **Java syntax reminder**：伪代码不写类型；Homework 9 Starter Code 已在 `Graph` 中声明 `int time;`、`enum Color { WHITE, GRAY, BLACK }`、`INFINITY` 并导入 `ArrayDeque`，因此方法内写 `time = 0;`、`u.color = Color.WHITE;`，`null` 表示 NIL。\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "875ddfb102bf8dac8baf200b8ce8f2a1bd501c82660812c038a25616d6265352",
+  "noteContentSha256": "7d4571dd472317d19b0d30793f49a9e49cbd2041733fd898aaa2759ef503a397",
   "contentSha256": "1c833871c38ebd1e25d6858e5efb1a811bd402a82df9d3304f8c9b7cb1928b39",
-  "publishedAt": "2026-12-07T02:34:06.606Z",
+  "publishedAt": "2026-12-07T12:49:20.811Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-java-implementation"
 }

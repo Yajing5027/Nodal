@@ -9,8 +9,8 @@
   "markdown": "### Position in the Data Structure Framework\n\nA **Graph** is a Network Logical Structure made of Vertices and Edges. Its physical representation is commonly an Adjacency List or Adjacency Matrix; the choice changes both memory usage and operation costs.\n\n[Open the central Data Structure framework](nodal://note/data-structures-concept-map/sec-ds-overview) · [Graph structure](nodal://note/graph-algorithms/sec-graph-structure) · [Graph representations](nodal://note/graph-algorithms/sec-graph-representation)\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "875ddfb102bf8dac8baf200b8ce8f2a1bd501c82660812c038a25616d6265352",
+  "noteContentSha256": "7d4571dd472317d19b0d30793f49a9e49cbd2041733fd898aaa2759ef503a397",
   "contentSha256": "0a2b7bce5a034a44f7807b667cdf25e308064a1e152b71576abb4f52d4558e3a",
-  "publishedAt": "2026-12-07T02:34:06.606Z",
+  "publishedAt": "2026-12-07T12:49:20.811Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-ds-dimensions"
 }
