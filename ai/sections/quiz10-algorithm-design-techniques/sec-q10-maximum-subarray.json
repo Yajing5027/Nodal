@@ -6,11 +6,11 @@
   "title": "Maximum Subarray",
   "parentId": "sec-q10-divide-conquer",
   "hidden": false,
-  "markdown": "\n### Maximum Subarray",
+  "markdown": "\n### Maximum Subarray\n\n**Practice · Short Answer** — A crossing subarray must extend to the midpoint from both halves → maximum left suffix + maximum right prefix → [Q4 · Crossing Sum](https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&mode=practice&section=sec-q10-maximum-subarray&question=cis223-max-subarray-crossing-sum-v1)",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
-  "noteContentSha256": "ba456297f39b96c3144b81aebab2b6ddd22a4d2b9598106ca918941091e4bc2f",
-  "contentSha256": "c3bd6b27c618f6d8d4c50fa945c731d62d1d9f0721ecd8c5f752069c021b2ecb",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "noteContentSha256": "951a42d8eb080f6319ef2bf50464e61f7c8fd39261e19a0fd6f81b3c2388ce3a",
+  "contentSha256": "409f1adb85e0e24b805d43e2976b2536a043036a9dd797fbda48bede070803a9",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-maximum-subarray"
 }

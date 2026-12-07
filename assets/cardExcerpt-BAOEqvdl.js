@@ -1,1 +1,0 @@
-import{Ft as e}from"./index-D8dS7lRr.js";function t(t,n){return e(t,n,220)}export{t};

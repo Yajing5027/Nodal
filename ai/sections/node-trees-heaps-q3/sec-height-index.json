@@ -6,11 +6,11 @@
   "title": "Height & Array Indexing",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n## Height & Array Indexing\n- Complete Binary Tree 的 height 为 O(log n)。\n- 若高度 h 按 edge 数计算，n ≥ 2^h，因此 h ≤ log₂n。\n- 对 0-based 数组索引 i：parent = ⌊(i−1)/2⌋，left = 2i+1，right = 2i+2。\n- value = array[index]；⌊ ⌋ 表示向下取整。\n- index < n 才存在；index ≥ n 不存在。\n- size = n；最后一个节点索引是 n−1；下一个空槽索引是 n。\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 最多向上交换的次数受 Heap 高度控制 → [Practice · Quiz 3 Q4](https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&mode=practice&section=sec-height-index&question=cis223-official-q3-04-original)",
+  "markdown": "\n## Height & Array Indexing\n- Complete Binary Tree → h = O(log n)；一般 Binary Tree 不保证，Single Chain → h = Θ(n)。\n- Complete Binary Tree 且 h 按 Edge 计：n ≥ 2^h → h ≤ log₂n\n- 0-based Index i：`parent(i) = ⌊(i−1)/2⌋`；`leftChild(i) = 2i+1`；`rightChild(i) = 2i+2`。\n- value = array[index]；⌊ ⌋ 表示向下取整。\n- index < n 才存在；index ≥ n 不存在。\n- size = n；最后一个节点索引是 n−1；下一个空槽索引是 n。\n\n\n**Practice · Teacher Quiz Questions**\n\n- **易错点** — 最多向上交换的次数受 Heap 高度控制 → [Practice · Quiz 3 Q4](https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&mode=practice&section=sec-height-index&question=cis223-official-q3-04-original)",
   "svgBlocks": [],
   "sourcePath": "content/notes/node-trees-heaps-q3.md",
-  "noteContentSha256": "0557b87a43d48feedc5d45252aa06dc86ca4543d17fed46b9aad794fa30c2942",
-  "contentSha256": "941750cdbd50c1a58c950c8291761bc3ac36b4a53b6031ea690315641b3746fc",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "noteContentSha256": "476a442f7d1a766ba933a2ca12617db30f2c20c2bd850449b06c126924644181",
+  "contentSha256": "bd741fd60e2c7f1149a981efcdadb5523b9fef5eeceb0155d6fb2e7ef31e08fb",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3&section=sec-height-index"
 }

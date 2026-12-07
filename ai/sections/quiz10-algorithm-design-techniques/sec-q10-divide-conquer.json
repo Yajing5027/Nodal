@@ -6,11 +6,11 @@
   "title": "Divide-and-Conquer",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n## Divide-and-Conquer\n\n已讲：1201 · 2026-11-09 · Lecture 20（CLRS Ch. 4 §4.1–4.2）",
+  "markdown": "\n## Divide-and-Conquer\n\n已讲：1201 · 2026-11-09 · Lecture 20（CLRS Ch. 4 §4.1–4.2）\n\n**Practice · Short Answer** — Do not treat Merge Sort and Quicksort as having the same Divide work: Merge Sort splits; Quicksort partitions during Divide → [Q1 · Divide-and-Conquer](https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&mode=practice&section=sec-q10-divide-conquer&question=cis223-dc-quick-vs-merge-divide-v1)",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
-  "noteContentSha256": "ba456297f39b96c3144b81aebab2b6ddd22a4d2b9598106ca918941091e4bc2f",
-  "contentSha256": "bdda8fb601a561e64e0e9bbcfd06966658c3f0e77fa4fb22d28a31cbce5d9912",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "noteContentSha256": "951a42d8eb080f6319ef2bf50464e61f7c8fd39261e19a0fd6f81b3c2388ce3a",
+  "contentSha256": "2d7c51c172a5412ad64851f4b82ab283812732a4c9560a022b059529a66505f2",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-divide-conquer"
 }

@@ -9,8 +9,8 @@
   "markdown": "### 3. Cache Geometry\n\n<!-- nodal-cols:2 -->\n\n<!-- nodal-col -->\n\n**Total Lines**\n\n$$\nL=\\frac{C}{B}\n$$\n\n\n<!-- nodal-col -->\n\n**Number of Sets**\n\n$$\nS=\\frac{C}{B\\cdot W}\n$$\n\n\n<!-- /nodal-cols -->\n\n<!-- nodal-cols:2 -->\n\n<!-- nodal-col -->\n\n**Offset Bits**\n\n$$\no=\\log_2 B\n$$\n\n\n<!-- nodal-col -->\n\n**Index Bits**\n\n$$\ni=\\log_2 S\n$$\n\n\n<!-- /nodal-cols -->\n\n**Tag Bits**\n\n$$\nt=A-i-o\n$$\n\n$$\n\\footnotesize\\begin{gathered}\nC=\\text{Cache Bytes};\\quad B=\\text{Line Bytes};\\quad W=\\text{Ways};\\quad L=\\text{Total Lines}\\\\\nS=\\text{Sets};\\quad A=\\text{Address Bits};\\quad o=\\text{Offset Bits};\\quad i=\\text{Index Bits};\\quad t=\\text{Tag Bits}\n\\end{gathered}\n$$\n\n**Cache Design Trade-offs**\n\n| Change | Typical Benefit | Typical Trade-off |\n| --- | --- | --- |\n| Cache Size ↑ | Miss Rate ↓ | Chip Area ↑；Hit Time 可能 ↑ |\n| Ways ↑ | Conflict Miss ↓ | Tag Comparators 增多；Hit Time / Area 可能 ↑ |\n| Line Size ↑ | 利用 Spatial Locality；Cold Miss 可能 ↓ | Miss Penalty ↑ |\n| Add L2 Cache | L1 Miss Penalty ↓（减少直接访问 RAM 的次数） | 额外的 Cache 硬件成本 |\n\n> 老师课堂总结的典型 Design Trade-offs，不是所有 Access Patterns 的必然结果；增加 L2 不等于降低 L1 Miss Rate",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-quiz2-exam-quick-reference.md",
-  "noteContentSha256": "ffd770d63b6a701b16bdb53c5097950781fd6b209f92436de2af3caf41834a9c",
+  "noteContentSha256": "b4e19a082a1e4a0cc034cab382937033eb37e195f9ace17bc233aabf189ae96e",
   "contentSha256": "dfa50a9baa9be13e013d84b9d7ca58e3cd6ba77e050f93067136b4b4b094dc2b",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-quiz2-exam-quick-reference&section=sec-c224-q2-cache-geometry"
 }

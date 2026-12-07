@@ -6,11 +6,11 @@
   "title": "Dynamic Programming",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n## Dynamic Programming\n\n课程表计划：11/16 · Lecture 21（CLRS Ch. 14 §14.1–14.3）。待真实课堂材料补充后再决定是否拆分子 Section。",
+  "markdown": "\n## Dynamic Programming\n\n课程表计划：11/16 · Lecture 21（CLRS Ch. 14 §14.1–14.3）。待真实课堂材料补充后再决定是否拆分子 Section。\n\n**Practice · Short Answer**\n- Do not merge repeated FIB(2) subcalls; each recursive branch makes a separate invocation → [Q5 · Fibonacci Call Count](https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&mode=practice&section=sec-q10-dynamic-programming&question=cis223-fibonacci-naive-call-count-v1)\n- Do not count only unordered partitions of the stairs; the order of 1-, 2-, and 3-step moves matters → [Q6 · Climbing Stairs](https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&mode=practice&section=sec-q10-dynamic-programming&question=cis223-staircase-1-2-3-count-v1)\n- Do not confuse a subsequence with a substring; gaps are allowed, but relative order is preserved → [Q7 · Longest Common Subsequence](https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&mode=practice&section=sec-q10-dynamic-programming&question=cis223-lcs-two-parts-v1)",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
-  "noteContentSha256": "ba456297f39b96c3144b81aebab2b6ddd22a4d2b9598106ca918941091e4bc2f",
-  "contentSha256": "1eabd5f7e8deb9b361fb2bac721f530efcf9145a19e59f5b7852d21a3127c263",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "noteContentSha256": "951a42d8eb080f6319ef2bf50464e61f7c8fd39261e19a0fd6f81b3c2388ce3a",
+  "contentSha256": "d111a7c16284aa55eeb665056f6953ba7506cbe5a1cdead63a6478fb96950cc9",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-dynamic-programming"
 }

@@ -9,8 +9,8 @@
   "markdown": "\n###### Weighted Union · Complexity\n\n（链表实现）\n\n**UNION**：Smaller Set ⇒ Larger Set  [ Update smaller Set's References ⇒ Set Size ≥ 2× previous size → $1\\rightarrow2\\rightarrow4\\rightarrow\\cdots\\rightarrow2^k\\leq V$ ⇒ Each Vertex: $O(\\log V)$ Updates ]\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "131a1c9df3cc56d5344324c291f125fe8477679bb073d638c086c2b8ff9ddc0b",
+  "noteContentSha256": "875ddfb102bf8dac8baf200b8ce8f2a1bd501c82660812c038a25616d6265352",
   "contentSha256": "c278f37fa55246920894c26a2fde1cf1542f74fa68cc6735055d36a8badc0d2b",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-union-find"
 }

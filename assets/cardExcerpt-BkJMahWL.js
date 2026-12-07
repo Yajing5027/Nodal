@@ -1,0 +1,1 @@
+import{Ft as e}from"./index-DomS-AhX.js";function t(t,n){return e(t,n,220)}export{t};

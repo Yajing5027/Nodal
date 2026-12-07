@@ -9,8 +9,8 @@
   "markdown": "### 2. Locality\n\n**Locality = 程序访问 Memory 的规律**，不是一个硬件部件\n\n<!-- nodal-cols:2 -->\n\n<!-- nodal-col -->\n\n**Temporal Locality · 时间局部性**\n\nSame data/address reused soon\n\n`x → x → x` · 循环反复使用同一变量\n\n\n<!-- nodal-col -->\n\n**Spatial Locality · 空间局部性**\n\nNearby addresses accessed soon\n\n`arr[0] → arr[1] → arr[2]` · 顺序访问相邻数组元素\n\n\n<!-- /nodal-cols -->\n\n**Cache Line 的意义**：第一次访问某个 Block 时加载连续的 Bytes；后续访问同一 Line 内相邻数据，可能直接 Hit",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-quiz2-exam-quick-reference.md",
-  "noteContentSha256": "ffd770d63b6a701b16bdb53c5097950781fd6b209f92436de2af3caf41834a9c",
+  "noteContentSha256": "b4e19a082a1e4a0cc034cab382937033eb37e195f9ace17bc233aabf189ae96e",
   "contentSha256": "4ff83b686fe2f9b4ea7ad386981959f3e81e5bd9dbfbd14a37fb5ca2b40dec11",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-quiz2-exam-quick-reference&section=sec-c224-q2-cache-locality"
 }

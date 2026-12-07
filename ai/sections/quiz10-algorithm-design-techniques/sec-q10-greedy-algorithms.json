@@ -6,11 +6,11 @@
   "title": "Greedy Algorithms",
   "parentId": null,
   "hidden": false,
-  "markdown": "\n## Greedy Algorithms\n\n课程表计划：11/18 · Lecture 22（CLRS Ch. 15 §15.1–15.3）。待真实课堂材料补充后再决定是否拆分子 Section。\n\n",
+  "markdown": "\n## Greedy Algorithms\n\n已讲：11/18 · Lecture 22（CLRS Ch. 15 §15.1–15.3）\n\n**易错点** — 只对原始频次排序一次、固定配对 → 每轮合并出的新节点也必须放回 Min-Priority Queue，再重新取当前最小的两个 → [Huffman Coding Practice](https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&mode=practice&section=sec-q10-greedy-algorithms&question=cis223-huffman-six-symbol-optimal-code-v1)\n\n**易错点** — 把最高 Value / Weight 当成两种 Knapsack 都安全 → 0-1 不能切分，提前选择可能留下无法利用的容量 → [Knapsack · Fractional vs. 0-1](https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&mode=practice&section=sec-q10-greedy-algorithms&question=cis223-knapsack-fractional-vs-01-v1)\n\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
-  "noteContentSha256": "ba456297f39b96c3144b81aebab2b6ddd22a4d2b9598106ca918941091e4bc2f",
-  "contentSha256": "daa31f5f2150b7a63e0e88c847ff343ead171f1ee1cfbf9b91faa5fb2a35be96",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "noteContentSha256": "951a42d8eb080f6319ef2bf50464e61f7c8fd39261e19a0fd6f81b3c2388ce3a",
+  "contentSha256": "116f2fa59658ee1a862e6cf8f385c09024bdf886a56f9559385cf0473d469314",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-greedy-algorithms"
 }

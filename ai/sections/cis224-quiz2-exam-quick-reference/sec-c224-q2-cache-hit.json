@@ -9,8 +9,8 @@
   "markdown": "### 5. Hit / Miss & Replacement\n\n<!-- nodal-cols:2 -->\n\n<!-- nodal-col -->\n\n**Cache Hit**\n\nRequested Block found in the current Cache level\n\n\n<!-- nodal-col -->\n\n**Cache Miss**\n\nRequested Block absent from the current Cache level\n\n\n<!-- /nodal-cols -->\n\n#### Miss\n\n##### Type\n\n**Cold / Compulsory**：首次访问此 Memory Block\n\n**Conflict**：曾访问过；整个 Cache 未满，但目标 Set 已满\n\n**Capacity**：曾访问过；整个 Cache 已满\n\n> 以上为直观情形：整个 Cache 已满时也可能是 Conflict；严格区分 Conflict / Capacity 需对照同容量 Fully Associative LRU\n\n**Operation**：(Evict) → Fetch → Fill\n\n> 仅当目标 Set 已满时 Evict；这里的 CPU READ Miss 均需 Fetch / Fill\n\n#### Replacement Policy\n\n##### True LRU · Least Recently Used\n\n淘汰最长时间未访问的 Line；每次 Hit / Fill 都更新最近使用状态\n\n##### Tree Pseudo-LRU\n\n以较少硬件位**近似**维护使用历史；8-way 可用 7-bit Tree 决定替换方向，不保证总选出精确 LRU 的同一条 Line\n\n> 交互示例以 True LRU 标注 Miss 类型；Fully Associative LRU 仅作 Miss 分类参考，不是第三种执行策略",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-quiz2-exam-quick-reference.md",
-  "noteContentSha256": "ffd770d63b6a701b16bdb53c5097950781fd6b209f92436de2af3caf41834a9c",
+  "noteContentSha256": "b4e19a082a1e4a0cc034cab382937033eb37e195f9ace17bc233aabf189ae96e",
   "contentSha256": "d60dbfa9b390e87d470b8766ebd3ef643af0d81648f461854a032064b3230e5c",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-quiz2-exam-quick-reference&section=sec-c224-q2-cache-hit"
 }

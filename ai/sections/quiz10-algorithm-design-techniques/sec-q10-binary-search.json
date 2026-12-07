@@ -6,11 +6,11 @@
   "title": "Binary Search",
   "parentId": "sec-q10-divide-conquer",
   "hidden": false,
-  "markdown": "\n### Binary Search",
+  "markdown": "\n### Binary Search\n\n**Practice · Short Answer** — Binary Search on unsorted input is invalid; sorting solely for one lookup adds Θ(n log n), while Linear Search is Θ(n) → [Q2 · One-Time Search](https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&mode=practice&section=sec-q10-binary-search&question=cis223-search-unsorted-once-v1)",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
-  "noteContentSha256": "ba456297f39b96c3144b81aebab2b6ddd22a4d2b9598106ca918941091e4bc2f",
-  "contentSha256": "58fbb3f424e5d667eb04146dc3a887b523836609e63744e36197f75001a1392f",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "noteContentSha256": "951a42d8eb080f6319ef2bf50464e61f7c8fd39261e19a0fd6f81b3c2388ce3a",
+  "contentSha256": "cccb00e414c5c99c5772ae4a39f2a236219eaf139655f7113a81a7e1320be400",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-binary-search"
 }

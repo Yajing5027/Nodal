@@ -9,8 +9,8 @@
   "markdown": "\n###### Prim (Vertex-based)\n\n- **Requirement**：必须有 Source Vertex\n- **Selection**：每次选择连接当前 Tree 的 Minimum-Weight Edge\n- **Priority Queue (PQ)**：Connecting Edge Weight → Vertex PQ\n- **Growth**：Single Growing Tree\n\n**Prim vs. Dijkstra**\n\nPrim 和 Dijkstra 的代码几乎一样，都是每次从优先队列里取最小的点，再更新邻居。区别在于看的东西不一样：Prim 看整体，只比单条边，要用总权重最小的边把所有点连起来；Dijkstra 看从起点出发的路径，比的是总距离，要找起点到每个点的最短路\n",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "131a1c9df3cc56d5344324c291f125fe8477679bb073d638c086c2b8ff9ddc0b",
+  "noteContentSha256": "875ddfb102bf8dac8baf200b8ce8f2a1bd501c82660812c038a25616d6265352",
   "contentSha256": "06e89821eafabd702003d9ac7a4f7e2fa895d658dae39fa2f2456b797a44f982",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-prim"
 }

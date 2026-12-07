@@ -9,8 +9,8 @@
   "markdown": "## 00 — 正式笔记 — 逐项重建\n\n**原则**：仅将我们逐项讨论、确认过的知识放入正式区；**共同整理 ≠ 已练熟**。AI 旧汇总放在独立的 Legacy Draft 中，原题和 Labs 是证据，不自动等于已掌握。\n\n**Quiz 2**：2026-11-09；Unit 5/6；Open Notes；课堂明确排除本次新学的 RISC-V Assembly。\n\n**当前进度**：§01 Serial/Parallelizable、Amdahl、Strong/Weak、Flynn/SPMD 已完成第一轮正式整理；§02 Cache 正在另一对话逐项重建；§03 AMAT/CPI、§04 Paging/TLB 待核验。旧版索引和题型清单见 Legacy Draft。",
   "svgBlocks": [],
   "sourcePath": "content/notes/cis224-quiz2-exam-quick-reference.md",
-  "noteContentSha256": "ffd770d63b6a701b16bdb53c5097950781fd6b209f92436de2af3caf41834a9c",
+  "noteContentSha256": "b4e19a082a1e4a0cc034cab382937033eb37e195f9ace17bc233aabf189ae96e",
   "contentSha256": "9a3ecab98816eb92e146c8bc22b26dd7ed90efd49cdf0349e3884634c2255965",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-quiz2-exam-quick-reference&section=sec-c224-q2-router"
 }

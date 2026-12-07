@@ -11,8 +11,8 @@
     "<svg viewBox=\"0 0 340 280\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g fill=\"none\" stroke=\"#3478F6\" stroke-width=\"2.8\" stroke-linecap=\"round\">\n    <path d=\"M150 30 L40 105 M150 30 L260 105 M150 30 L150 205 M40 105 L260 105 M40 105 L150 205 M260 105 L150 205\"/>\n  </g>\n  <g fill=\"#2862E9\">\n    <circle cx=\"150\" cy=\"30\" r=\"18\"/>\n    <circle cx=\"40\" cy=\"105\" r=\"18\"/>\n    <circle cx=\"260\" cy=\"105\" r=\"18\"/>\n    <circle cx=\"150\" cy=\"205\" r=\"18\"/>\n  </g>\n  <g fill=\"#FFFFFF\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\">\n    <text x=\"150\" y=\"36\">A</text>\n    <text x=\"40\" y=\"111\">B</text>\n    <text x=\"260\" y=\"111\">C</text>\n    <text x=\"150\" y=\"211\">D</text>\n  </g>\n<text x=\"5\" y=\"239\" font-family=\"Arial, sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"var(--nodal-svg-accent)\">Java</text>\n<text x=\"45\" y=\"239\" font-family=\"monospace\" font-size=\"7.2\" fill=\"var(--nodal-svg-text)\">List: LinkedHashMap&lt;String, Vertex&gt; vertices;</text>\n<text x=\"45\" y=\"253\" font-family=\"monospace\" font-size=\"7.2\" fill=\"var(--nodal-svg-text)\">static class Vertex { String name; ArrayList&lt;Vertex&gt; adj; }</text>\n<text x=\"45\" y=\"267\" font-family=\"monospace\" font-size=\"7.2\" fill=\"var(--nodal-svg-text)\">Matrix: int[][] adj;</text>\n</svg>"
   ],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "131a1c9df3cc56d5344324c291f125fe8477679bb073d638c086c2b8ff9ddc0b",
+  "noteContentSha256": "875ddfb102bf8dac8baf200b8ce8f2a1bd501c82660812c038a25616d6265352",
   "contentSha256": "c0fa7246228aeb193a517e9e4d2ef7de19e4a4068c03d94dff48e94c79b95f6c",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-graph-paths-connectivity"
 }

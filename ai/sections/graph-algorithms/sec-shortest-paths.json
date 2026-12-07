@@ -9,8 +9,8 @@
   "markdown": "\n##### Single-Source Shortest Paths (SSSP)\n\n**Single-Source Shortest Paths (SSSP)**：固定 Source Vertex `s`，求从 `s` 到每个 Vertex `v` 的最小路径权重。`v.d` 是当前 shortest-path estimate；`v.pi` 是 predecessor。不可达时 `v.d = INFINITY`。\n\n**易错点** — Single-Source ≠ Single-Destination；固定一个 Source，求到所有 Vertices 的最短路径距离 → [练习 · SSSP Scope](https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&mode=practice&section=sec-shortest-paths&question=cis223-sssp-single-source-all-vertices-v1)\n\n**Minimum Weight ≠ Minimum Number of Edges**：加权图中，Shortest Path 最小化两点间路径的 Edge Weight 总和，而非经过的 Vertex / Edge 数量；经过更少 Vertex / Edge 的路径不一定有更小的总权重。无权图（或统一正边权）可用 BFS 按最少 Edge 数求最短路径\n\n**Optimal Substructure**：在可加的路径 Weight 下，最短路径的任意连续子路径也是其端点间的最短路径\n\n**Relax(u, v)**：检查通过`u ━━Edge━━ v`能否找到更短的 `S → v` 路径\n\n$$\nd[v]>d[u]+w(u,v)\\Rightarrow\n\\begin{cases}\nd[v]=d[u]+w(u,v)\\\\\n\\pi[v]=u\n\\end{cases}\n$$",
   "svgBlocks": [],
   "sourcePath": "content/notes/graph-algorithms.md",
-  "noteContentSha256": "131a1c9df3cc56d5344324c291f125fe8477679bb073d638c086c2b8ff9ddc0b",
+  "noteContentSha256": "875ddfb102bf8dac8baf200b8ce8f2a1bd501c82660812c038a25616d6265352",
   "contentSha256": "b9722c6df2e00e00dda98c2212857b81868a270747fb8eb059c350e2bef860e6",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms&section=sec-shortest-paths"
 }

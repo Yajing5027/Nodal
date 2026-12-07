@@ -1,6 +1,6 @@
 {
   "schemaVersion": "nodal.ai.index.v1",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "notes": [
     {
       "id": "heuer-2010",
@@ -1467,7 +1467,7 @@
       "title": "Tree & Heap",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=node-trees-heaps-q3",
       "resource": "ai/notes/node-trees-heaps-q3.json",
-      "contentSha256": "0557b87a43d48feedc5d45252aa06dc86ca4543d17fed46b9aad794fa30c2942",
+      "contentSha256": "476a442f7d1a766ba933a2ca12617db30f2c20c2bd850449b06c126924644181",
       "sections": [
         {
           "id": "sec-ds-dimensions",
@@ -3184,7 +3184,7 @@
       "title": "Binary Search Tree",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=binary-search-trees",
       "resource": "ai/notes/binary-search-trees.json",
-      "contentSha256": "8028ae9e7b4fc4ebb548e44536702f1eb0cd72d24a0ecf06d660d4ef7fcfb3c6",
+      "contentSha256": "254950538622fc14eb30a1d71435f10abb9370e9789100ca82e2b4cd493782f6",
       "sections": [
         {
           "id": "sec-bst-invariant-bounds",
@@ -3313,7 +3313,7 @@
       "title": "CIS 224 — Quiz 2 Exam Quick Reference",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=cis224-quiz2-exam-quick-reference",
       "resource": "ai/notes/cis224-quiz2-exam-quick-reference.json",
-      "contentSha256": "ffd770d63b6a701b16bdb53c5097950781fd6b209f92436de2af3caf41834a9c",
+      "contentSha256": "b4e19a082a1e4a0cc034cab382937033eb37e195f9ace17bc233aabf189ae96e",
       "sections": [
         {
           "id": "sec-c224-q2-router",
@@ -4484,7 +4484,7 @@
       "title": "Graph",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=graph-algorithms",
       "resource": "ai/notes/graph-algorithms.json",
-      "contentSha256": "131a1c9df3cc56d5344324c291f125fe8477679bb073d638c086c2b8ff9ddc0b",
+      "contentSha256": "875ddfb102bf8dac8baf200b8ce8f2a1bd501c82660812c038a25616d6265352",
       "sections": [
         {
           "id": "sec-graph-fundamentals",
@@ -5014,7 +5014,7 @@
       "title": "Algorithm Design Techniques",
       "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques",
       "resource": "ai/notes/quiz10-algorithm-design-techniques.json",
-      "contentSha256": "ba456297f39b96c3144b81aebab2b6ddd22a4d2b9598106ca918941091e4bc2f",
+      "contentSha256": "951a42d8eb080f6319ef2bf50464e61f7c8fd39261e19a0fd6f81b3c2388ce3a",
       "sections": [
         {
           "id": "sec-q10-divide-conquer",

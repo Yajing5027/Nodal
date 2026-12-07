@@ -6,11 +6,11 @@
   "title": "Fast Exponentiation",
   "parentId": "sec-q10-divide-conquer",
   "hidden": false,
-  "markdown": "\n### Fast Exponentiation",
+  "markdown": "\n### Fast Exponentiation\n\n**Practice · Short Answer** — Calling the half-power twice recomputes it instead of reusing y → T(n)=2T(n/2)+O(1)=Θ(n) → [Q3 · POWER2](https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&mode=practice&section=sec-q10-fast-exponentiation&question=cis223-power2-duplicate-recursion-v1)",
   "svgBlocks": [],
   "sourcePath": "content/notes/quiz10-algorithm-design-techniques.md",
-  "noteContentSha256": "ba456297f39b96c3144b81aebab2b6ddd22a4d2b9598106ca918941091e4bc2f",
-  "contentSha256": "622edc065fd392df440ac85795ec3b83437662c9207a3411c0441e8a4b545324",
-  "publishedAt": "2026-12-06T09:17:38.866Z",
+  "noteContentSha256": "951a42d8eb080f6319ef2bf50464e61f7c8fd39261e19a0fd6f81b3c2388ce3a",
+  "contentSha256": "42b4d25b8665e985cb6e14c9668a661da9070d25ec5bbd64bfa06109f641f9b4",
+  "publishedAt": "2026-12-07T02:34:06.606Z",
   "url": "https://yajing5027.github.io/Nodal/?view=note&id=quiz10-algorithm-design-techniques&section=sec-q10-fast-exponentiation"
 }
